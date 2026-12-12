@@ -12,6 +12,10 @@ Katalog: <https://ll.my.id/skill/>.
 | [journal-style](skills/journal-style/SKILL.md) | Aturan umum naskah jurnal dan cara mengukur gaya jurnal sasaran |
 | [journal-cbm](skills/journal-cbm/SKILL.md) | *Computers in Biology and Medicine* (Elsevier) |
 | [cli-release](skills/cli-release/SKILL.md) | Rilis CLI lintas platform, installer, uji pasca-rilis |
+| [remote-ssh-admin](skills/remote-ssh-admin/SKILL.md) | OpenSSH dengan kunci publik (Linux, Windows), sudo, backup, pasang ulang OS dari jauh |
+| [install-git](skills/install-git/SKILL.md) | Memasang git di Linux, macOS, Windows; identitas dan kunci GitHub |
+| [latex-tectonic](skills/latex-tectonic/SKILL.md) | LaTeX paling ringan dengan Tectonic, tanpa admin |
+| [python-uv](skills/python-uv/SKILL.md) | Python ringan dengan uv: skrip sekali jalan, venv, versi Python |
 
 ## Pasang
 
@@ -20,7 +24,14 @@ curl -fsSL https://ll.my.id/skill/pasang.sh | sh -s scientific-references journa
 curl -fsSL https://ll.my.id/skill/pasang.sh | SKILL_DIR=.claude/skills sh -s paired-experiments   # satu proyek
 ```
 
-Setiap berkas dicek sha256-nya terhadap `files.txt`. Bisa juga menyalin folder `skills/<nama>/` apa adanya, atau mengunggahnya sebagai zip
+Di Claude Code:
+
+```text
+/plugin marketplace add llm-y/skill
+/plugin install python-uv@llm-y-skills
+```
+
+Setiap berkas `pasang.sh` dicek sha256-nya terhadap `files.txt`. Bisa juga menyalin folder `skills/<nama>/` apa adanya, atau mengunggahnya sebagai zip
 di Claude.ai (Settings → Capabilities → Skills).
 
 ## Untuk agent
@@ -36,7 +47,8 @@ skills/<nama>/SKILL.md        frontmatter name + description, isi < 500 baris
 skills/<nama>/references/     rincian yang dibaca bila perlu
 skills/<nama>/scripts/        skrip (Python pustaka standar bila bisa), diuji
 skills/<nama>/assets/         templat
-scripts/bangun.py             validasi + membangun index.html, llms.txt, skills.json, files.txt
+scripts/bangun.py             validasi + membangun index.html, llms.txt, skills.json, files.txt,
+                              .claude-plugin/marketplace.json
 scripts/uji.py                uji validator dan pasang.sh
 pasang.sh                     pemasang
 ```

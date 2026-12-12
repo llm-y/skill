@@ -17,16 +17,25 @@
     <p><strong>Untuk agent:</strong> baca <a href="llms.txt">llms.txt</a> atau <a href="skills.json">skills.json</a>, pilih skill dari
       <code>description</code>, lalu ambil <code>SKILL.md</code> dan berkas di daftarnya (sha256 tersedia).</p>
     <p><strong>Pasang:</strong> <code>curl -fsSL https://ll.my.id/skill/pasang.sh | sh -s &lt;nama&gt;</code> memasang ke <code>~/.claude/skills/&lt;nama&gt;</code>;
-      folder lain lewat <code>SKILL_DIR</code>, mis. <code>SKILL_DIR=.agents/skills</code>. Sumber: <a href="https://github.com/llm-y/skill">https://github.com/llm-y/skill</a> (GPL-3.0).</p>
+      folder lain lewat <code>SKILL_DIR</code>, mis. <code>SKILL_DIR=.agents/skills</code>. Di Claude Code:
+      <code>/plugin marketplace add llm-y/skill</code> lalu <code>/plugin install &lt;nama&gt;@llm-y-skills</code>.
+      Sumber: <a href="https://github.com/llm-y/skill">https://github.com/llm-y/skill</a> (GPL-3.0).</p>
     <label for="cari">Cari skill</label>
     <input id="cari" type="search" placeholder="mis. doi, pdf, jurnal, statistik" autocomplete="off">
-    <p id="jumlah" aria-live="polite">6 skill</p>
+    <p id="jumlah" aria-live="polite">10 skill</p>
     <article class="skill" id="cli-release" data-name="cli-release">
       <h2><a href="#cli-release">cli-release</a></h2>
       <p class="judul">Rilis CLI lintas platform</p>
       <p class="desc">Ship a cross-platform command-line tool safely: local test gate before push, cross-target lint/compile for Windows and macOS from Linux, mutation-checking new tests, CI release that tags last, checksums, one-line installers that set PATH, and post-release install tests from the real download URL. Use when preparing a release, writing or fixing a release workflow or install script, or debugging &quot;works locally, broken for users&quot;. Kata kunci: rilis, CI, GitHub Actions, installer, PATH, Windows, macOS.</p>
       <pre><code>curl -fsSL https://ll.my.id/skill/pasang.sh | sh -s cli-release</code></pre>
       <details><summary>Berkas (1)</summary><ul><li><a href="skills/cli-release/SKILL.md">SKILL.md</a></li></ul></details>
+    </article>
+    <article class="skill" id="install-git" data-name="install-git">
+      <h2><a href="#install-git">install-git</a></h2>
+      <p class="judul">Memasang git</p>
+      <p class="desc">Install and minimally configure git on Linux (apt, dnf, yum, pacman, zypper, apk), macOS (Xcode Command Line Tools or Homebrew), and Windows (winget), detect when it is missing, and set identity and SSH keys for GitHub without touching the user&#x27;s existing settings. Use when a command fails with &quot;git: command not found&quot; / exit 127, when setting up a new machine, or when the user asks to install git. Kata kunci: pasang git, instal git, git tidak ditemukan.</p>
+      <pre><code>curl -fsSL https://ll.my.id/skill/pasang.sh | sh -s install-git</code></pre>
+      <details><summary>Berkas (1)</summary><ul><li><a href="skills/install-git/SKILL.md">SKILL.md</a></li></ul></details>
     </article>
     <article class="skill" id="journal-cbm" data-name="journal-cbm">
       <h2><a href="#journal-cbm">journal-cbm</a></h2>
@@ -42,12 +51,33 @@
       <pre><code>curl -fsSL https://ll.my.id/skill/pasang.sh | sh -s journal-style</code></pre>
       <details><summary>Berkas (3)</summary><ul><li><a href="skills/journal-style/SKILL.md">SKILL.md</a></li><li><a href="skills/journal-style/assets/TEMPLATE.md">assets/TEMPLATE.md</a></li><li><a href="skills/journal-style/scripts/style_profile.py">scripts/style_profile.py</a></li></ul></details>
     </article>
+    <article class="skill" id="latex-tectonic" data-name="latex-tectonic">
+      <h2><a href="#latex-tectonic">latex-tectonic</a></h2>
+      <p class="judul">LaTeX paling ringan: Tectonic</p>
+      <p class="desc">Compile LaTeX with the lightest setup: Tectonic, a single binary (10 MB download) with no admin rights that downloads only the packages a document uses, runs BibTeX/Biber and reruns automatically. Covers installing it on Linux, macOS, and Windows, compiling, reading errors (undefined citations/references), and when to fall back to TinyTeX or TeX Live. Use when LaTeX/pdflatex/latexmk is missing, when a .tex file must be built or checked, or when the user wants a light LaTeX install. Kata kunci: pasang LaTeX ringan, kompilasi tex, pdflatex tidak ada, Tectonic.</p>
+      <pre><code>curl -fsSL https://ll.my.id/skill/pasang.sh | sh -s latex-tectonic</code></pre>
+      <details><summary>Berkas (1)</summary><ul><li><a href="skills/latex-tectonic/SKILL.md">SKILL.md</a></li></ul></details>
+    </article>
     <article class="skill" id="paired-experiments" data-name="paired-experiments">
       <h2><a href="#paired-experiments">paired-experiments</a></h2>
       <p class="judul">Eksperimen berpasangan dengan hasil biner</p>
       <p class="desc">Design, run, and analyse a paired before/after experiment with binary outcomes (old vs new version of a prompt, agent, model, tool, or pipeline on the same tasks): pre-registration, alternating runs, exact McNemar, unit-level sign-flip, Fisher, Wilson intervals, Holm correction, and honest reporting of null results. Use when asked to prove a change helps, compare two LLM/agent versions, evaluate A/B on a fixed task set, or report significance. Kata kunci: eksperimen berpasangan, uji signifikansi, McNemar, lama vs baru.</p>
       <pre><code>curl -fsSL https://ll.my.id/skill/pasang.sh | sh -s paired-experiments</code></pre>
       <details><summary>Berkas (3)</summary><ul><li><a href="skills/paired-experiments/SKILL.md">SKILL.md</a></li><li><a href="skills/paired-experiments/references/pra-registrasi.md">references/pra-registrasi.md</a></li><li><a href="skills/paired-experiments/scripts/paired.py">scripts/paired.py</a></li></ul></details>
+    </article>
+    <article class="skill" id="python-uv" data-name="python-uv">
+      <h2><a href="#python-uv">python-uv</a></h2>
+      <p class="judul">Python ringan dengan uv</p>
+      <p class="desc">Run and manage Python with uv, the lightest fast path: install uv without admin, run one-off scripts with temporary dependencies (uv run --with, inline PEP 723 metadata), per-project .venv and uv.lock, uv pip for existing requirements.txt, Python versions without system packages, and keeping caches out of the project. Use when Python dependencies are needed, pip install fails (&quot;externally-managed-environment&quot;), a venv must be created, or the user asks for a light Python setup. Kata kunci: python, uv, venv, pip install gagal, virtualenv, paket python.</p>
+      <pre><code>curl -fsSL https://ll.my.id/skill/pasang.sh | sh -s python-uv</code></pre>
+      <details><summary>Berkas (1)</summary><ul><li><a href="skills/python-uv/SKILL.md">SKILL.md</a></li></ul></details>
+    </article>
+    <article class="skill" id="remote-ssh-admin" data-name="remote-ssh-admin">
+      <h2><a href="#remote-ssh-admin">remote-ssh-admin</a></h2>
+      <p class="judul">Akses jarak jauh lewat OpenSSH dengan kunci publik</p>
+      <p class="desc">Set up and operate a remote machine over OpenSSH with public-key login only: install and harden sshd on Linux and Windows, an SSH config alias, passwordless sudo for an admin account, backups over SSH (rsync, restricted keys), and, as an advanced procedure, reinstalling the operating system remotely with nobody at the machine. Use when asked to give an agent or user remote admin access, add a server to ~/.ssh/config, back up a remote machine, or wipe and reinstall a remote PC. Kata kunci: ssh, openssh, kunci publik, akses admin, sudo, backup, install ulang OS jarak jauh.</p>
+      <pre><code>curl -fsSL https://ll.my.id/skill/pasang.sh | sh -s remote-ssh-admin</code></pre>
+      <details><summary>Berkas (2)</summary><ul><li><a href="skills/remote-ssh-admin/SKILL.md">SKILL.md</a></li><li><a href="skills/remote-ssh-admin/references/pasang-ulang-os.md">references/pasang-ulang-os.md</a></li></ul></details>
     </article>
     <article class="skill" id="scientific-pdf" data-name="scientific-pdf">
       <h2><a href="#scientific-pdf">scientific-pdf</a></h2>

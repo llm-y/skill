@@ -20,6 +20,20 @@
    ]
   },
   {
+   "name": "install-git",
+   "title": "Memasang git",
+   "description": "Install and minimally configure git on Linux (apt, dnf, yum, pacman, zypper, apk), macOS (Xcode Command Line Tools or Homebrew), and Windows (winget), detect when it is missing, and set identity and SSH keys for GitHub without touching the user's existing settings. Use when a command fails with \"git: command not found\" / exit 127, when setting up a new machine, or when the user asks to install git. Kata kunci: pasang git, instal git, git tidak ditemukan.",
+   "url": "https://ll.my.id/skill/skills/install-git/SKILL.md",
+   "source": "https://github.com/llm-y/skill/tree/main/skills/install-git",
+   "files": [
+    {
+     "path": "SKILL.md",
+     "url": "https://ll.my.id/skill/skills/install-git/SKILL.md",
+     "sha256": "9a51224248abaf9666ce334765f6095535b06116007c775507d0395a6235903e"
+    }
+   ]
+  },
+  {
    "name": "journal-cbm",
    "title": "Naskah untuk Computers in Biology and Medicine",
    "description": "Write, polish, or check a manuscript for Computers in Biology and Medicine (CBM, Elsevier): Guide for Authors limits (abstract, highlights, keywords, declarations), section structure, figure and table rules, and a style profile measured from six recent CBM papers. Use when targeting CBM, or when the user mentions \"Computers in Biology and Medicine\", compbiomed, elsarticle for CBM, or asks for gaya penulisan / memoles naskah jurnal CBM.",
@@ -68,6 +82,20 @@
    ]
   },
   {
+   "name": "latex-tectonic",
+   "title": "LaTeX paling ringan: Tectonic",
+   "description": "Compile LaTeX with the lightest setup: Tectonic, a single binary (10 MB download) with no admin rights that downloads only the packages a document uses, runs BibTeX/Biber and reruns automatically. Covers installing it on Linux, macOS, and Windows, compiling, reading errors (undefined citations/references), and when to fall back to TinyTeX or TeX Live. Use when LaTeX/pdflatex/latexmk is missing, when a .tex file must be built or checked, or when the user wants a light LaTeX install. Kata kunci: pasang LaTeX ringan, kompilasi tex, pdflatex tidak ada, Tectonic.",
+   "url": "https://ll.my.id/skill/skills/latex-tectonic/SKILL.md",
+   "source": "https://github.com/llm-y/skill/tree/main/skills/latex-tectonic",
+   "files": [
+    {
+     "path": "SKILL.md",
+     "url": "https://ll.my.id/skill/skills/latex-tectonic/SKILL.md",
+     "sha256": "be8287ec2ecacb9743c263a9330befdf95e838b6316398bf14a0a15532dba52c"
+    }
+   ]
+  },
+  {
    "name": "paired-experiments",
    "title": "Eksperimen berpasangan dengan hasil biner",
    "description": "Design, run, and analyse a paired before/after experiment with binary outcomes (old vs new version of a prompt, agent, model, tool, or pipeline on the same tasks): pre-registration, alternating runs, exact McNemar, unit-level sign-flip, Fisher, Wilson intervals, Holm correction, and honest reporting of null results. Use when asked to prove a change helps, compare two LLM/agent versions, evaluate A/B on a fixed task set, or report significance. Kata kunci: eksperimen berpasangan, uji signifikansi, McNemar, lama vs baru.",
@@ -88,6 +116,39 @@
      "path": "scripts/paired.py",
      "url": "https://ll.my.id/skill/skills/paired-experiments/scripts/paired.py",
      "sha256": "e78b6e0ffe0a01b2ce5ac82409f30e3df4b8a1163b674a6fca18c23a44d47359"
+    }
+   ]
+  },
+  {
+   "name": "python-uv",
+   "title": "Python ringan dengan uv",
+   "description": "Run and manage Python with uv, the lightest fast path: install uv without admin, run one-off scripts with temporary dependencies (uv run --with, inline PEP 723 metadata), per-project .venv and uv.lock, uv pip for existing requirements.txt, Python versions without system packages, and keeping caches out of the project. Use when Python dependencies are needed, pip install fails (\"externally-managed-environment\"), a venv must be created, or the user asks for a light Python setup. Kata kunci: python, uv, venv, pip install gagal, virtualenv, paket python.",
+   "url": "https://ll.my.id/skill/skills/python-uv/SKILL.md",
+   "source": "https://github.com/llm-y/skill/tree/main/skills/python-uv",
+   "files": [
+    {
+     "path": "SKILL.md",
+     "url": "https://ll.my.id/skill/skills/python-uv/SKILL.md",
+     "sha256": "461a293b8e78ff9936532c56b611ad424ee621637590c1172478d288cfd7072a"
+    }
+   ]
+  },
+  {
+   "name": "remote-ssh-admin",
+   "title": "Akses jarak jauh lewat OpenSSH dengan kunci publik",
+   "description": "Set up and operate a remote machine over OpenSSH with public-key login only: install and harden sshd on Linux and Windows, an SSH config alias, passwordless sudo for an admin account, backups over SSH (rsync, restricted keys), and, as an advanced procedure, reinstalling the operating system remotely with nobody at the machine. Use when asked to give an agent or user remote admin access, add a server to ~/.ssh/config, back up a remote machine, or wipe and reinstall a remote PC. Kata kunci: ssh, openssh, kunci publik, akses admin, sudo, backup, install ulang OS jarak jauh.",
+   "url": "https://ll.my.id/skill/skills/remote-ssh-admin/SKILL.md",
+   "source": "https://github.com/llm-y/skill/tree/main/skills/remote-ssh-admin",
+   "files": [
+    {
+     "path": "SKILL.md",
+     "url": "https://ll.my.id/skill/skills/remote-ssh-admin/SKILL.md",
+     "sha256": "a3b6fd647d1b366540a4a9e9b63298edf4c5a137f652bc72792b7199ec145b5f"
+    },
+    {
+     "path": "references/pasang-ulang-os.md",
+     "url": "https://ll.my.id/skill/skills/remote-ssh-admin/references/pasang-ulang-os.md",
+     "sha256": "b05580a9c14aa9e28fac198e6d71f21680777517cccaf198a7f51b7894b2c831"
     }
    ]
   },

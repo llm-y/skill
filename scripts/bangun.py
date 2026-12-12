@@ -78,7 +78,8 @@ def llms_txt(skills):
            "> Kumpulan Agent Skills (SKILL.md, format agentskills.io) dari proyek llmy: rujukan ilmiah tanpa karang, eksperimen "
            "berpasangan, PDF artikel ilmiah, rilis CLI, dan gaya penulisan per jurnal. Deskripsi berbahasa Inggris, isi berbahasa Indonesia.", "",
            f"Indeks mesin: {BASE}/skills.json (name, description, url SKILL.md, daftar berkas + sha256). "
-           f"Pasang satu skill: `curl -fsSL {BASE}/pasang.sh | sh -s <name>` (bawaan ke ~/.claude/skills; SKILL_DIR untuk folder lain). "
+           f"Pasang satu skill: `curl -fsSL {BASE}/pasang.sh | sh -s <name>` (bawaan ke ~/.claude/skills; SKILL_DIR untuk folder lain), "
+           "atau di Claude Code: `/plugin marketplace add llm-y/skill` lalu `/plugin install <name>@llm-y-skills`. "
            "Pilih skill dari description-nya, lalu baca SKILL.md-nya sebelum bekerja.", "", "## Skills", ""]
     out += [f"- [{s['name']}]({s['url']}): {s['description']}" for s in skills]
     out += ["", "## Optional", "", f"- [Repositori]({REPO}): sumber, lisensi GPL-3.0", f"- [Spesifikasi Agent Skills](https://agentskills.io/specification)", ""]
@@ -116,7 +117,9 @@ def index_html(skills):
     <p><strong>Untuk agent:</strong> baca <a href="llms.txt">llms.txt</a> atau <a href="skills.json">skills.json</a>, pilih skill dari
       <code>description</code>, lalu ambil <code>SKILL.md</code> dan berkas di daftarnya (sha256 tersedia).</p>
     <p><strong>Pasang:</strong> <code>curl -fsSL {BASE}/pasang.sh | sh -s &lt;nama&gt;</code> memasang ke <code>~/.claude/skills/&lt;nama&gt;</code>;
-      folder lain lewat <code>SKILL_DIR</code>, mis. <code>SKILL_DIR=.agents/skills</code>. Sumber: <a href="{REPO}">{REPO}</a> (GPL-3.0).</p>
+      folder lain lewat <code>SKILL_DIR</code>, mis. <code>SKILL_DIR=.agents/skills</code>. Di Claude Code:
+      <code>/plugin marketplace add llm-y/skill</code> lalu <code>/plugin install &lt;nama&gt;@llm-y-skills</code>.
+      Sumber: <a href="{REPO}">{REPO}</a> (GPL-3.0).</p>
     <label for="cari">Cari skill</label>
     <input id="cari" type="search" placeholder="mis. doi, pdf, jurnal, statistik" autocomplete="off">
     <p id="jumlah" aria-live="polite">{len(skills)} skill</p>
@@ -137,6 +140,12 @@ def main():
                                    "install": f"curl -fsSL {BASE}/pasang.sh | sh -s <name>", "skills": skills}, ensure_ascii=False, indent=1) + "\n",
         "llms.txt": llms_txt(skills),
         "index.html": index_html(skills),
+        # Claude Code: /plugin marketplace add llm-y/skill, lalu /plugin install <nama>@llm-y-skills (satu plugin per skill).
+        ".claude-plugin/marketplace.json": json.dumps({
+            "name": "llm-y-skills", "description": "Agent Skills dari proyek llmy (deskripsi Inggris, isi Indonesia)",
+            "owner": {"name": "llm-y", "url": REPO},
+            "plugins": [{"name": s["name"], "source": f"./skills/{s['name']}", "description": s["description"]} for s in skills],
+        }, ensure_ascii=False, indent=1) + "\n",
         # Untuk pasang.sh (sh tanpa pengurai JSON): nama, path, sha256 dipisah tab.
         "files.txt": "".join(f"{s['name']}\t{f['path']}\t{f['sha256']}\n" for s in skills for f in s["files"]),
     }
@@ -148,6 +157,7 @@ def main():
     if errs:
         sys.exit(1)
     for n in stale:
+        (ROOT / n).parent.mkdir(parents=True, exist_ok=True)
         (ROOT / n).write_text(out[n])
     print(f"{len(skills)} skill; diperbarui: {', '.join(stale) or '-'}")
 

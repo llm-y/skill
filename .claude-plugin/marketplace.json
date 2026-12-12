@@ -1,0 +1,60 @@
+{
+ "name": "llm-y-skills",
+ "description": "Agent Skills dari proyek llmy (deskripsi Inggris, isi Indonesia)",
+ "owner": {
+  "name": "llm-y",
+  "url": "https://github.com/llm-y/skill"
+ },
+ "plugins": [
+  {
+   "name": "cli-release",
+   "source": "./skills/cli-release",
+   "description": "Ship a cross-platform command-line tool safely: local test gate before push, cross-target lint/compile for Windows and macOS from Linux, mutation-checking new tests, CI release that tags last, checksums, one-line installers that set PATH, and post-release install tests from the real download URL. Use when preparing a release, writing or fixing a release workflow or install script, or debugging \"works locally, broken for users\". Kata kunci: rilis, CI, GitHub Actions, installer, PATH, Windows, macOS."
+  },
+  {
+   "name": "install-git",
+   "source": "./skills/install-git",
+   "description": "Install and minimally configure git on Linux (apt, dnf, yum, pacman, zypper, apk), macOS (Xcode Command Line Tools or Homebrew), and Windows (winget), detect when it is missing, and set identity and SSH keys for GitHub without touching the user's existing settings. Use when a command fails with \"git: command not found\" / exit 127, when setting up a new machine, or when the user asks to install git. Kata kunci: pasang git, instal git, git tidak ditemukan."
+  },
+  {
+   "name": "journal-cbm",
+   "source": "./skills/journal-cbm",
+   "description": "Write, polish, or check a manuscript for Computers in Biology and Medicine (CBM, Elsevier): Guide for Authors limits (abstract, highlights, keywords, declarations), section structure, figure and table rules, and a style profile measured from six recent CBM papers. Use when targeting CBM, or when the user mentions \"Computers in Biology and Medicine\", compbiomed, elsarticle for CBM, or asks for gaya penulisan / memoles naskah jurnal CBM."
+  },
+  {
+   "name": "journal-style",
+   "source": "./skills/journal-style",
+   "description": "General rules for writing and polishing a scientific journal manuscript in English, and a method to build a measured style profile for any target journal from comparator papers (style_profile.py: sentence length, passive voice, hedging, punctuation, transitions). Use when polishing a paper, matching a journal's writing style, checking claims and numbers before submission, or creating a new journal-<name> skill. Kata kunci: gaya penulisan jurnal, memoles naskah, artikel ilmiah."
+  },
+  {
+   "name": "latex-tectonic",
+   "source": "./skills/latex-tectonic",
+   "description": "Compile LaTeX with the lightest setup: Tectonic, a single binary (10 MB download) with no admin rights that downloads only the packages a document uses, runs BibTeX/Biber and reruns automatically. Covers installing it on Linux, macOS, and Windows, compiling, reading errors (undefined citations/references), and when to fall back to TinyTeX or TeX Live. Use when LaTeX/pdflatex/latexmk is missing, when a .tex file must be built or checked, or when the user wants a light LaTeX install. Kata kunci: pasang LaTeX ringan, kompilasi tex, pdflatex tidak ada, Tectonic."
+  },
+  {
+   "name": "paired-experiments",
+   "source": "./skills/paired-experiments",
+   "description": "Design, run, and analyse a paired before/after experiment with binary outcomes (old vs new version of a prompt, agent, model, tool, or pipeline on the same tasks): pre-registration, alternating runs, exact McNemar, unit-level sign-flip, Fisher, Wilson intervals, Holm correction, and honest reporting of null results. Use when asked to prove a change helps, compare two LLM/agent versions, evaluate A/B on a fixed task set, or report significance. Kata kunci: eksperimen berpasangan, uji signifikansi, McNemar, lama vs baru."
+  },
+  {
+   "name": "python-uv",
+   "source": "./skills/python-uv",
+   "description": "Run and manage Python with uv, the lightest fast path: install uv without admin, run one-off scripts with temporary dependencies (uv run --with, inline PEP 723 metadata), per-project .venv and uv.lock, uv pip for existing requirements.txt, Python versions without system packages, and keeping caches out of the project. Use when Python dependencies are needed, pip install fails (\"externally-managed-environment\"), a venv must be created, or the user asks for a light Python setup. Kata kunci: python, uv, venv, pip install gagal, virtualenv, paket python."
+  },
+  {
+   "name": "remote-ssh-admin",
+   "source": "./skills/remote-ssh-admin",
+   "description": "Set up and operate a remote machine over OpenSSH with public-key login only: install and harden sshd on Linux and Windows, an SSH config alias, passwordless sudo for an admin account, backups over SSH (rsync, restricted keys), and, as an advanced procedure, reinstalling the operating system remotely with nobody at the machine. Use when asked to give an agent or user remote admin access, add a server to ~/.ssh/config, back up a remote machine, or wipe and reinstall a remote PC. Kata kunci: ssh, openssh, kunci publik, akses admin, sudo, backup, install ulang OS jarak jauh."
+  },
+  {
+   "name": "scientific-pdf",
+   "source": "./skills/scientific-pdf",
+   "description": "Read scientific articles from PDF reliably: two-column reading order, document identity (title, authors, DOI from metadata or page 1, not the file name), page-by-page text, finding passages, extracting the reference list as DOIs, and handling scanned pages and password-protected PDFs without guessing. Use when asked to read, summarise, quote, compare, or extract data/references from a paper PDF. Kata kunci: baca PDF, artikel ilmiah, jurnal, dua kolom, daftar pustaka."
+  },
+  {
+   "name": "scientific-references",
+   "source": "./skills/scientific-references",
+   "description": "Cite scientific literature without fabrication: search registries before writing (OpenAlex, Crossref), take official BibTeX from the DOI registry instead of typing entries, verify every DOI (registered in Crossref/DataCite, title, year, first author), check \\cite keys against the .bib file, and never claim Scopus/WoS indexing without checking. Use when writing a literature review, introduction, related work, bibliography, BibTeX, or answering with references/DOIs. Kata kunci: sitasi, daftar pustaka, rujukan, DOI, BibTeX, tanpa halusinasi."
+  }
+ ]
+}

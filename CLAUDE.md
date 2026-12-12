@@ -21,7 +21,8 @@ tanpa itu Jekyll mengubah `SKILL.md` ber-frontmatter menjadi HTML dan `.md` ment
 ## Sebelum commit
 
 ```sh
-python3 scripts/bangun.py    # validasi + index.html, llms.txt, skills.json, files.txt
+python3 scripts/bangun.py    # validasi + index.html, llms.txt, skills.json, files.txt, .claude-plugin/marketplace.json
+claude plugin validate .     # bila Claude Code terpasang
 python3 scripts/uji.py       # validator dan pasang.sh (tanpa jaringan)
 ```
 
