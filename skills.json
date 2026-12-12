@@ -1,0 +1,138 @@
+{
+ "name": "llm-y skill",
+ "homepage": "https://ll.my.id/skill/",
+ "repository": "https://github.com/llm-y/skill",
+ "spec": "https://agentskills.io/specification",
+ "install": "curl -fsSL https://ll.my.id/skill/pasang.sh | sh -s <name>",
+ "skills": [
+  {
+   "name": "cli-release",
+   "title": "Rilis CLI lintas platform",
+   "description": "Ship a cross-platform command-line tool safely: local test gate before push, cross-target lint/compile for Windows and macOS from Linux, mutation-checking new tests, CI release that tags last, checksums, one-line installers that set PATH, and post-release install tests from the real download URL. Use when preparing a release, writing or fixing a release workflow or install script, or debugging \"works locally, broken for users\". Kata kunci: rilis, CI, GitHub Actions, installer, PATH, Windows, macOS.",
+   "url": "https://ll.my.id/skill/skills/cli-release/SKILL.md",
+   "source": "https://github.com/llm-y/skill/tree/main/skills/cli-release",
+   "files": [
+    {
+     "path": "SKILL.md",
+     "url": "https://ll.my.id/skill/skills/cli-release/SKILL.md",
+     "sha256": "6c57572da43a753290699aeb50cc8e8caa66a60e3aeaf2036c3b48895e6e2db6"
+    }
+   ]
+  },
+  {
+   "name": "journal-cbm",
+   "title": "Naskah untuk Computers in Biology and Medicine",
+   "description": "Write, polish, or check a manuscript for Computers in Biology and Medicine (CBM, Elsevier): Guide for Authors limits (abstract, highlights, keywords, declarations), section structure, figure and table rules, and a style profile measured from six recent CBM papers. Use when targeting CBM, or when the user mentions \"Computers in Biology and Medicine\", compbiomed, elsarticle for CBM, or asks for gaya penulisan / memoles naskah jurnal CBM.",
+   "url": "https://ll.my.id/skill/skills/journal-cbm/SKILL.md",
+   "source": "https://github.com/llm-y/skill/tree/main/skills/journal-cbm",
+   "files": [
+    {
+     "path": "SKILL.md",
+     "url": "https://ll.my.id/skill/skills/journal-cbm/SKILL.md",
+     "sha256": "e7b785543283f182e1f47a52dae3da6af6ab43dfd93faf53b755a78f63612c71"
+    },
+    {
+     "path": "references/gambar-tabel.md",
+     "url": "https://ll.my.id/skill/skills/journal-cbm/references/gambar-tabel.md",
+     "sha256": "3ee3a5ea445b11c71efb68ca6a377d29dd16b6edb7e2f80a543f002997e9b29e"
+    },
+    {
+     "path": "references/pembanding.md",
+     "url": "https://ll.my.id/skill/skills/journal-cbm/references/pembanding.md",
+     "sha256": "ea1e02b9e9f892e326ffda7edb9f95455c717ca112a8c860ce5b392b06d15ffc"
+    }
+   ]
+  },
+  {
+   "name": "journal-style",
+   "title": "Gaya penulisan jurnal: aturan umum dan profil per jurnal",
+   "description": "General rules for writing and polishing a scientific journal manuscript in English, and a method to build a measured style profile for any target journal from comparator papers (style_profile.py: sentence length, passive voice, hedging, punctuation, transitions). Use when polishing a paper, matching a journal's writing style, checking claims and numbers before submission, or creating a new journal-<name> skill. Kata kunci: gaya penulisan jurnal, memoles naskah, artikel ilmiah.",
+   "url": "https://ll.my.id/skill/skills/journal-style/SKILL.md",
+   "source": "https://github.com/llm-y/skill/tree/main/skills/journal-style",
+   "files": [
+    {
+     "path": "SKILL.md",
+     "url": "https://ll.my.id/skill/skills/journal-style/SKILL.md",
+     "sha256": "07e15bef8e9d8d1b5a9df56ab3bdf6948e59f83ca486358b353d81b1710239d5"
+    },
+    {
+     "path": "assets/TEMPLATE.md",
+     "url": "https://ll.my.id/skill/skills/journal-style/assets/TEMPLATE.md",
+     "sha256": "c99ed09061a27987a6d932e04ea70e23046ae37026293d170b353931303d19ab"
+    },
+    {
+     "path": "scripts/style_profile.py",
+     "url": "https://ll.my.id/skill/skills/journal-style/scripts/style_profile.py",
+     "sha256": "ecd5b56238589c2bb3aef63ca8b85f93bf9f769a0e7e0db8397584c4ac7cb141"
+    }
+   ]
+  },
+  {
+   "name": "paired-experiments",
+   "title": "Eksperimen berpasangan dengan hasil biner",
+   "description": "Design, run, and analyse a paired before/after experiment with binary outcomes (old vs new version of a prompt, agent, model, tool, or pipeline on the same tasks): pre-registration, alternating runs, exact McNemar, unit-level sign-flip, Fisher, Wilson intervals, Holm correction, and honest reporting of null results. Use when asked to prove a change helps, compare two LLM/agent versions, evaluate A/B on a fixed task set, or report significance. Kata kunci: eksperimen berpasangan, uji signifikansi, McNemar, lama vs baru.",
+   "url": "https://ll.my.id/skill/skills/paired-experiments/SKILL.md",
+   "source": "https://github.com/llm-y/skill/tree/main/skills/paired-experiments",
+   "files": [
+    {
+     "path": "SKILL.md",
+     "url": "https://ll.my.id/skill/skills/paired-experiments/SKILL.md",
+     "sha256": "e2b1a36cc13e3b8b9a2a41c179a7281a0d94da26b01fc698411ab9d2af04f8f6"
+    },
+    {
+     "path": "references/pra-registrasi.md",
+     "url": "https://ll.my.id/skill/skills/paired-experiments/references/pra-registrasi.md",
+     "sha256": "f45af20c19d5e72db8b728d4cf98d608ce53f39b1eb7f786435302ffffbfebad"
+    },
+    {
+     "path": "scripts/paired.py",
+     "url": "https://ll.my.id/skill/skills/paired-experiments/scripts/paired.py",
+     "sha256": "e78b6e0ffe0a01b2ce5ac82409f30e3df4b8a1163b674a6fca18c23a44d47359"
+    }
+   ]
+  },
+  {
+   "name": "scientific-pdf",
+   "title": "Membaca PDF artikel ilmiah",
+   "description": "Read scientific articles from PDF reliably: two-column reading order, document identity (title, authors, DOI from metadata or page 1, not the file name), page-by-page text, finding passages, extracting the reference list as DOIs, and handling scanned pages and password-protected PDFs without guessing. Use when asked to read, summarise, quote, compare, or extract data/references from a paper PDF. Kata kunci: baca PDF, artikel ilmiah, jurnal, dua kolom, daftar pustaka.",
+   "url": "https://ll.my.id/skill/skills/scientific-pdf/SKILL.md",
+   "source": "https://github.com/llm-y/skill/tree/main/skills/scientific-pdf",
+   "files": [
+    {
+     "path": "SKILL.md",
+     "url": "https://ll.my.id/skill/skills/scientific-pdf/SKILL.md",
+     "sha256": "3d752dc569639abe7508bbfb0006aa2fd098e9bb915a279f466c4fc1cf6b10ad"
+    },
+    {
+     "path": "scripts/pdf_teks.py",
+     "url": "https://ll.my.id/skill/skills/scientific-pdf/scripts/pdf_teks.py",
+     "sha256": "3a6ac44e5c8fbfe603128fdf39670423fea5b160b9fce1d765f409fd0796ddc3"
+    }
+   ]
+  },
+  {
+   "name": "scientific-references",
+   "title": "Rujukan ilmiah tanpa karang",
+   "description": "Cite scientific literature without fabrication: search registries before writing (OpenAlex, Crossref), take official BibTeX from the DOI registry instead of typing entries, verify every DOI (registered in Crossref/DataCite, title, year, first author), check \\cite keys against the .bib file, and never claim Scopus/WoS indexing without checking. Use when writing a literature review, introduction, related work, bibliography, BibTeX, or answering with references/DOIs. Kata kunci: sitasi, daftar pustaka, rujukan, DOI, BibTeX, tanpa halusinasi.",
+   "url": "https://ll.my.id/skill/skills/scientific-references/SKILL.md",
+   "source": "https://github.com/llm-y/skill/tree/main/skills/scientific-references",
+   "files": [
+    {
+     "path": "SKILL.md",
+     "url": "https://ll.my.id/skill/skills/scientific-references/SKILL.md",
+     "sha256": "a1ff8fff451bb0da3ae74582da5af0e8a2ee21a7b0b7b97340bdb7fbb1307637"
+    },
+    {
+     "path": "references/registry.md",
+     "url": "https://ll.my.id/skill/skills/scientific-references/references/registry.md",
+     "sha256": "acf0b60233096b2198b805a013042271dc4ae5f1d164a3a22a418117db8fd606"
+    },
+    {
+     "path": "scripts/cek_doi.py",
+     "url": "https://ll.my.id/skill/skills/scientific-references/scripts/cek_doi.py",
+     "sha256": "cbedb16dcf49f395105f66a243a6444c100f8b329b937f4e3f566f0a3ea03afa"
+    }
+   ]
+  }
+ ]
+}

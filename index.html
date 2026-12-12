@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>llm-y skill: kumpulan SKILL.md</title>
+  <meta name="description" content="Kumpulan Agent Skills (SKILL.md) dari proyek llmy. Indeks untuk agent: llms.txt dan skills.json.">
+  <link rel="alternate" type="application/json" href="skills.json" title="Indeks skill (JSON)">
+  <link rel="alternate" type="text/plain" href="llms.txt" title="llms.txt">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>llm-y skill</h1>
+    <p>Kumpulan <a href="https://agentskills.io/specification">Agent Skills</a> (<code>SKILL.md</code>) dari proyek <a href="https://ll.my.id">llmy</a>.
+      Deskripsi berbahasa Inggris agar mudah dipilih agent; isi berbahasa Indonesia.</p>
+    <p><strong>Untuk agent:</strong> baca <a href="llms.txt">llms.txt</a> atau <a href="skills.json">skills.json</a>, pilih skill dari
+      <code>description</code>, lalu ambil <code>SKILL.md</code> dan berkas di daftarnya (sha256 tersedia).</p>
+    <p><strong>Pasang:</strong> <code>curl -fsSL https://ll.my.id/skill/pasang.sh | sh -s &lt;nama&gt;</code> memasang ke <code>~/.claude/skills/&lt;nama&gt;</code>;
+      folder lain lewat <code>SKILL_DIR</code>, mis. <code>SKILL_DIR=.agents/skills</code>. Sumber: <a href="https://github.com/llm-y/skill">https://github.com/llm-y/skill</a> (GPL-3.0).</p>
+    <label for="cari">Cari skill</label>
+    <input id="cari" type="search" placeholder="mis. doi, pdf, jurnal, statistik" autocomplete="off">
+    <p id="jumlah" aria-live="polite">6 skill</p>
+    <article class="skill" id="cli-release" data-name="cli-release">
+      <h2><a href="#cli-release">cli-release</a></h2>
+      <p class="judul">Rilis CLI lintas platform</p>
+      <p class="desc">Ship a cross-platform command-line tool safely: local test gate before push, cross-target lint/compile for Windows and macOS from Linux, mutation-checking new tests, CI release that tags last, checksums, one-line installers that set PATH, and post-release install tests from the real download URL. Use when preparing a release, writing or fixing a release workflow or install script, or debugging &quot;works locally, broken for users&quot;. Kata kunci: rilis, CI, GitHub Actions, installer, PATH, Windows, macOS.</p>
+      <pre><code>curl -fsSL https://ll.my.id/skill/pasang.sh | sh -s cli-release</code></pre>
+      <details><summary>Berkas (1)</summary><ul><li><a href="skills/cli-release/SKILL.md">SKILL.md</a></li></ul></details>
+    </article>
+    <article class="skill" id="journal-cbm" data-name="journal-cbm">
+      <h2><a href="#journal-cbm">journal-cbm</a></h2>
+      <p class="judul">Naskah untuk Computers in Biology and Medicine</p>
+      <p class="desc">Write, polish, or check a manuscript for Computers in Biology and Medicine (CBM, Elsevier): Guide for Authors limits (abstract, highlights, keywords, declarations), section structure, figure and table rules, and a style profile measured from six recent CBM papers. Use when targeting CBM, or when the user mentions &quot;Computers in Biology and Medicine&quot;, compbiomed, elsarticle for CBM, or asks for gaya penulisan / memoles naskah jurnal CBM.</p>
+      <pre><code>curl -fsSL https://ll.my.id/skill/pasang.sh | sh -s journal-cbm</code></pre>
+      <details><summary>Berkas (3)</summary><ul><li><a href="skills/journal-cbm/SKILL.md">SKILL.md</a></li><li><a href="skills/journal-cbm/references/gambar-tabel.md">references/gambar-tabel.md</a></li><li><a href="skills/journal-cbm/references/pembanding.md">references/pembanding.md</a></li></ul></details>
+    </article>
+    <article class="skill" id="journal-style" data-name="journal-style">
+      <h2><a href="#journal-style">journal-style</a></h2>
+      <p class="judul">Gaya penulisan jurnal: aturan umum dan profil per jurnal</p>
+      <p class="desc">General rules for writing and polishing a scientific journal manuscript in English, and a method to build a measured style profile for any target journal from comparator papers (style_profile.py: sentence length, passive voice, hedging, punctuation, transitions). Use when polishing a paper, matching a journal&#x27;s writing style, checking claims and numbers before submission, or creating a new journal-&lt;name&gt; skill. Kata kunci: gaya penulisan jurnal, memoles naskah, artikel ilmiah.</p>
+      <pre><code>curl -fsSL https://ll.my.id/skill/pasang.sh | sh -s journal-style</code></pre>
+      <details><summary>Berkas (3)</summary><ul><li><a href="skills/journal-style/SKILL.md">SKILL.md</a></li><li><a href="skills/journal-style/assets/TEMPLATE.md">assets/TEMPLATE.md</a></li><li><a href="skills/journal-style/scripts/style_profile.py">scripts/style_profile.py</a></li></ul></details>
+    </article>
+    <article class="skill" id="paired-experiments" data-name="paired-experiments">
+      <h2><a href="#paired-experiments">paired-experiments</a></h2>
+      <p class="judul">Eksperimen berpasangan dengan hasil biner</p>
+      <p class="desc">Design, run, and analyse a paired before/after experiment with binary outcomes (old vs new version of a prompt, agent, model, tool, or pipeline on the same tasks): pre-registration, alternating runs, exact McNemar, unit-level sign-flip, Fisher, Wilson intervals, Holm correction, and honest reporting of null results. Use when asked to prove a change helps, compare two LLM/agent versions, evaluate A/B on a fixed task set, or report significance. Kata kunci: eksperimen berpasangan, uji signifikansi, McNemar, lama vs baru.</p>
+      <pre><code>curl -fsSL https://ll.my.id/skill/pasang.sh | sh -s paired-experiments</code></pre>
+      <details><summary>Berkas (3)</summary><ul><li><a href="skills/paired-experiments/SKILL.md">SKILL.md</a></li><li><a href="skills/paired-experiments/references/pra-registrasi.md">references/pra-registrasi.md</a></li><li><a href="skills/paired-experiments/scripts/paired.py">scripts/paired.py</a></li></ul></details>
+    </article>
+    <article class="skill" id="scientific-pdf" data-name="scientific-pdf">
+      <h2><a href="#scientific-pdf">scientific-pdf</a></h2>
+      <p class="judul">Membaca PDF artikel ilmiah</p>
+      <p class="desc">Read scientific articles from PDF reliably: two-column reading order, document identity (title, authors, DOI from metadata or page 1, not the file name), page-by-page text, finding passages, extracting the reference list as DOIs, and handling scanned pages and password-protected PDFs without guessing. Use when asked to read, summarise, quote, compare, or extract data/references from a paper PDF. Kata kunci: baca PDF, artikel ilmiah, jurnal, dua kolom, daftar pustaka.</p>
+      <pre><code>curl -fsSL https://ll.my.id/skill/pasang.sh | sh -s scientific-pdf</code></pre>
+      <details><summary>Berkas (2)</summary><ul><li><a href="skills/scientific-pdf/SKILL.md">SKILL.md</a></li><li><a href="skills/scientific-pdf/scripts/pdf_teks.py">scripts/pdf_teks.py</a></li></ul></details>
+    </article>
+    <article class="skill" id="scientific-references" data-name="scientific-references">
+      <h2><a href="#scientific-references">scientific-references</a></h2>
+      <p class="judul">Rujukan ilmiah tanpa karang</p>
+      <p class="desc">Cite scientific literature without fabrication: search registries before writing (OpenAlex, Crossref), take official BibTeX from the DOI registry instead of typing entries, verify every DOI (registered in Crossref/DataCite, title, year, first author), check \cite keys against the .bib file, and never claim Scopus/WoS indexing without checking. Use when writing a literature review, introduction, related work, bibliography, BibTeX, or answering with references/DOIs. Kata kunci: sitasi, daftar pustaka, rujukan, DOI, BibTeX, tanpa halusinasi.</p>
+      <pre><code>curl -fsSL https://ll.my.id/skill/pasang.sh | sh -s scientific-references</code></pre>
+      <details><summary>Berkas (3)</summary><ul><li><a href="skills/scientific-references/SKILL.md">SKILL.md</a></li><li><a href="skills/scientific-references/references/registry.md">references/registry.md</a></li><li><a href="skills/scientific-references/scripts/cek_doi.py">scripts/cek_doi.py</a></li></ul></details>
+    </article>
+  </main>
+  <script src="cari.js"></script>
+</body>
+</html>

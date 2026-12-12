@@ -1,0 +1,18 @@
+# Validasi skill dan indeks (index.html, llms.txt, skills.json, files.txt harus hasil bangun.py terbaru), uji pasang.sh.
+name: cek
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  cek:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 scripts/bangun.py --cek
+      - run: python3 scripts/uji.py
