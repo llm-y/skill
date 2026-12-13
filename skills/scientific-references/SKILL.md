@@ -61,10 +61,21 @@ python3 -I scripts/cek_doi.py --cite main.tex refs.bib
 Exit 1 berarti ada yang harus diperbaiki sebelum naskah dikirim. Lalu kompilasi (`latexmk`, `tectonic`) dan cari "Citation ... undefined"
 di log.
 
+## Literatur yang belum ada: tanya pengguna, jangan mengarang
+
+Bila sebuah klaim (pendahuluan, related work, justifikasi metode, angka pembanding di pembahasan, klaim "belum pernah diteliti") butuh
+literatur yang belum ada di `.bib` dan pencarian registry tidak cukup, **tanya pengguna dengan pertanyaan terbuka** dan tandai lokasinya
+`% TODO-CITE-<n>`. Format pertanyaan, penguatan sitasi menyeluruh (audit, peta celah, target jumlah), dan cara memakai jawaban pengguna:
+[references/pertanyaan-literatur.md](references/pertanyaan-literatur.md).
+
 ## Catatan
 
 - Registry kadang lambat atau membalas 429: skrip mengulang dengan jeda. Jangan memeriksa ratusan DOI berulang-ulang dalam satu menit.
 - Nama penulis di registry bisa berupa nama lembaga, nama lengkap di satu field, atau beraksen: cocokkan per kata, bukan string utuh.
 - Judul registry memakai huruf dan tanda baca berbeda (`{...}`, U+2010, `\&`): bandingkan kata, bukan string mentah.
+- Format `.bib`: nama penulis lengkap (`Family, Given and ...`), akronim dilindungi (`{EEG}`), en-dash di halaman (`920--928`), tanpa
+  entri ganda (cek menurut DOI dan judul), entri yang tidak dikutip dibersihkan sebelum kirim. `%` tidak dikenal di dalam blok `@{...}`:
+  catatan ditulis di luar entri.
+- Crossref menganjurkan `?mailto=<email>` (polite pool); pakai email pengguna hanya bila ia setuju.
 - Preprint yang sudah terbit: rujuk versi terbit, sebut preprint hanya bila belum ada versi terbit.
 - Jurnal sasaran sering meminta DOI di setiap entri; ketentuan gaya per jurnal ada di skill `journal-style` dan `journal-<nama>`.

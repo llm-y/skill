@@ -52,8 +52,25 @@ grep -E "Citation .* undefined|Reference .* undefined|find a database entry" bui
 
 Kunci `\cite` yang tidak ada di `.bib` dan DOI yang belum diperiksa: skill `scientific-references`.
 
+## Aturan naskah LaTeX
+
+1. **Build bersih menyeluruh, bukan hanya sitasi:** kompilasi sampai stabil (Tectonic mengulang sendiri) dan pastikan **0 undefined**
+   untuk sitasi dan rujukan silang (`\ref`/`\cref`), 0 berkas gambar hilang, tanpa error. Periksa log, jangan hanya melihat PDF jadi.
+2. **Rujuk lewat `\ref`/`\cref`, bukan manual:** "Figure 3" yang diketik tangan salah saat urutan berubah. Setiap gambar, tabel, dan
+   persamaan penting dirujuk di teks; `\label` sesudah `\caption`.
+3. **Spasi tak-putus `~`** sebelum rujukan dan sitasi: `Figure~\ref{...}`, `...~\cite{...}`.
+4. **Matematika di math mode:** variabel `$n$`, `$\alpha$`; operator tegak (`\mathrm{...}`, `\log`, `\max`); satuan seragam
+   (`siunitx`, atau manual dengan spasi tipis `5\,mm`).
+5. **Tipografi:** kutip ``` ``...'' ```, `\%`, en-dash `--` untuk rentang, baris kosong untuk paragraf (bukan `\\`).
+6. **Angka hasil di teks di-`\input` dari berkas buatan skrip**, bukan diketik, agar tertelusur dan tidak basi.
+7. **Satu kalimat per baris** di sumber: diff git per kalimat, revisi mudah ditinjau.
+8. **Kelas/templat venue tidak diutak-atik:** jangan override margin, spasi, atau huruf; jangan tinggalkan komentar draf panjang di sumber
+   yang diserahkan.
+
 ## Kapan bukan Tectonic
 
+- Mesin Tectonic adalah XeTeX, bukan pdfTeX. Kebanyakan naskah dan templat jalan; templat yang memakai fitur khusus pdfTeX atau
+  Biber bisa gagal. Uji templat penerbit dengan Tectonic dulu; bila gagal, pakai TinyTeX.
 - Naskah yang butuh shell-escape (minted, beberapa paket grafik): mati bawaan di Tectonic (`-Z shell-escape` menyalakannya, tidak untuk
   naskah tak tepercaya); bila paketnya tetap gagal, pakai TinyTeX atau TeX Live.
 - Jurnal yang meminta versi TeX Live tertentu, atau server tanpa internet sama sekali (Tectonic perlu mengunduh paket sekali).
