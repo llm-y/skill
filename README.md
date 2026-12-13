@@ -16,6 +16,22 @@ Katalog: <https://ll.my.id/skill/>.
 | [install-git](skills/install-git/SKILL.md) | Memasang git di Linux, macOS, Windows; identitas dan kunci GitHub |
 | [latex-tectonic](skills/latex-tectonic/SKILL.md) | LaTeX paling ringan dengan Tectonic, tanpa admin |
 | [python-uv](skills/python-uv/SKILL.md) | Python ringan dengan uv: skrip sekali jalan, venv, versi Python |
+| [scientific-figures](skills/scientific-figures/SKILL.md) | Gambar dan tabel publikasi: integritas, huruf pada ukuran cetak, booktabs, tanpa diagram AI |
+
+Dibangkitkan dari [llm-y/instruction](https://github.com/llm-y/instruction) (sumber tunggal, jangan disunting di sini):
+
+| Skill | Sumber | Untuk |
+| :--- | :--- | :--- |
+| [manuscript-integrity](skills/manuscript-integrity/SKILL.md) | `manuscript/README.md` | Core integritas naskah ilmiah |
+| [manuscript-journal](skills/manuscript-journal/SKILL.md) | `manuscript/journal.md` | Artikel jurnal/konferensi |
+| [manuscript-proposal](skills/manuscript-proposal/SKILL.md) | `manuscript/proposal.md` | Proposal, tesis, disertasi |
+| [manuscript-report](skills/manuscript-report/SKILL.md) | `manuscript/laporan.md` | Laporan penelitian/teknis |
+| [manuscript-capstone](skills/manuscript-capstone/SKILL.md) | `manuscript/capstone.md` | Laporan capstone vokasi |
+| [manuscript-revision](skills/manuscript-revision/SKILL.md) | `revisi/README.md` | Revisi sampai camera-ready |
+| [book-isbn](skills/book-isbn/SKILL.md) | `buku/README.md` | Buku ber-ISBN |
+| [book-bukupedia](skills/book-bukupedia/SKILL.md) | `buku/template-bukupedia.md` | Template LaTeX Bukupedia |
+| [agentic-systems](skills/agentic-systems/SKILL.md) | `agentic/README.md` | Sistem AI agentic |
+| [agentic-slr](skills/agentic-slr/SKILL.md) | `agentic/slr.md` | Pipeline SLR (PRISMA) dengan LLM |
 
 ## Pasang
 
@@ -49,6 +65,7 @@ skills/<nama>/scripts/        skrip (Python pustaka standar bila bisa), diuji
 skills/<nama>/assets/         templat
 scripts/bangun.py             validasi + membangun index.html, llms.txt, skills.json, files.txt,
                               .claude-plugin/marketplace.json
+scripts/dari-instruction.py   membangkitkan skill manuscript-*, book-*, agentic-* dari repo instruction
 scripts/uji.py                uji validator dan pasang.sh
 pasang.sh                     pemasang
 ```

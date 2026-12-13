@@ -14,5 +14,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+      - run: git clone --depth 1 https://github.com/llm-y/instruction ../instruction
+      - run: python3 scripts/dari-instruction.py --cek
       - run: python3 scripts/bangun.py --cek
       - run: python3 scripts/uji.py

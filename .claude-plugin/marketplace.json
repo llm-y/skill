@@ -7,6 +7,26 @@
  },
  "plugins": [
   {
+   "name": "agentic-slr",
+   "source": "./skills/agentic-slr",
+   "description": "Systematic literature review (PRISMA) pipelines built with LLMs, on top of agentic-systems: protocol fixed before screening, human gate for every include/exclude decision, two-layer screening, reproducible runs, deduplication by DOI, PRISMA counts. Use when building or running an LLM-assisted SLR. Kata kunci: SLR, tinjauan pustaka sistematis, PRISMA, screening."
+  },
+  {
+   "name": "agentic-systems",
+   "source": "./skills/agentic-systems",
+   "description": "Building LLM-based agentic systems: human-in-the-loop, explainability, neuro-symbolic and multi-tenant invariants, reproducible LLM errors, UX for long AI operations, stable pipeline protocols, state-first debugging, deploy verification, and a testing model. Use when designing or debugging an AI agent or multi-step LLM pipeline. Kata kunci: sistem agentic, agen AI, pipeline LLM, HITL."
+  },
+  {
+   "name": "book-bukupedia",
+   "source": "./skills/book-bukupedia",
+   "description": "Bukupedia publisher LaTeX book template: page size and margins, fonts and paragraphs, headings, figures, tables and references in the template's style, compilation with Tectonic, and a template checklist. Use when a book uses the Bukupedia template. Kata kunci: template Bukupedia, LaTeX buku, penerbit."
+  },
+  {
+   "name": "book-isbn",
+   "source": "./skills/book-isbn",
+   "description": "Writing an ISBN book (textbook, monograph, reference, general, literature): ISBN eligibility, front/main/back matter structure, book narrative, production-readiness audit (no template leftovers), and a self-review verdict. Use when preparing a book manuscript or checking whether it can get an ISBN. Kata kunci: buku ber-ISBN, buku ajar, monograf, naskah buku."
+  },
+  {
    "name": "cli-release",
    "source": "./skills/cli-release",
    "description": "Ship a cross-platform command-line tool safely: local test gate before push, cross-target lint/compile for Windows and macOS from Linux, mutation-checking new tests, CI release that tags last, checksums, one-line installers that set PATH, and post-release install tests from the real download URL. Use when preparing a release, writing or fixing a release workflow or install script, or debugging \"works locally, broken for users\". Kata kunci: rilis, CI, GitHub Actions, installer, PATH, Windows, macOS."
@@ -30,6 +50,36 @@
    "name": "latex-tectonic",
    "source": "./skills/latex-tectonic",
    "description": "Compile LaTeX with the lightest setup: Tectonic, a single binary (10 MB download) with no admin rights that downloads only the packages a document uses, runs BibTeX/Biber and reruns automatically. Covers installing it on Linux, macOS, and Windows, compiling, reading errors (undefined citations/references), and when to fall back to TinyTeX or TeX Live. Use when LaTeX/pdflatex/latexmk is missing, when a .tex file must be built or checked, or when the user wants a light LaTeX install. Kata kunci: pasang LaTeX ringan, kompilasi tex, pdflatex tidak ada, Tectonic."
+  },
+  {
+   "name": "manuscript-capstone",
+   "source": "./skills/manuscript-capstone",
+   "description": "Vocational capstone project report rules on top of manuscript-integrity: partner requirements, staged three-project model and profiles, engineering evidence (repository, CI, testing, acceptance tests), team contribution, honest limitations. Use when writing or checking a capstone report (D3/D4/applied bachelor). Kata kunci: capstone, laporan proyek vokasi, D4, sarjana terapan."
+  },
+  {
+   "name": "manuscript-integrity",
+   "source": "./skills/manuscript-integrity",
+   "description": "Core academic-integrity rules for any scientific manuscript (journal article, proposal, thesis, dissertation, report): every citation verified, every number traceable to real data and runs, argument rigour, de-AI prose style, natural Indonesian academic terms, figures, LaTeX with Tectonic, and a final checklist. Use whenever writing, editing, or checking an academic manuscript; the manuscript-* skills build on it. Kata kunci: naskah ilmiah, integritas akademik, sitasi, klaim sesuai bukti, de-AI."
+  },
+  {
+   "name": "manuscript-journal",
+   "source": "./skills/manuscript-journal",
+   "description": "Journal or conference article rules on top of manuscript-integrity: overall narrative, IMRaD content per section, methodological and statistical rigour (leakage, fair baselines, multiple comparisons, ablation, reproducibility pack), publication ethics and target-journal compliance, handling reviews. Use when writing or polishing a paper for a reputable journal or conference. Kata kunci: artikel jurnal, paper, IMRaD, jurnal bereputasi, Scopus."
+  },
+  {
+   "name": "manuscript-proposal",
+   "source": "./skills/manuscript-proposal",
+   "description": "Research proposal, thesis, or dissertation proposal rules on top of manuscript-integrity: planned work in future tense, no fabricated preliminary results, feasibility, risk and fallback narrative, defence preparation. Use when drafting or checking a research proposal or chapters 1-3 of a thesis/dissertation. Kata kunci: proposal penelitian, disertasi, tesis, bab 1-3."
+  },
+  {
+   "name": "manuscript-report",
+   "source": "./skills/manuscript-report",
+   "description": "Research or technical report rules on top of manuscript-integrity: completed work in past tense, consistency between summary, body, tables and appendices, null results reported, outputs evidenced. Use when writing a research report, final grant report, or technical report. Kata kunci: laporan penelitian, laporan akhir hibah, laporan teknis."
+  },
+  {
+   "name": "manuscript-revision",
+   "source": "./skills/manuscript-revision",
+   "description": "Revising a reviewed manuscript up to camera-ready: archive reviewer comments verbatim, answer point by point with quoted evidence, keep quotes in the response letter verbatim, cut to page limits without losing content, delete sections and floats safely, report changes. Use when a paper has reviewer comments, a response letter, or a camera-ready deadline. Kata kunci: revisi naskah, tanggapan reviewer, response letter, camera-ready."
   },
   {
    "name": "paired-experiments",

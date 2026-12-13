@@ -6,6 +6,62 @@
  "install": "curl -fsSL https://ll.my.id/skill/pasang.sh | sh -s <name>",
  "skills": [
   {
+   "name": "agentic-slr",
+   "title": "Overlay: Pipeline SLR (Systematic Literature Review)",
+   "description": "Systematic literature review (PRISMA) pipelines built with LLMs, on top of agentic-systems: protocol fixed before screening, human gate for every include/exclude decision, two-layer screening, reproducible runs, deduplication by DOI, PRISMA counts. Use when building or running an LLM-assisted SLR. Kata kunci: SLR, tinjauan pustaka sistematis, PRISMA, screening.",
+   "url": "https://ll.my.id/skill/skills/agentic-slr/SKILL.md",
+   "source": "https://github.com/llm-y/skill/tree/main/skills/agentic-slr",
+   "files": [
+    {
+     "path": "SKILL.md",
+     "url": "https://ll.my.id/skill/skills/agentic-slr/SKILL.md",
+     "sha256": "cb9be2afdf616f871ff7881de3d6671dc32c768f3fe2b7e1eccd57949fc54758"
+    }
+   ]
+  },
+  {
+   "name": "agentic-systems",
+   "title": "Instruction: Pembangunan Sistem AI Agentic (Core)",
+   "description": "Building LLM-based agentic systems: human-in-the-loop, explainability, neuro-symbolic and multi-tenant invariants, reproducible LLM errors, UX for long AI operations, stable pipeline protocols, state-first debugging, deploy verification, and a testing model. Use when designing or debugging an AI agent or multi-step LLM pipeline. Kata kunci: sistem agentic, agen AI, pipeline LLM, HITL.",
+   "url": "https://ll.my.id/skill/skills/agentic-systems/SKILL.md",
+   "source": "https://github.com/llm-y/skill/tree/main/skills/agentic-systems",
+   "files": [
+    {
+     "path": "SKILL.md",
+     "url": "https://ll.my.id/skill/skills/agentic-systems/SKILL.md",
+     "sha256": "bfd620e1a3bce80e12dd9dbfa6137d8fd895bc026cda4c09f7c47ac62cca93b4"
+    }
+   ]
+  },
+  {
+   "name": "book-bukupedia",
+   "title": "Overlay: Template Buku Bukupedia (LaTeX)",
+   "description": "Bukupedia publisher LaTeX book template: page size and margins, fonts and paragraphs, headings, figures, tables and references in the template's style, compilation with Tectonic, and a template checklist. Use when a book uses the Bukupedia template. Kata kunci: template Bukupedia, LaTeX buku, penerbit.",
+   "url": "https://ll.my.id/skill/skills/book-bukupedia/SKILL.md",
+   "source": "https://github.com/llm-y/skill/tree/main/skills/book-bukupedia",
+   "files": [
+    {
+     "path": "SKILL.md",
+     "url": "https://ll.my.id/skill/skills/book-bukupedia/SKILL.md",
+     "sha256": "23401217746c22169426f1fb820462cb8f0a2ae97614da4b25cad35f9c5fb1ba"
+    }
+   ]
+  },
+  {
+   "name": "book-isbn",
+   "title": "Instruction: Penyusunan Buku ber-ISBN (Core)",
+   "description": "Writing an ISBN book (textbook, monograph, reference, general, literature): ISBN eligibility, front/main/back matter structure, book narrative, production-readiness audit (no template leftovers), and a self-review verdict. Use when preparing a book manuscript or checking whether it can get an ISBN. Kata kunci: buku ber-ISBN, buku ajar, monograf, naskah buku.",
+   "url": "https://ll.my.id/skill/skills/book-isbn/SKILL.md",
+   "source": "https://github.com/llm-y/skill/tree/main/skills/book-isbn",
+   "files": [
+    {
+     "path": "SKILL.md",
+     "url": "https://ll.my.id/skill/skills/book-isbn/SKILL.md",
+     "sha256": "336002f0188d4120232b80cb581cd5571302e255a4df5f2151e7ddd7499b9e2d"
+    }
+   ]
+  },
+  {
    "name": "cli-release",
    "title": "Rilis CLI lintas platform",
    "description": "Ship a cross-platform command-line tool safely: local test gate before push, cross-target lint/compile for Windows and macOS from Linux, mutation-checking new tests, CI release that tags last, checksums, one-line installers that set PATH, and post-release install tests from the real download URL. Use when preparing a release, writing or fixing a release workflow or install script, or debugging \"works locally, broken for users\". Kata kunci: rilis, CI, GitHub Actions, installer, PATH, Windows, macOS.",
@@ -92,6 +148,90 @@
      "path": "SKILL.md",
      "url": "https://ll.my.id/skill/skills/latex-tectonic/SKILL.md",
      "sha256": "ebd9fa030f7bc64d9e0bf82c0baa06447b2eccc93ea7c4ccdda67bac0af21b00"
+    }
+   ]
+  },
+  {
+   "name": "manuscript-capstone",
+   "title": "Overlay: Laporan Capstone Project (Vokasi)",
+   "description": "Vocational capstone project report rules on top of manuscript-integrity: partner requirements, staged three-project model and profiles, engineering evidence (repository, CI, testing, acceptance tests), team contribution, honest limitations. Use when writing or checking a capstone report (D3/D4/applied bachelor). Kata kunci: capstone, laporan proyek vokasi, D4, sarjana terapan.",
+   "url": "https://ll.my.id/skill/skills/manuscript-capstone/SKILL.md",
+   "source": "https://github.com/llm-y/skill/tree/main/skills/manuscript-capstone",
+   "files": [
+    {
+     "path": "SKILL.md",
+     "url": "https://ll.my.id/skill/skills/manuscript-capstone/SKILL.md",
+     "sha256": "233caa414a7bf6b8a867a61d1e84b27969e7f747d8278e8e05e79f839ee54e2e"
+    }
+   ]
+  },
+  {
+   "name": "manuscript-integrity",
+   "title": "Instruction: Integritas Akademik Penulisan Ilmiah (Core)",
+   "description": "Core academic-integrity rules for any scientific manuscript (journal article, proposal, thesis, dissertation, report): every citation verified, every number traceable to real data and runs, argument rigour, de-AI prose style, natural Indonesian academic terms, figures, LaTeX with Tectonic, and a final checklist. Use whenever writing, editing, or checking an academic manuscript; the manuscript-* skills build on it. Kata kunci: naskah ilmiah, integritas akademik, sitasi, klaim sesuai bukti, de-AI.",
+   "url": "https://ll.my.id/skill/skills/manuscript-integrity/SKILL.md",
+   "source": "https://github.com/llm-y/skill/tree/main/skills/manuscript-integrity",
+   "files": [
+    {
+     "path": "SKILL.md",
+     "url": "https://ll.my.id/skill/skills/manuscript-integrity/SKILL.md",
+     "sha256": "75c499de2c5432b0a7ab0edfac0da88d7f97652157573e72a1914dad21b38fdb"
+    }
+   ]
+  },
+  {
+   "name": "manuscript-journal",
+   "title": "Overlay: Artikel Jurnal Bereputasi Tinggi",
+   "description": "Journal or conference article rules on top of manuscript-integrity: overall narrative, IMRaD content per section, methodological and statistical rigour (leakage, fair baselines, multiple comparisons, ablation, reproducibility pack), publication ethics and target-journal compliance, handling reviews. Use when writing or polishing a paper for a reputable journal or conference. Kata kunci: artikel jurnal, paper, IMRaD, jurnal bereputasi, Scopus.",
+   "url": "https://ll.my.id/skill/skills/manuscript-journal/SKILL.md",
+   "source": "https://github.com/llm-y/skill/tree/main/skills/manuscript-journal",
+   "files": [
+    {
+     "path": "SKILL.md",
+     "url": "https://ll.my.id/skill/skills/manuscript-journal/SKILL.md",
+     "sha256": "f88bd3a0c5919f71ea41793d67713dc84c2ad7f4ca76f32e7b9af4e4d5cccebc"
+    }
+   ]
+  },
+  {
+   "name": "manuscript-proposal",
+   "title": "Overlay: Proposal Penelitian, Disertasi & Tesis",
+   "description": "Research proposal, thesis, or dissertation proposal rules on top of manuscript-integrity: planned work in future tense, no fabricated preliminary results, feasibility, risk and fallback narrative, defence preparation. Use when drafting or checking a research proposal or chapters 1-3 of a thesis/dissertation. Kata kunci: proposal penelitian, disertasi, tesis, bab 1-3.",
+   "url": "https://ll.my.id/skill/skills/manuscript-proposal/SKILL.md",
+   "source": "https://github.com/llm-y/skill/tree/main/skills/manuscript-proposal",
+   "files": [
+    {
+     "path": "SKILL.md",
+     "url": "https://ll.my.id/skill/skills/manuscript-proposal/SKILL.md",
+     "sha256": "47973e40fd2be4d1380bcbc86a1c374906225958a861bf282accb4c9020609d3"
+    }
+   ]
+  },
+  {
+   "name": "manuscript-report",
+   "title": "Overlay: Laporan Penelitian & Teknis",
+   "description": "Research or technical report rules on top of manuscript-integrity: completed work in past tense, consistency between summary, body, tables and appendices, null results reported, outputs evidenced. Use when writing a research report, final grant report, or technical report. Kata kunci: laporan penelitian, laporan akhir hibah, laporan teknis.",
+   "url": "https://ll.my.id/skill/skills/manuscript-report/SKILL.md",
+   "source": "https://github.com/llm-y/skill/tree/main/skills/manuscript-report",
+   "files": [
+    {
+     "path": "SKILL.md",
+     "url": "https://ll.my.id/skill/skills/manuscript-report/SKILL.md",
+     "sha256": "555132b12cbf70d8bb0808575fd51fad9ae59863e75d0d2d096e192c138ca321"
+    }
+   ]
+  },
+  {
+   "name": "manuscript-revision",
+   "title": "Instruction: Revisi Naskah & Tanggapan Reviewer (Core)",
+   "description": "Revising a reviewed manuscript up to camera-ready: archive reviewer comments verbatim, answer point by point with quoted evidence, keep quotes in the response letter verbatim, cut to page limits without losing content, delete sections and floats safely, report changes. Use when a paper has reviewer comments, a response letter, or a camera-ready deadline. Kata kunci: revisi naskah, tanggapan reviewer, response letter, camera-ready.",
+   "url": "https://ll.my.id/skill/skills/manuscript-revision/SKILL.md",
+   "source": "https://github.com/llm-y/skill/tree/main/skills/manuscript-revision",
+   "files": [
+    {
+     "path": "SKILL.md",
+     "url": "https://ll.my.id/skill/skills/manuscript-revision/SKILL.md",
+     "sha256": "90d02cb3e278960cd576b182221ee61337da7ee9e6a3d960d6b8b6c69734ec93"
     }
    ]
   },

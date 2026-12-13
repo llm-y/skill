@@ -18,9 +18,17 @@ tanpa itu Jekyll mengubah `SKILL.md` ber-frontmatter menjadi HTML dan `.md` ment
 - Skrip: Python pustaka standar bila bisa (dependensi disebut di `compatibility` dan docstring), dijalankan dengan `python3 -I`,
   dan diuji pada contoh nyata sebelum commit.
 
+## Skill dari repo instruction
+
+`manuscript-*`, `book-*`, `agentic-*` dibangkitkan dari `llm-y/instruction` oleh `scripts/dari-instruction.py` (peta nama -> berkas dan
+description ada di skrip itu). **Jangan sunting `SKILL.md`-nya di sini**: sunting berkas di repo instruction, lalu
+`python3 scripts/dari-instruction.py` (bawaan membaca `../instruction`) dan `python3 scripts/bangun.py`. CI meng-clone instruction dan
+menjalankan `--cek`, jadi skill yang tertinggal dari sumbernya menggagalkan CI.
+
 ## Sebelum commit
 
 ```sh
+python3 scripts/dari-instruction.py --cek   # skill dari instruction masih sama dengan sumbernya
 python3 scripts/bangun.py    # validasi + index.html, llms.txt, skills.json, files.txt, .claude-plugin/marketplace.json
 claude plugin validate .     # bila Claude Code terpasang
 python3 scripts/uji.py       # validator dan pasang.sh (tanpa jaringan)
