@@ -79,6 +79,17 @@ Add-Content -Path C:\ProgramData\ssh\administrators_authorized_keys -Value '<isi
 icacls.exe "C:\ProgramData\ssh\administrators_authorized_keys" /inheritance:r /grant "Administrators:F" /grant "SYSTEM:F"
 ```
 
+Dari komputer pengelola (Windows tidak punya `ssh-copy-id`), dengan password akun Windows sekali ini:
+
+```sh
+scp ~/.ssh/id_ed25519.pub <user>@<alamat>:C:/ProgramData/ssh/administrators_authorized_keys      # menimpa: hanya untuk kunci pertama
+ssh <user>@<alamat> 'icacls C:\ProgramData\ssh\administrators_authorized_keys /inheritance:r /grant *S-1-5-32-544:F /grant *S-1-5-18:F'
+ssh -o PasswordAuthentication=no <user>@<alamat> whoami        # harus masuk tanpa password
+```
+
+`*S-1-5-32-544` (Administrators) dan `*S-1-5-18` (SYSTEM) adalah SID, jadi tetap benar di Windows berbahasa lain. Jangan menulis kunci
+dengan `echo ... > berkas` di PowerShell 5: hasilnya UTF-16 dan sshd tidak bisa membacanya; pakai `Add-Content`/`Set-Content -Encoding ascii`.
+
 Akun biasa (bukan admin) memakai `C:\Users\<user>\.ssh\authorized_keys`. Kunci admin yang ditaruh di `~\.ssh\authorized_keys`
 diabaikan diam-diam, begitu juga `administrators_authorized_keys` dengan ACL yang lebih longgar: penyebab paling umum "kunci ditolak".
 
