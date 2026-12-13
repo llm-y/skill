@@ -7,13 +7,22 @@
 Aturan frontmatter mengikuti https://agentskills.io/specification: `name` 1-64 karakter a-z 0-9 dan '-', tidak diawali/diakhiri '-',
 tanpa '--', sama dengan nama folder; `description` 1-1024 karakter. Tanpa dependensi di luar pustaka standar.
 """
-import hashlib, html, json, re, sys
+import hashlib, html, importlib.util, json, re, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 BASE = "https://ll.my.id/skill"
 REPO = "https://github.com/llm-y/skill"
 NAME = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
+
+
+def cores():
+    """Skill dari llm-y/instruction -> skill core-nya (core menunjuk dirinya sendiri), dari peta di dari-instruction.py. Dipakai pemasang
+    (mis. `llmy skill pasang manuscript-journal`) untuk ikut memasang instruksi inti: ke AGENTS.md atau sebagai skill."""
+    spec = importlib.util.spec_from_file_location("dari_instruction", ROOT / "scripts/dari-instruction.py")
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    return {n: (core or n) for n, (_, core, _) in m.PETA.items()}
 
 
 def frontmatter(text):
@@ -38,7 +47,7 @@ def frontmatter(text):
 
 
 def load():
-    skills, errs = [], []
+    skills, errs, core_of = [], [], cores()
     for d in sorted((ROOT / "skills").iterdir()):
         if not d.is_dir():
             continue
@@ -65,11 +74,14 @@ def load():
                 errs.append(f"{d.name}: rujukan {ref} tidak ada")
         files = sorted(str(p.relative_to(d)) for p in d.rglob("*") if p.is_file() and "__pycache__" not in p.parts)
         title = re.sub(r"[*_`]", "", next((l[2:].strip() for l in body.splitlines() if l.startswith("# ")), name))
+        extra = {"core": core_of[name]} if name in core_of else {}
         skills.append({
-            "name": name, "title": title, "description": desc,
+            "name": name, "title": title, "description": desc, **extra,
             "url": f"{BASE}/skills/{name}/SKILL.md", "source": f"{REPO}/tree/main/skills/{name}",
             "files": [{"path": p, "url": f"{BASE}/skills/{name}/{p}", "sha256": hashlib.sha256((d / p).read_bytes()).hexdigest()} for p in files],
         })
+    names = {s["name"] for s in skills}
+    errs += [f"{n}: core {c} tidak ada di skills/" for n, c in core_of.items() if c not in names or n not in names]
     return skills, errs
 
 
@@ -78,7 +90,8 @@ def llms_txt(skills):
            "> Kumpulan Agent Skills (SKILL.md, format agentskills.io) dari proyek llmy: rujukan ilmiah tanpa karang, eksperimen "
            "berpasangan, PDF artikel ilmiah, rilis CLI, dan gaya penulisan per jurnal. Deskripsi berbahasa Inggris, isi berbahasa Indonesia.", "",
            f"Indeks mesin: {BASE}/skills.json (name, description, url SKILL.md, daftar berkas + sha256). "
-           f"Pasang satu skill: `curl -fsSL {BASE}/pasang.sh | sh -s <name>` (bawaan ke ~/.claude/skills; SKILL_DIR untuk folder lain), "
+           f"Pasang satu skill: `llmy skill pasang <name>` (llmy, ke .agents/skills proyek; skill ber-`core` juga memasang instruksi intinya), "
+           f"atau `curl -fsSL {BASE}/pasang.sh | sh -s <name>` (bawaan ke ~/.claude/skills; SKILL_DIR untuk folder lain), "
            "atau di Claude Code: `/plugin marketplace add llm-y/skill` lalu `/plugin install <name>@llm-y-skills`. "
            "Pilih skill dari description-nya, lalu baca SKILL.md-nya sebelum bekerja.", "", "## Skills", ""]
     out += [f"- [{s['name']}]({s['url']}): {s['description']}" for s in skills]
@@ -116,7 +129,10 @@ def index_html(skills):
       Deskripsi berbahasa Inggris agar mudah dipilih agent; isi berbahasa Indonesia.</p>
     <p><strong>Untuk agent:</strong> baca <a href="llms.txt">llms.txt</a> atau <a href="skills.json">skills.json</a>, pilih skill dari
       <code>description</code>, lalu ambil <code>SKILL.md</code> dan berkas di daftarnya (sha256 tersedia).</p>
-    <p><strong>Pasang:</strong> <code>curl -fsSL {BASE}/pasang.sh | sh -s &lt;nama&gt;</code> memasang ke <code>~/.claude/skills/&lt;nama&gt;</code>;
+    <p><strong>Pasang di <a href="https://ll.my.id">llmy</a>:</strong> <code>llmy skill pasang &lt;nama&gt;</code> (atau <code>/skill</code> di chat)
+      memasang ke <code>.agents/skills</code> proyek; skill dari <a href="https://ll.my.id/instruction/">instruction</a> ikut memasang
+      instruksi intinya ke <code>AGENTS.md</code> bila proyek belum punya. llmy juga menawarkan skill yang cocok dengan permintaan.</p>
+    <p><strong>Pasang (agent lain):</strong> <code>curl -fsSL {BASE}/pasang.sh | sh -s &lt;nama&gt;</code> memasang ke <code>~/.claude/skills/&lt;nama&gt;</code>;
       folder lain lewat <code>SKILL_DIR</code>, mis. <code>SKILL_DIR=.agents/skills</code>. Di Claude Code:
       <code>/plugin marketplace add llm-y/skill</code> lalu <code>/plugin install &lt;nama&gt;@llm-y-skills</code>.
       Sumber: <a href="{REPO}">{REPO}</a> (GPL-3.0).</p>

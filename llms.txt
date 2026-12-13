@@ -2,7 +2,7 @@
 
 > Kumpulan Agent Skills (SKILL.md, format agentskills.io) dari proyek llmy: rujukan ilmiah tanpa karang, eksperimen berpasangan, PDF artikel ilmiah, rilis CLI, dan gaya penulisan per jurnal. Deskripsi berbahasa Inggris, isi berbahasa Indonesia.
 
-Indeks mesin: https://ll.my.id/skill/skills.json (name, description, url SKILL.md, daftar berkas + sha256). Pasang satu skill: `curl -fsSL https://ll.my.id/skill/pasang.sh | sh -s <name>` (bawaan ke ~/.claude/skills; SKILL_DIR untuk folder lain), atau di Claude Code: `/plugin marketplace add llm-y/skill` lalu `/plugin install <name>@llm-y-skills`. Pilih skill dari description-nya, lalu baca SKILL.md-nya sebelum bekerja.
+Indeks mesin: https://ll.my.id/skill/skills.json (name, description, url SKILL.md, daftar berkas + sha256). Pasang satu skill: `llmy skill pasang <name>` (llmy, ke .agents/skills proyek; skill ber-`core` juga memasang instruksi intinya), atau `curl -fsSL https://ll.my.id/skill/pasang.sh | sh -s <name>` (bawaan ke ~/.claude/skills; SKILL_DIR untuk folder lain), atau di Claude Code: `/plugin marketplace add llm-y/skill` lalu `/plugin install <name>@llm-y-skills`. Pilih skill dari description-nya, lalu baca SKILL.md-nya sebelum bekerja.
 
 ## Skills
 

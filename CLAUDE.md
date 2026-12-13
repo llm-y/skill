@@ -23,7 +23,9 @@ tanpa itu Jekyll mengubah `SKILL.md` ber-frontmatter menjadi HTML dan `.md` ment
 `manuscript-*`, `book-*`, `agentic-*` dibangkitkan dari `llm-y/instruction` oleh `scripts/dari-instruction.py` (peta nama -> berkas dan
 description ada di skrip itu). **Jangan sunting `SKILL.md`-nya di sini**: sunting berkas di repo instruction, lalu
 `python3 scripts/dari-instruction.py` (bawaan membaca `../instruction`) dan `python3 scripts/bangun.py`. CI meng-clone instruction dan
-menjalankan `--cek`, jadi skill yang tertinggal dari sumbernya menggagalkan CI.
+menjalankan `--cek`, jadi skill yang tertinggal dari sumbernya menggagalkan CI. `bangun.py` menulis field `core` (skill inti tiap skill dari
+instruction, dari `PETA`) ke `skills.json`: `llmy skill pasang` memakainya untuk ikut memasang instruksi inti (ke `AGENTS.md` atau sebagai skill).
+Jangan mengganti nama field itu tanpa mengubah `agent/src/katalog.rs`.
 
 ## Sebelum commit
 

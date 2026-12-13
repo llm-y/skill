@@ -9,6 +9,7 @@
    "name": "agentic-slr",
    "title": "Overlay: Pipeline SLR (Systematic Literature Review)",
    "description": "Systematic literature review (PRISMA) pipelines built with LLMs, on top of agentic-systems: protocol fixed before screening, human gate for every include/exclude decision, two-layer screening, reproducible runs, deduplication by DOI, PRISMA counts. Use when building or running an LLM-assisted SLR. Kata kunci: SLR, tinjauan pustaka sistematis, PRISMA, screening.",
+   "core": "agentic-systems",
    "url": "https://ll.my.id/skill/skills/agentic-slr/SKILL.md",
    "source": "https://github.com/llm-y/skill/tree/main/skills/agentic-slr",
    "files": [
@@ -23,6 +24,7 @@
    "name": "agentic-systems",
    "title": "Instruction: Pembangunan Sistem AI Agentic (Core)",
    "description": "Building LLM-based agentic systems: human-in-the-loop, explainability, neuro-symbolic and multi-tenant invariants, reproducible LLM errors, UX for long AI operations, stable pipeline protocols, state-first debugging, deploy verification, and a testing model. Use when designing or debugging an AI agent or multi-step LLM pipeline. Kata kunci: sistem agentic, agen AI, pipeline LLM, HITL.",
+   "core": "agentic-systems",
    "url": "https://ll.my.id/skill/skills/agentic-systems/SKILL.md",
    "source": "https://github.com/llm-y/skill/tree/main/skills/agentic-systems",
    "files": [
@@ -37,6 +39,7 @@
    "name": "book-bukupedia",
    "title": "Overlay: Template Buku Bukupedia (LaTeX)",
    "description": "Bukupedia publisher LaTeX book template: page size and margins, fonts and paragraphs, headings, figures, tables and references in the template's style, compilation with Tectonic, and a template checklist. Use when a book uses the Bukupedia template. Kata kunci: template Bukupedia, LaTeX buku, penerbit.",
+   "core": "book-isbn",
    "url": "https://ll.my.id/skill/skills/book-bukupedia/SKILL.md",
    "source": "https://github.com/llm-y/skill/tree/main/skills/book-bukupedia",
    "files": [
@@ -51,6 +54,7 @@
    "name": "book-isbn",
    "title": "Instruction: Penyusunan Buku ber-ISBN (Core)",
    "description": "Writing an ISBN book (textbook, monograph, reference, general, literature): ISBN eligibility, front/main/back matter structure, book narrative, production-readiness audit (no template leftovers), and a self-review verdict. Use when preparing a book manuscript or checking whether it can get an ISBN. Kata kunci: buku ber-ISBN, buku ajar, monograf, naskah buku.",
+   "core": "book-isbn",
    "url": "https://ll.my.id/skill/skills/book-isbn/SKILL.md",
    "source": "https://github.com/llm-y/skill/tree/main/skills/book-isbn",
    "files": [
@@ -155,6 +159,7 @@
    "name": "manuscript-capstone",
    "title": "Overlay: Laporan Capstone Project (Vokasi)",
    "description": "Vocational capstone project report rules on top of manuscript-integrity: partner requirements, staged three-project model and profiles, engineering evidence (repository, CI, testing, acceptance tests), team contribution, honest limitations. Use when writing or checking a capstone report (D3/D4/applied bachelor). Kata kunci: capstone, laporan proyek vokasi, D4, sarjana terapan.",
+   "core": "manuscript-integrity",
    "url": "https://ll.my.id/skill/skills/manuscript-capstone/SKILL.md",
    "source": "https://github.com/llm-y/skill/tree/main/skills/manuscript-capstone",
    "files": [
@@ -169,13 +174,14 @@
    "name": "manuscript-integrity",
    "title": "Instruction: Integritas Akademik Penulisan Ilmiah (Core)",
    "description": "Core academic-integrity rules for any scientific manuscript (journal article, proposal, thesis, dissertation, report): every citation verified, every number traceable to real data and runs, argument rigour, de-AI prose style, natural Indonesian academic terms, figures, LaTeX with Tectonic, and a final checklist. Use whenever writing, editing, or checking an academic manuscript; the manuscript-* skills build on it. Kata kunci: naskah ilmiah, integritas akademik, sitasi, klaim sesuai bukti, de-AI.",
+   "core": "manuscript-integrity",
    "url": "https://ll.my.id/skill/skills/manuscript-integrity/SKILL.md",
    "source": "https://github.com/llm-y/skill/tree/main/skills/manuscript-integrity",
    "files": [
     {
      "path": "SKILL.md",
      "url": "https://ll.my.id/skill/skills/manuscript-integrity/SKILL.md",
-     "sha256": "75c499de2c5432b0a7ab0edfac0da88d7f97652157573e72a1914dad21b38fdb"
+     "sha256": "ce7e3657ffe33c38431dd198a05804ad7e4772cdf61356c9ff952ffa0fc66515"
     }
    ]
   },
@@ -183,6 +189,7 @@
    "name": "manuscript-journal",
    "title": "Overlay: Artikel Jurnal Bereputasi Tinggi",
    "description": "Journal or conference article rules on top of manuscript-integrity: overall narrative, IMRaD content per section, methodological and statistical rigour (leakage, fair baselines, multiple comparisons, ablation, reproducibility pack), publication ethics and target-journal compliance, handling reviews. Use when writing or polishing a paper for a reputable journal or conference. Kata kunci: artikel jurnal, paper, IMRaD, jurnal bereputasi, Scopus.",
+   "core": "manuscript-integrity",
    "url": "https://ll.my.id/skill/skills/manuscript-journal/SKILL.md",
    "source": "https://github.com/llm-y/skill/tree/main/skills/manuscript-journal",
    "files": [
@@ -197,6 +204,7 @@
    "name": "manuscript-proposal",
    "title": "Overlay: Proposal Penelitian, Disertasi & Tesis",
    "description": "Research proposal, thesis, or dissertation proposal rules on top of manuscript-integrity: planned work in future tense, no fabricated preliminary results, feasibility, risk and fallback narrative, defence preparation. Use when drafting or checking a research proposal or chapters 1-3 of a thesis/dissertation. Kata kunci: proposal penelitian, disertasi, tesis, bab 1-3.",
+   "core": "manuscript-integrity",
    "url": "https://ll.my.id/skill/skills/manuscript-proposal/SKILL.md",
    "source": "https://github.com/llm-y/skill/tree/main/skills/manuscript-proposal",
    "files": [
@@ -211,6 +219,7 @@
    "name": "manuscript-report",
    "title": "Overlay: Laporan Penelitian & Teknis",
    "description": "Research or technical report rules on top of manuscript-integrity: completed work in past tense, consistency between summary, body, tables and appendices, null results reported, outputs evidenced. Use when writing a research report, final grant report, or technical report. Kata kunci: laporan penelitian, laporan akhir hibah, laporan teknis.",
+   "core": "manuscript-integrity",
    "url": "https://ll.my.id/skill/skills/manuscript-report/SKILL.md",
    "source": "https://github.com/llm-y/skill/tree/main/skills/manuscript-report",
    "files": [
@@ -225,6 +234,7 @@
    "name": "manuscript-revision",
    "title": "Instruction: Revisi Naskah & Tanggapan Reviewer (Core)",
    "description": "Revising a reviewed manuscript up to camera-ready: archive reviewer comments verbatim, answer point by point with quoted evidence, keep quotes in the response letter verbatim, cut to page limits without losing content, delete sections and floats safely, report changes. Use when a paper has reviewer comments, a response letter, or a camera-ready deadline. Kata kunci: revisi naskah, tanggapan reviewer, response letter, camera-ready.",
+   "core": "manuscript-integrity",
    "url": "https://ll.my.id/skill/skills/manuscript-revision/SKILL.md",
    "source": "https://github.com/llm-y/skill/tree/main/skills/manuscript-revision",
    "files": [

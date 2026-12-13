@@ -16,7 +16,10 @@
       Deskripsi berbahasa Inggris agar mudah dipilih agent; isi berbahasa Indonesia.</p>
     <p><strong>Untuk agent:</strong> baca <a href="llms.txt">llms.txt</a> atau <a href="skills.json">skills.json</a>, pilih skill dari
       <code>description</code>, lalu ambil <code>SKILL.md</code> dan berkas di daftarnya (sha256 tersedia).</p>
-    <p><strong>Pasang:</strong> <code>curl -fsSL https://ll.my.id/skill/pasang.sh | sh -s &lt;nama&gt;</code> memasang ke <code>~/.claude/skills/&lt;nama&gt;</code>;
+    <p><strong>Pasang di <a href="https://ll.my.id">llmy</a>:</strong> <code>llmy skill pasang &lt;nama&gt;</code> (atau <code>/skill</code> di chat)
+      memasang ke <code>.agents/skills</code> proyek; skill dari <a href="https://ll.my.id/instruction/">instruction</a> ikut memasang
+      instruksi intinya ke <code>AGENTS.md</code> bila proyek belum punya. llmy juga menawarkan skill yang cocok dengan permintaan.</p>
+    <p><strong>Pasang (agent lain):</strong> <code>curl -fsSL https://ll.my.id/skill/pasang.sh | sh -s &lt;nama&gt;</code> memasang ke <code>~/.claude/skills/&lt;nama&gt;</code>;
       folder lain lewat <code>SKILL_DIR</code>, mis. <code>SKILL_DIR=.agents/skills</code>. Di Claude Code:
       <code>/plugin marketplace add llm-y/skill</code> lalu <code>/plugin install &lt;nama&gt;@llm-y-skills</code>.
       Sumber: <a href="https://github.com/llm-y/skill">https://github.com/llm-y/skill</a> (GPL-3.0).</p>

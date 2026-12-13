@@ -19,8 +19,8 @@ Gabungkan dengan SATU overlay, lalu simpan sebagai file instruction AI Anda (`CL
 | Laporan penelitian / teknis | [`laporan.md`](https://raw.githubusercontent.com/llm-y/instruction/main/manuscript/laporan.md) | `manuscript-report` |
 | Capstone vokasi | [`capstone.md`](https://raw.githubusercontent.com/llm-y/instruction/main/manuscript/capstone.md) | `manuscript-capstone` |
 
-**Agent yang membaca skill** (llmy, Claude Code): simpan file ini saja sebagai `AGENTS.md`/`CLAUDE.md`, lalu pasang overlay sebagai skill
-(`curl -fsSL https://ll.my.id/skill/pasang.sh | SKILL_DIR=.agents/skills sh -s manuscript-journal`); agent membukanya saat dibutuhkan.
+**Agent yang membaca skill:** di llmy cukup `llmy skill pasang manuscript-journal` (overlay jadi skill, file ini jadi `AGENTS.md` bila
+belum ada). Agent lain: simpan file ini sebagai `AGENTS.md`/`CLAUDE.md`, overlay lewat `https://ll.my.id/skill/pasang.sh`.
 
 > **Diakses via web?** Ini **core**: ambil juga SATU overlay di atas (tanya bila ragu). Mentah:
 > `https://raw.githubusercontent.com/llm-y/instruction/main/manuscript/<file>`. **Rincian prosedur** ada di skill
