@@ -79,7 +79,11 @@ Add-Content -Path C:\ProgramData\ssh\administrators_authorized_keys -Value '<isi
 icacls.exe "C:\ProgramData\ssh\administrators_authorized_keys" /inheritance:r /grant "Administrators:F" /grant "SYSTEM:F"
 ```
 
-Akun biasa (bukan admin) memakai `C:\Users\<user>\.ssh\authorized_keys`. Uji dengan sesi baru, lalu matikan password di
+Akun biasa (bukan admin) memakai `C:\Users\<user>\.ssh\authorized_keys`. Kunci admin yang ditaruh di `~\.ssh\authorized_keys`
+diabaikan diam-diam, begitu juga `administrators_authorized_keys` dengan ACL yang lebih longgar: penyebab paling umum "kunci ditolak".
+
+Sesi SSH akun anggota Administrators sudah berhak admin penuh (tanpa jendela UAC), jadi `bcdedit`, `diskpart`, dan pengaturan layanan
+bisa dijalankan langsung. Periksa dari komputer pengelola: `ssh <alias> "net session >nul 2>&1 && echo admin || echo bukan-admin"`. Uji dengan sesi baru, lalu matikan password di
 `C:\ProgramData\ssh\sshd_config` (`PasswordAuthentication no`) dan `Restart-Service sshd`. Shell bawaan SSH adalah `cmd.exe`; untuk
 PowerShell: `New-ItemProperty -Path "HKLM:\SOFTWARE\OpenSSH" -Name DefaultShell -Value "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force`.
 
