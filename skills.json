@@ -16,7 +16,7 @@
     {
      "path": "SKILL.md",
      "url": "https://ll.my.id/skill/skills/agentic-slr/SKILL.md",
-     "sha256": "c20604142e87dd29120eae7568fae05051b4b22695acf47489f685b6af6d6255"
+     "sha256": "cb9be2afdf616f871ff7881de3d6671dc32c768f3fe2b7e1eccd57949fc54758"
     }
    ]
   },
@@ -31,7 +31,7 @@
     {
      "path": "SKILL.md",
      "url": "https://ll.my.id/skill/skills/agentic-systems/SKILL.md",
-     "sha256": "3674d5300e31cfbe33280de9bd048122af3acbfa0f763f1e0cc84fb43c93fb9c"
+     "sha256": "bfd620e1a3bce80e12dd9dbfa6137d8fd895bc026cda4c09f7c47ac62cca93b4"
     }
    ]
   },
@@ -46,7 +46,7 @@
     {
      "path": "SKILL.md",
      "url": "https://ll.my.id/skill/skills/book-bukupedia/SKILL.md",
-     "sha256": "1c7614e1404ca17be3668fa35ed08d27a9b85b07a93acf15e594b2a3f475b3cf"
+     "sha256": "23401217746c22169426f1fb820462cb8f0a2ae97614da4b25cad35f9c5fb1ba"
     }
    ]
   },
@@ -61,7 +61,7 @@
     {
      "path": "SKILL.md",
      "url": "https://ll.my.id/skill/skills/book-isbn/SKILL.md",
-     "sha256": "9a4984515a0a73838307a7071a2acafdece072460a88959f84dd1670c6cd768e"
+     "sha256": "336002f0188d4120232b80cb581cd5571302e255a4df5f2151e7ddd7499b9e2d"
     }
    ]
   },
@@ -75,7 +75,7 @@
     {
      "path": "SKILL.md",
      "url": "https://ll.my.id/skill/skills/cli-release/SKILL.md",
-     "sha256": "5226a78cfcb5f6846a2ed7965ac4c210445e3307e64f7b03aa59213a1cd67ba3"
+     "sha256": "6c57572da43a753290699aeb50cc8e8caa66a60e3aeaf2036c3b48895e6e2db6"
     }
    ]
   },
@@ -89,7 +89,7 @@
     {
      "path": "SKILL.md",
      "url": "https://ll.my.id/skill/skills/install-git/SKILL.md",
-     "sha256": "5d6ba27037aa4ad2b5ee8d8a255ce2052bc6e8fc833751a7e8000b306cedb501"
+     "sha256": "9a51224248abaf9666ce334765f6095535b06116007c775507d0395a6235903e"
     }
    ]
   },
@@ -103,42 +103,42 @@
     {
      "path": "SKILL.md",
      "url": "https://ll.my.id/skill/skills/journal-bspc/SKILL.md",
-     "sha256": "8dce647c721a7dcfe35a8cf9d67572cf96dd63448636cf4c21f7849d9279d8da"
+     "sha256": "02d641f3ecd849e5fe479f83de65bbd8f7e23cb7d085ac2d552453c2716bc54a"
     },
     {
      "path": "references/gaya-selingkung.md",
      "url": "https://ll.my.id/skill/skills/journal-bspc/references/gaya-selingkung.md",
-     "sha256": "23e671a82061b82326a4470380a280b89a8d182213760a50cc331184ca232217"
+     "sha256": "a73fef9d7cc38250680054d2d5c7259967a341738ad8e3bfe6c4c9bfb9664bb8"
     },
     {
      "path": "references/korpus-bspc.md",
      "url": "https://ll.my.id/skill/skills/journal-bspc/references/korpus-bspc.md",
-     "sha256": "e70c5245e8599456f01bdcda9a4033b166a102b349fa9e03c871b68ad78cddb4"
+     "sha256": "d9aaeb549c6636424b5c5044f85c98518f53dfd3edd3700d0f8ffec090f259ca"
     },
     {
      "path": "references/paket-submisi.md",
      "url": "https://ll.my.id/skill/skills/journal-bspc/references/paket-submisi.md",
-     "sha256": "570cc280c241ac33042ae4bb3297b6acfd2060850d4a99da02fd757d661bbdfb"
+     "sha256": "0e10b24af9f3d96365e3575802d2032387613bccf01afc1f76a91309d921b7bf"
     },
     {
      "path": "references/perluasan-konferensi.md",
      "url": "https://ll.my.id/skill/skills/journal-bspc/references/perluasan-konferensi.md",
-     "sha256": "495762279d5db48fca2676d0bec9a513caee10e5a09fb0c8773569d883845bef"
+     "sha256": "43a552cfc564ef3f136a7be31af77d45fdbf4710055ad7c61c2eca231cfd0b8c"
     },
     {
      "path": "references/scope-dan-posisi.md",
      "url": "https://ll.my.id/skill/skills/journal-bspc/references/scope-dan-posisi.md",
-     "sha256": "a8e8a74eba8d85642ad0ce16597ed8a7ad59509fd7a49e12053c8a118d1fc89b"
+     "sha256": "44011e6bd1c5dd8232f45ead7049bb13c865c0941ee1876d273b952804446325"
     },
     {
      "path": "references/standar-eksperimen.md",
      "url": "https://ll.my.id/skill/skills/journal-bspc/references/standar-eksperimen.md",
-     "sha256": "1d2277da24f6747d60d7feaf31573ef5545bcc52299ec31a58fe7225f2b8a7f5"
+     "sha256": "118da536919afdaf173597712b82a3e864fa7a4e2a5a605ad3f0c168d5b8bd14"
     },
     {
      "path": "scripts/cek_bspc.py",
      "url": "https://ll.my.id/skill/skills/journal-bspc/scripts/cek_bspc.py",
-     "sha256": "fe0b827ad4ece87c8d844b33bd505c9a8baf3d32b55947a449735149eaaff00f"
+     "sha256": "0c8834d8fc901f2c6738df2f37f4c9dbe93c5dc785bd87b5fbc12c7b41177e9c"
     }
    ]
   },
@@ -152,17 +152,17 @@
     {
      "path": "SKILL.md",
      "url": "https://ll.my.id/skill/skills/journal-cbm/SKILL.md",
-     "sha256": "e690d93c65dc77cd99190e0a5c8dd256c3f488a250bb3d51001847559343ff59"
+     "sha256": "e7b785543283f182e1f47a52dae3da6af6ab43dfd93faf53b755a78f63612c71"
     },
     {
      "path": "references/gambar-tabel.md",
      "url": "https://ll.my.id/skill/skills/journal-cbm/references/gambar-tabel.md",
-     "sha256": "637d34403dcdda18504c0fe6844c5c1551f3cb1f08adeb745b3c237abc989d54"
+     "sha256": "3ee3a5ea445b11c71efb68ca6a377d29dd16b6edb7e2f80a543f002997e9b29e"
     },
     {
      "path": "references/pembanding.md",
      "url": "https://ll.my.id/skill/skills/journal-cbm/references/pembanding.md",
-     "sha256": "f3ce8027af4926a13c3929792b0110ddd3182e231d1617f80a67184f1801d24c"
+     "sha256": "ea1e02b9e9f892e326ffda7edb9f95455c717ca112a8c860ce5b392b06d15ffc"
     }
    ]
   },
@@ -176,17 +176,17 @@
     {
      "path": "SKILL.md",
      "url": "https://ll.my.id/skill/skills/journal-style/SKILL.md",
-     "sha256": "1a981d105143f4338de6da2468308a6ead0673b5680595d720dceeafd23b0ad5"
+     "sha256": "07e15bef8e9d8d1b5a9df56ab3bdf6948e59f83ca486358b353d81b1710239d5"
     },
     {
      "path": "assets/TEMPLATE.md",
      "url": "https://ll.my.id/skill/skills/journal-style/assets/TEMPLATE.md",
-     "sha256": "aac2a442abdb1d68b83f8e34929c3655814a65adc5be78ec8e3ea4e100e69817"
+     "sha256": "c99ed09061a27987a6d932e04ea70e23046ae37026293d170b353931303d19ab"
     },
     {
      "path": "scripts/style_profile.py",
      "url": "https://ll.my.id/skill/skills/journal-style/scripts/style_profile.py",
-     "sha256": "bca63c359794120e8c56c5e20534213eedc40777564c5c69f8804686817f0537"
+     "sha256": "ecd5b56238589c2bb3aef63ca8b85f93bf9f769a0e7e0db8397584c4ac7cb141"
     }
    ]
   },
@@ -200,7 +200,7 @@
     {
      "path": "SKILL.md",
      "url": "https://ll.my.id/skill/skills/latex-tectonic/SKILL.md",
-     "sha256": "c9e741fd83f4fb914a161a97139253d5b50e3f486e887399aa747c6134977064"
+     "sha256": "ebd9fa030f7bc64d9e0bf82c0baa06447b2eccc93ea7c4ccdda67bac0af21b00"
     }
    ]
   },
@@ -215,7 +215,7 @@
     {
      "path": "SKILL.md",
      "url": "https://ll.my.id/skill/skills/manuscript-capstone/SKILL.md",
-     "sha256": "5b461c05a268e26b96ac48a1b9b6e617618f197d4ae57cbd396675ff681029ed"
+     "sha256": "233caa414a7bf6b8a867a61d1e84b27969e7f747d8278e8e05e79f839ee54e2e"
     }
    ]
   },
@@ -230,7 +230,7 @@
     {
      "path": "SKILL.md",
      "url": "https://ll.my.id/skill/skills/manuscript-integrity/SKILL.md",
-     "sha256": "199ecd0277002e27d9426c76ac59de3367db238dbfe2d6226d2d020c4754b2e7"
+     "sha256": "ce7e3657ffe33c38431dd198a05804ad7e4772cdf61356c9ff952ffa0fc66515"
     }
    ]
   },
@@ -245,7 +245,7 @@
     {
      "path": "SKILL.md",
      "url": "https://ll.my.id/skill/skills/manuscript-journal/SKILL.md",
-     "sha256": "2ba9beda516063702414003077cfc53e326ee2e77c912a5c83898237c0071867"
+     "sha256": "f88bd3a0c5919f71ea41793d67713dc84c2ad7f4ca76f32e7b9af4e4d5cccebc"
     }
    ]
   },
@@ -260,7 +260,7 @@
     {
      "path": "SKILL.md",
      "url": "https://ll.my.id/skill/skills/manuscript-proposal/SKILL.md",
-     "sha256": "8ab047b54f7ce858db7fec615f99d1ba93f2b31e0d4a9b641b2db0c7847d12b2"
+     "sha256": "47973e40fd2be4d1380bcbc86a1c374906225958a861bf282accb4c9020609d3"
     }
    ]
   },
@@ -275,7 +275,7 @@
     {
      "path": "SKILL.md",
      "url": "https://ll.my.id/skill/skills/manuscript-report/SKILL.md",
-     "sha256": "4c9a77dbb385d30dd63bd806331cef0b44284966f1d57747b2a3649893f527e7"
+     "sha256": "555132b12cbf70d8bb0808575fd51fad9ae59863e75d0d2d096e192c138ca321"
     }
    ]
   },
@@ -290,7 +290,7 @@
     {
      "path": "SKILL.md",
      "url": "https://ll.my.id/skill/skills/manuscript-revision/SKILL.md",
-     "sha256": "41cd11974c9ff0d368e058aa8d6c5a6a4e76f183573bb5e1aa6a8f7653f39147"
+     "sha256": "90d02cb3e278960cd576b182221ee61337da7ee9e6a3d960d6b8b6c69734ec93"
     }
    ]
   },
@@ -304,17 +304,17 @@
     {
      "path": "SKILL.md",
      "url": "https://ll.my.id/skill/skills/paired-experiments/SKILL.md",
-     "sha256": "4e01a821c230c3fdad3a93f728b3b1e74917d20b6b7f1feeccfebf22ece4b33e"
+     "sha256": "e2b1a36cc13e3b8b9a2a41c179a7281a0d94da26b01fc698411ab9d2af04f8f6"
     },
     {
      "path": "references/pra-registrasi.md",
      "url": "https://ll.my.id/skill/skills/paired-experiments/references/pra-registrasi.md",
-     "sha256": "c8431d48025df4ce2ebb84279629ab6fded64c6ae76786e512ad93b3a9f606f7"
+     "sha256": "f45af20c19d5e72db8b728d4cf98d608ce53f39b1eb7f786435302ffffbfebad"
     },
     {
      "path": "scripts/paired.py",
      "url": "https://ll.my.id/skill/skills/paired-experiments/scripts/paired.py",
-     "sha256": "cb3bec055e9e98c4480b0ec584c06492173eff71f21d24cb03849fc29b1da4c5"
+     "sha256": "e78b6e0ffe0a01b2ce5ac82409f30e3df4b8a1163b674a6fca18c23a44d47359"
     }
    ]
   },
@@ -328,7 +328,7 @@
     {
      "path": "SKILL.md",
      "url": "https://ll.my.id/skill/skills/python-uv/SKILL.md",
-     "sha256": "d6ae183bdac734a9893d34ef234baca304385aa4c906a5c911dbbee5f3232a74"
+     "sha256": "461a293b8e78ff9936532c56b611ad424ee621637590c1172478d288cfd7072a"
     }
    ]
   },
@@ -342,12 +342,12 @@
     {
      "path": "SKILL.md",
      "url": "https://ll.my.id/skill/skills/remote-ssh-admin/SKILL.md",
-     "sha256": "cd60aa478d96663d3647a9f57db09ca4725d7faeb49ed78cc06e9a9ab14feca0"
+     "sha256": "19b67ff9321e2e264d1acead34874351070db9996ba6d2e07a1bb93b1bfc5de9"
     },
     {
      "path": "references/pasang-ulang-os.md",
      "url": "https://ll.my.id/skill/skills/remote-ssh-admin/references/pasang-ulang-os.md",
-     "sha256": "63327120276c90fb240f3b6941f0a5e17e46d340ba3ab0f5a244a6b9924134df"
+     "sha256": "b05580a9c14aa9e28fac198e6d71f21680777517cccaf198a7f51b7894b2c831"
     }
    ]
   },
@@ -361,7 +361,7 @@
     {
      "path": "SKILL.md",
      "url": "https://ll.my.id/skill/skills/scientific-figures/SKILL.md",
-     "sha256": "ed14dbba4edc72a74a5c806e7d1b5d70e73f131359d85d2b4ad1faba7ee6d2de"
+     "sha256": "56884a41feae9ed97d58d963fc3094ff132ffe0eb6925892e6fdf30b7bea4aa2"
     }
    ]
   },
@@ -375,12 +375,12 @@
     {
      "path": "SKILL.md",
      "url": "https://ll.my.id/skill/skills/scientific-pdf/SKILL.md",
-     "sha256": "fa567dff0218e584ac583775f8ed73a5b14495b95eed0bbe8324ad0e0b4f0bc5"
+     "sha256": "3d752dc569639abe7508bbfb0006aa2fd098e9bb915a279f466c4fc1cf6b10ad"
     },
     {
      "path": "scripts/pdf_teks.py",
      "url": "https://ll.my.id/skill/skills/scientific-pdf/scripts/pdf_teks.py",
-     "sha256": "fa4033491e33b2f7d532e684bba422cbc99d7eef8cd932c38d0c80df8924b972"
+     "sha256": "3a6ac44e5c8fbfe603128fdf39670423fea5b160b9fce1d765f409fd0796ddc3"
     }
    ]
   },
@@ -394,22 +394,22 @@
     {
      "path": "SKILL.md",
      "url": "https://ll.my.id/skill/skills/scientific-references/SKILL.md",
-     "sha256": "81a0de4e538c35930f43daae3efc8543b52d8bf36e328066c28dafe32c733c6e"
+     "sha256": "6bbc3c9162dde03616f3fb18aeefd43190f1d61ec55e3921d0d5fd518ea350b7"
     },
     {
      "path": "references/pertanyaan-literatur.md",
      "url": "https://ll.my.id/skill/skills/scientific-references/references/pertanyaan-literatur.md",
-     "sha256": "c34425325034b288ac6831c809c9dec9ce2a57b139eb775e7d70a76eb1d1b352"
+     "sha256": "01b5836fb75547c221f4c9200b7406817667bcd1da67bbf757b492c45def3477"
     },
     {
      "path": "references/registry.md",
      "url": "https://ll.my.id/skill/skills/scientific-references/references/registry.md",
-     "sha256": "b305bf9f1f85abdea7b6f9e533f80221cccd83efdf1a60c3774f324851b04d00"
+     "sha256": "acf0b60233096b2198b805a013042271dc4ae5f1d164a3a22a418117db8fd606"
     },
     {
      "path": "scripts/cek_doi.py",
      "url": "https://ll.my.id/skill/skills/scientific-references/scripts/cek_doi.py",
-     "sha256": "4b83416af389fa515de08e340555da8587d17169f5d148b22574cac6f6b4f13d"
+     "sha256": "cbedb16dcf49f395105f66a243a6444c100f8b329b937f4e3f566f0a3ea03afa"
     }
    ]
   }
