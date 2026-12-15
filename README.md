@@ -11,6 +11,7 @@ Katalog: <https://ll.my.id/skill/>.
 | [paired-experiments](skills/paired-experiments/SKILL.md) | Eksperimen lama vs baru berpasangan, pra-registrasi, McNemar, Holm |
 | [journal-style](skills/journal-style/SKILL.md) | Aturan umum naskah jurnal dan cara mengukur gaya jurnal sasaran |
 | [journal-cbm](skills/journal-cbm/SKILL.md) | *Computers in Biology and Medicine* (Elsevier) |
+| [journal-bspc](skills/journal-bspc/SKILL.md) | *Biomedical Signal Processing and Control* (Elsevier), naskah EEG/motor imagery: korpus terukur, pembanding per protokol, pemeriksa naskah |
 | [cli-release](skills/cli-release/SKILL.md) | Rilis CLI lintas platform, installer, uji pasca-rilis |
 | [remote-ssh-admin](skills/remote-ssh-admin/SKILL.md) | OpenSSH dengan kunci publik (Linux, Windows), sudo, backup, pasang ulang OS dari jauh |
 | [install-git](skills/install-git/SKILL.md) | Memasang git di Linux, macOS, Windows; identitas dan kunci GitHub |

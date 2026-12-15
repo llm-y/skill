@@ -37,6 +37,11 @@
    "description": "Install and minimally configure git on Linux (apt, dnf, yum, pacman, zypper, apk), macOS (Xcode Command Line Tools or Homebrew), and Windows (winget), detect when it is missing, and set identity and SSH keys for GitHub without touching the user's existing settings. Use when a command fails with \"git: command not found\" / exit 127, when setting up a new machine, or when the user asks to install git. Kata kunci: pasang git, instal git, git tidak ditemukan."
   },
   {
+   "name": "journal-bspc",
+   "source": "./skills/journal-bspc",
+   "description": "Prepare, audit, and strengthen an EEG decoding manuscript (especially motor imagery / BCI) for Biomedical Signal Processing and Control (BSPC, Elsevier) so it at least matches recently published BSPC papers: novelty position against a measured BSPC corpus, experiment standards (evaluation protocol, leakage, baselines, statistics, complexity, interpretability), comparator numbers per dataset and protocol (BCI IV-2a, IV-2b, OpenBMI, PhysioNet) with protocol flags, Guide for Authors limits and house style (abstract, highlights, keywords, equations, figures, tables, declarations), extending a conference paper into a BSPC article, and a mechanical checker script. Use when writing or revising an EEG manuscript for BSPC, asking whether results are strong enough for BSPC, or preparing a BSPC submission. Kata kunci: BSPC, Biomedical Signal Processing and Control, EEG, motor imagery, BCI, LOSO, naskah jurnal, perluasan paper konferensi."
+  },
+  {
    "name": "journal-cbm",
    "source": "./skills/journal-cbm",
    "description": "Write, polish, or check a manuscript for Computers in Biology and Medicine (CBM, Elsevier): Guide for Authors limits (abstract, highlights, keywords, declarations), section structure, figure and table rules, and a style profile measured from six recent CBM papers. Use when targeting CBM, or when the user mentions \"Computers in Biology and Medicine\", compbiomed, elsarticle for CBM, or asks for gaya penulisan / memoles naskah jurnal CBM."
