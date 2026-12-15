@@ -72,7 +72,7 @@ def load():
         for ref in re.findall(r"\]\(((?:references|scripts|assets)/[^)#\s]+)\)", body):
             if not (d / ref).exists():
                 errs.append(f"{d.name}: rujukan {ref} tidak ada")
-        files = sorted(str(p.relative_to(d)) for p in d.rglob("*") if p.is_file() and "__pycache__" not in p.parts)
+        files = sorted(p.relative_to(d).as_posix() for p in d.rglob("*") if p.is_file() and "__pycache__" not in p.parts)
         title = re.sub(r"[*_`]", "", next((l[2:].strip() for l in body.splitlines() if l.startswith("# ")), name))
         extra = {"core": core_of[name]} if name in core_of else {}
         skills.append({

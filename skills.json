@@ -106,38 +106,38 @@
      "sha256": "8dce647c721a7dcfe35a8cf9d67572cf96dd63448636cf4c21f7849d9279d8da"
     },
     {
-     "path": "references\\gaya-selingkung.md",
-     "url": "https://ll.my.id/skill/skills/journal-bspc/references\\gaya-selingkung.md",
+     "path": "references/gaya-selingkung.md",
+     "url": "https://ll.my.id/skill/skills/journal-bspc/references/gaya-selingkung.md",
      "sha256": "23e671a82061b82326a4470380a280b89a8d182213760a50cc331184ca232217"
     },
     {
-     "path": "references\\korpus-bspc.md",
-     "url": "https://ll.my.id/skill/skills/journal-bspc/references\\korpus-bspc.md",
+     "path": "references/korpus-bspc.md",
+     "url": "https://ll.my.id/skill/skills/journal-bspc/references/korpus-bspc.md",
      "sha256": "e70c5245e8599456f01bdcda9a4033b166a102b349fa9e03c871b68ad78cddb4"
     },
     {
-     "path": "references\\paket-submisi.md",
-     "url": "https://ll.my.id/skill/skills/journal-bspc/references\\paket-submisi.md",
+     "path": "references/paket-submisi.md",
+     "url": "https://ll.my.id/skill/skills/journal-bspc/references/paket-submisi.md",
      "sha256": "570cc280c241ac33042ae4bb3297b6acfd2060850d4a99da02fd757d661bbdfb"
     },
     {
-     "path": "references\\perluasan-konferensi.md",
-     "url": "https://ll.my.id/skill/skills/journal-bspc/references\\perluasan-konferensi.md",
+     "path": "references/perluasan-konferensi.md",
+     "url": "https://ll.my.id/skill/skills/journal-bspc/references/perluasan-konferensi.md",
      "sha256": "495762279d5db48fca2676d0bec9a513caee10e5a09fb0c8773569d883845bef"
     },
     {
-     "path": "references\\scope-dan-posisi.md",
-     "url": "https://ll.my.id/skill/skills/journal-bspc/references\\scope-dan-posisi.md",
+     "path": "references/scope-dan-posisi.md",
+     "url": "https://ll.my.id/skill/skills/journal-bspc/references/scope-dan-posisi.md",
      "sha256": "a8e8a74eba8d85642ad0ce16597ed8a7ad59509fd7a49e12053c8a118d1fc89b"
     },
     {
-     "path": "references\\standar-eksperimen.md",
-     "url": "https://ll.my.id/skill/skills/journal-bspc/references\\standar-eksperimen.md",
+     "path": "references/standar-eksperimen.md",
+     "url": "https://ll.my.id/skill/skills/journal-bspc/references/standar-eksperimen.md",
      "sha256": "1d2277da24f6747d60d7feaf31573ef5545bcc52299ec31a58fe7225f2b8a7f5"
     },
     {
-     "path": "scripts\\cek_bspc.py",
-     "url": "https://ll.my.id/skill/skills/journal-bspc/scripts\\cek_bspc.py",
+     "path": "scripts/cek_bspc.py",
+     "url": "https://ll.my.id/skill/skills/journal-bspc/scripts/cek_bspc.py",
      "sha256": "fe0b827ad4ece87c8d844b33bd505c9a8baf3d32b55947a449735149eaaff00f"
     }
    ]
@@ -155,13 +155,13 @@
      "sha256": "e690d93c65dc77cd99190e0a5c8dd256c3f488a250bb3d51001847559343ff59"
     },
     {
-     "path": "references\\gambar-tabel.md",
-     "url": "https://ll.my.id/skill/skills/journal-cbm/references\\gambar-tabel.md",
+     "path": "references/gambar-tabel.md",
+     "url": "https://ll.my.id/skill/skills/journal-cbm/references/gambar-tabel.md",
      "sha256": "637d34403dcdda18504c0fe6844c5c1551f3cb1f08adeb745b3c237abc989d54"
     },
     {
-     "path": "references\\pembanding.md",
-     "url": "https://ll.my.id/skill/skills/journal-cbm/references\\pembanding.md",
+     "path": "references/pembanding.md",
+     "url": "https://ll.my.id/skill/skills/journal-cbm/references/pembanding.md",
      "sha256": "f3ce8027af4926a13c3929792b0110ddd3182e231d1617f80a67184f1801d24c"
     }
    ]
@@ -179,13 +179,13 @@
      "sha256": "1a981d105143f4338de6da2468308a6ead0673b5680595d720dceeafd23b0ad5"
     },
     {
-     "path": "assets\\TEMPLATE.md",
-     "url": "https://ll.my.id/skill/skills/journal-style/assets\\TEMPLATE.md",
+     "path": "assets/TEMPLATE.md",
+     "url": "https://ll.my.id/skill/skills/journal-style/assets/TEMPLATE.md",
      "sha256": "aac2a442abdb1d68b83f8e34929c3655814a65adc5be78ec8e3ea4e100e69817"
     },
     {
-     "path": "scripts\\style_profile.py",
-     "url": "https://ll.my.id/skill/skills/journal-style/scripts\\style_profile.py",
+     "path": "scripts/style_profile.py",
+     "url": "https://ll.my.id/skill/skills/journal-style/scripts/style_profile.py",
      "sha256": "bca63c359794120e8c56c5e20534213eedc40777564c5c69f8804686817f0537"
     }
    ]
@@ -307,13 +307,13 @@
      "sha256": "4e01a821c230c3fdad3a93f728b3b1e74917d20b6b7f1feeccfebf22ece4b33e"
     },
     {
-     "path": "references\\pra-registrasi.md",
-     "url": "https://ll.my.id/skill/skills/paired-experiments/references\\pra-registrasi.md",
+     "path": "references/pra-registrasi.md",
+     "url": "https://ll.my.id/skill/skills/paired-experiments/references/pra-registrasi.md",
      "sha256": "c8431d48025df4ce2ebb84279629ab6fded64c6ae76786e512ad93b3a9f606f7"
     },
     {
-     "path": "scripts\\paired.py",
-     "url": "https://ll.my.id/skill/skills/paired-experiments/scripts\\paired.py",
+     "path": "scripts/paired.py",
+     "url": "https://ll.my.id/skill/skills/paired-experiments/scripts/paired.py",
      "sha256": "cb3bec055e9e98c4480b0ec584c06492173eff71f21d24cb03849fc29b1da4c5"
     }
    ]
@@ -345,8 +345,8 @@
      "sha256": "cd60aa478d96663d3647a9f57db09ca4725d7faeb49ed78cc06e9a9ab14feca0"
     },
     {
-     "path": "references\\pasang-ulang-os.md",
-     "url": "https://ll.my.id/skill/skills/remote-ssh-admin/references\\pasang-ulang-os.md",
+     "path": "references/pasang-ulang-os.md",
+     "url": "https://ll.my.id/skill/skills/remote-ssh-admin/references/pasang-ulang-os.md",
      "sha256": "63327120276c90fb240f3b6941f0a5e17e46d340ba3ab0f5a244a6b9924134df"
     }
    ]
@@ -378,8 +378,8 @@
      "sha256": "fa567dff0218e584ac583775f8ed73a5b14495b95eed0bbe8324ad0e0b4f0bc5"
     },
     {
-     "path": "scripts\\pdf_teks.py",
-     "url": "https://ll.my.id/skill/skills/scientific-pdf/scripts\\pdf_teks.py",
+     "path": "scripts/pdf_teks.py",
+     "url": "https://ll.my.id/skill/skills/scientific-pdf/scripts/pdf_teks.py",
      "sha256": "fa4033491e33b2f7d532e684bba422cbc99d7eef8cd932c38d0c80df8924b972"
     }
    ]
@@ -397,18 +397,18 @@
      "sha256": "81a0de4e538c35930f43daae3efc8543b52d8bf36e328066c28dafe32c733c6e"
     },
     {
-     "path": "references\\pertanyaan-literatur.md",
-     "url": "https://ll.my.id/skill/skills/scientific-references/references\\pertanyaan-literatur.md",
+     "path": "references/pertanyaan-literatur.md",
+     "url": "https://ll.my.id/skill/skills/scientific-references/references/pertanyaan-literatur.md",
      "sha256": "c34425325034b288ac6831c809c9dec9ce2a57b139eb775e7d70a76eb1d1b352"
     },
     {
-     "path": "references\\registry.md",
-     "url": "https://ll.my.id/skill/skills/scientific-references/references\\registry.md",
+     "path": "references/registry.md",
+     "url": "https://ll.my.id/skill/skills/scientific-references/references/registry.md",
      "sha256": "b305bf9f1f85abdea7b6f9e533f80221cccd83efdf1a60c3774f324851b04d00"
     },
     {
-     "path": "scripts\\cek_doi.py",
-     "url": "https://ll.my.id/skill/skills/scientific-references/scripts\\cek_doi.py",
+     "path": "scripts/cek_doi.py",
+     "url": "https://ll.my.id/skill/skills/scientific-references/scripts/cek_doi.py",
      "sha256": "4b83416af389fa515de08e340555da8587d17169f5d148b22574cac6f6b4f13d"
     }
    ]
