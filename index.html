@@ -25,7 +25,7 @@
       Sumber: <a href="https://github.com/llm-y/skill">https://github.com/llm-y/skill</a> (GPL-3.0).</p>
     <label for="cari">Cari skill</label>
     <input id="cari" type="search" placeholder="mis. doi, pdf, jurnal, statistik" autocomplete="off">
-    <p id="jumlah" aria-live="polite">22 skill</p>
+    <p id="jumlah" aria-live="polite">26 skill</p>
     <article class="skill" id="agentic-slr" data-name="agentic-slr">
       <h2><a href="#agentic-slr">agentic-slr</a></h2>
       <p class="judul">Overlay: Pipeline SLR (Systematic Literature Review)</p>
@@ -81,6 +81,13 @@
       <p class="desc">Write, polish, or check a manuscript for Computers in Biology and Medicine (CBM, Elsevier): Guide for Authors limits (abstract, highlights, keywords, declarations), section structure, figure and table rules, and a style profile measured from six recent CBM papers. Use when targeting CBM, or when the user mentions &quot;Computers in Biology and Medicine&quot;, compbiomed, elsarticle for CBM, or asks for gaya penulisan / memoles naskah jurnal CBM.</p>
       <pre><code>curl -fsSL https://ll.my.id/skill/pasang.sh | sh -s journal-cbm</code></pre>
       <details><summary>Berkas (3)</summary><ul><li><a href="skills/journal-cbm/SKILL.md">SKILL.md</a></li><li><a href="skills/journal-cbm/references/gambar-tabel.md">references/gambar-tabel.md</a></li><li><a href="skills/journal-cbm/references/pembanding.md">references/pembanding.md</a></li></ul></details>
+    </article>
+    <article class="skill" id="journal-csi" data-name="journal-csi">
+      <h2><a href="#journal-csi">journal-csi</a></h2>
+      <p class="judul">Naskah untuk Computer Standards &amp; Interfaces</p>
+      <p class="desc">Write, position, polish, or check a manuscript for Computer Standards &amp; Interfaces (CSI, Elsevier): how accepted CSI papers frame novelty (a measured delta against a named standard, protocol, or tool), the evidence bar of recent papers (measurement, uncertainty, repetitions, statistics, released artifacts), Guide for Authors limits (abstract, highlights, keywords, research data Option C, generative-AI declaration, vitae), section structure, figure and table rules, and a style profile measured from 17 CSI papers (2024-2027). Use when targeting CSI, after a desk reject for lack of novelty elsewhere, or when the user mentions Computer Standards &amp; Interfaces, CSI, or asks for gaya penulisan jurnal CSI. Kata kunci: CSI, Computer Standards &amp; Interfaces, standar, pengukuran, naskah jurnal, Elsevier, elsarticle.</p>
+      <pre><code>curl -fsSL https://ll.my.id/skill/pasang.sh | sh -s journal-csi</code></pre>
+      <details><summary>Berkas (2)</summary><ul><li><a href="skills/journal-csi/SKILL.md">SKILL.md</a></li><li><a href="skills/journal-csi/references/pembanding.md">references/pembanding.md</a></li></ul></details>
     </article>
     <article class="skill" id="journal-style" data-name="journal-style">
       <h2><a href="#journal-style">journal-style</a></h2>
@@ -179,6 +186,27 @@
       <p class="desc">Cite scientific literature without fabrication: search registries before writing (OpenAlex, Crossref), take official BibTeX from the DOI registry instead of typing entries, verify every DOI (registered in Crossref/DataCite, title, year, first author), check \cite keys against the .bib file, and never claim Scopus/WoS indexing without checking. Use when writing a literature review, introduction, related work, bibliography, BibTeX, or answering with references/DOIs. Kata kunci: sitasi, daftar pustaka, rujukan, DOI, BibTeX, tanpa halusinasi.</p>
       <pre><code>curl -fsSL https://ll.my.id/skill/pasang.sh | sh -s scientific-references</code></pre>
       <details><summary>Berkas (4)</summary><ul><li><a href="skills/scientific-references/SKILL.md">SKILL.md</a></li><li><a href="skills/scientific-references/references/pertanyaan-literatur.md">references/pertanyaan-literatur.md</a></li><li><a href="skills/scientific-references/references/registry.md">references/registry.md</a></li><li><a href="skills/scientific-references/scripts/cek_doi.py">scripts/cek_doi.py</a></li></ul></details>
+    </article>
+    <article class="skill" id="submission-cover-letter" data-name="submission-cover-letter">
+      <h2><a href="#submission-cover-letter">submission-cover-letter</a></h2>
+      <p class="judul">Cover letter submisi jurnal</p>
+      <p class="desc">Write and check the cover letter of a journal submission so an editor can judge fit and contribution in minutes: scope fit in the journal&#x27;s own aims-and-scope words, the contribution stated as a measured delta against a named standard, tool, or protocol, the evidence with numbers, precedent papers from the same journal cited by volume and article number, explicit scope limits, data and declarations, and no unhedged first/only claims. Includes a template and a checker that keeps .md, .docx, and .pdf copies identical, enforces a page limit and required phrases, and catches leftover placeholders. Use when drafting, shortening, or auditing a cover letter before submission or resubmission. Kata kunci: cover letter, surat pengantar, submisi jurnal, editor, desk reject, Elsevier.</p>
+      <pre><code>curl -fsSL https://ll.my.id/skill/pasang.sh | sh -s submission-cover-letter</code></pre>
+      <details><summary>Berkas (3)</summary><ul><li><a href="skills/submission-cover-letter/SKILL.md">SKILL.md</a></li><li><a href="skills/submission-cover-letter/assets/TEMPLATE.md">assets/TEMPLATE.md</a></li><li><a href="skills/submission-cover-letter/scripts/cek_surat.py">scripts/cek_surat.py</a></li></ul></details>
+    </article>
+    <article class="skill" id="submission-graphical-abstract" data-name="submission-graphical-abstract">
+      <h2><a href="#submission-graphical-abstract">submission-graphical-abstract</a></h2>
+      <p class="judul">Graphical abstract</p>
+      <p class="desc">Design, generate, and check a graphical abstract for a journal submission (Elsevier and similar): reading size 13 x 5 cm (1328 x 531 template, at least 1328 px wide, landscape, TIFF/EPS/PDF/Office), one message, an incumbent -&gt; proposal -&gt; result layout with the gap stated and every number labelled with its task and traced to the abstract, text of at least 7 pt at reading size, contrast of at least 4.5:1, embedded fonts, no logos and no generative-AI artwork. Includes a matplotlib generator that refuses to save on overflow, small text, low contrast, or numbers missing from the abstract, a checker for finished files from any tool, and observations from 10 recent graphical abstracts in Computer Standards &amp; Interfaces. Use when making, redesigning, or auditing a graphical abstract. Kata kunci: graphical abstract, abstrak grafis, GA, submisi jurnal, Elsevier, 1328 px.</p>
+      <pre><code>curl -fsSL https://ll.my.id/skill/pasang.sh | sh -s submission-graphical-abstract</code></pre>
+      <details><summary>Berkas (4)</summary><ul><li><a href="skills/submission-graphical-abstract/SKILL.md">SKILL.md</a></li><li><a href="skills/submission-graphical-abstract/references/contoh-csi.md">references/contoh-csi.md</a></li><li><a href="skills/submission-graphical-abstract/scripts/cek_ga.py">scripts/cek_ga.py</a></li><li><a href="skills/submission-graphical-abstract/scripts/ga_template.py">scripts/ga_template.py</a></li></ul></details>
+    </article>
+    <article class="skill" id="submission-highlights" data-name="submission-highlights">
+      <h2><a href="#submission-highlights">submission-highlights</a></h2>
+      <p class="judul">Highlights naskah jurnal</p>
+      <p class="desc">Write and check the Highlights of a journal submission (Elsevier and similar): 3-5 bullets of at most 85 characters including spaces, each carrying one new method or measured result with its number, novelty wording (new, novel, proposed, improve) that the evidence supports, no unhedged first/only claims, and every copy (LaTeX highlights block, .txt, .docx upload) kept identical. Includes a checker script for count, length, copy sync, and numbers traced to the manuscript. Use when drafting, shortening, or auditing highlights before submission or revision. Kata kunci: highlights, butir highlights, 85 karakter, submisi jurnal, Elsevier, kebaruan.</p>
+      <pre><code>curl -fsSL https://ll.my.id/skill/pasang.sh | sh -s submission-highlights</code></pre>
+      <details><summary>Berkas (2)</summary><ul><li><a href="skills/submission-highlights/SKILL.md">SKILL.md</a></li><li><a href="skills/submission-highlights/scripts/cek_highlights.py">scripts/cek_highlights.py</a></li></ul></details>
     </article>
   </main>
   <script src="cari.js"></script>

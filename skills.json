@@ -167,6 +167,25 @@
    ]
   },
   {
+   "name": "journal-csi",
+   "title": "Naskah untuk Computer Standards & Interfaces",
+   "description": "Write, position, polish, or check a manuscript for Computer Standards & Interfaces (CSI, Elsevier): how accepted CSI papers frame novelty (a measured delta against a named standard, protocol, or tool), the evidence bar of recent papers (measurement, uncertainty, repetitions, statistics, released artifacts), Guide for Authors limits (abstract, highlights, keywords, research data Option C, generative-AI declaration, vitae), section structure, figure and table rules, and a style profile measured from 17 CSI papers (2024-2027). Use when targeting CSI, after a desk reject for lack of novelty elsewhere, or when the user mentions Computer Standards & Interfaces, CSI, or asks for gaya penulisan jurnal CSI. Kata kunci: CSI, Computer Standards & Interfaces, standar, pengukuran, naskah jurnal, Elsevier, elsarticle.",
+   "url": "https://ll.my.id/skill/skills/journal-csi/SKILL.md",
+   "source": "https://github.com/llm-y/skill/tree/main/skills/journal-csi",
+   "files": [
+    {
+     "path": "SKILL.md",
+     "url": "https://ll.my.id/skill/skills/journal-csi/SKILL.md",
+     "sha256": "bb414c92cf61e10453b0a1b077850400d1d4529589d4076b4d976955731e9c41"
+    },
+    {
+     "path": "references/pembanding.md",
+     "url": "https://ll.my.id/skill/skills/journal-csi/references/pembanding.md",
+     "sha256": "70d9fc24a69a43ea1e9ed864fb93aa9da50403ac9a03493c9e5cc0eaa82bc0a5"
+    }
+   ]
+  },
+  {
    "name": "journal-style",
    "title": "Gaya penulisan jurnal: aturan umum dan profil per jurnal",
    "description": "General rules for writing and polishing a scientific journal manuscript in English, and a method to build a measured style profile for any target journal from comparator papers (style_profile.py: sentence length, passive voice, hedging, punctuation, transitions). Use when polishing a paper, matching a journal's writing style, checking claims and numbers before submission, or creating a new journal-<name> skill. Kata kunci: gaya penulisan jurnal, memoles naskah, artikel ilmiah.",
@@ -410,6 +429,78 @@
      "path": "scripts/cek_doi.py",
      "url": "https://ll.my.id/skill/skills/scientific-references/scripts/cek_doi.py",
      "sha256": "cbedb16dcf49f395105f66a243a6444c100f8b329b937f4e3f566f0a3ea03afa"
+    }
+   ]
+  },
+  {
+   "name": "submission-cover-letter",
+   "title": "Cover letter submisi jurnal",
+   "description": "Write and check the cover letter of a journal submission so an editor can judge fit and contribution in minutes: scope fit in the journal's own aims-and-scope words, the contribution stated as a measured delta against a named standard, tool, or protocol, the evidence with numbers, precedent papers from the same journal cited by volume and article number, explicit scope limits, data and declarations, and no unhedged first/only claims. Includes a template and a checker that keeps .md, .docx, and .pdf copies identical, enforces a page limit and required phrases, and catches leftover placeholders. Use when drafting, shortening, or auditing a cover letter before submission or resubmission. Kata kunci: cover letter, surat pengantar, submisi jurnal, editor, desk reject, Elsevier.",
+   "url": "https://ll.my.id/skill/skills/submission-cover-letter/SKILL.md",
+   "source": "https://github.com/llm-y/skill/tree/main/skills/submission-cover-letter",
+   "files": [
+    {
+     "path": "SKILL.md",
+     "url": "https://ll.my.id/skill/skills/submission-cover-letter/SKILL.md",
+     "sha256": "8a97b3e4ca55762d58a8c0e4e0b2d1b5e44c90d865c2db47c6bbd1c6cdd6b4fa"
+    },
+    {
+     "path": "assets/TEMPLATE.md",
+     "url": "https://ll.my.id/skill/skills/submission-cover-letter/assets/TEMPLATE.md",
+     "sha256": "1426ed768e463a11d5b2cf5597b7c436258dfe7efbe32afbe59af0f01935a074"
+    },
+    {
+     "path": "scripts/cek_surat.py",
+     "url": "https://ll.my.id/skill/skills/submission-cover-letter/scripts/cek_surat.py",
+     "sha256": "51686b1e1419e63897e48189b1427493d3de8b53fef2ead17302523f657b1b76"
+    }
+   ]
+  },
+  {
+   "name": "submission-graphical-abstract",
+   "title": "Graphical abstract",
+   "description": "Design, generate, and check a graphical abstract for a journal submission (Elsevier and similar): reading size 13 x 5 cm (1328 x 531 template, at least 1328 px wide, landscape, TIFF/EPS/PDF/Office), one message, an incumbent -> proposal -> result layout with the gap stated and every number labelled with its task and traced to the abstract, text of at least 7 pt at reading size, contrast of at least 4.5:1, embedded fonts, no logos and no generative-AI artwork. Includes a matplotlib generator that refuses to save on overflow, small text, low contrast, or numbers missing from the abstract, a checker for finished files from any tool, and observations from 10 recent graphical abstracts in Computer Standards & Interfaces. Use when making, redesigning, or auditing a graphical abstract. Kata kunci: graphical abstract, abstrak grafis, GA, submisi jurnal, Elsevier, 1328 px.",
+   "url": "https://ll.my.id/skill/skills/submission-graphical-abstract/SKILL.md",
+   "source": "https://github.com/llm-y/skill/tree/main/skills/submission-graphical-abstract",
+   "files": [
+    {
+     "path": "SKILL.md",
+     "url": "https://ll.my.id/skill/skills/submission-graphical-abstract/SKILL.md",
+     "sha256": "c95afc975e0b33b8e49fa39160b04c3ac5d5fec6311650b48a1520ae1e44e7f9"
+    },
+    {
+     "path": "references/contoh-csi.md",
+     "url": "https://ll.my.id/skill/skills/submission-graphical-abstract/references/contoh-csi.md",
+     "sha256": "ed79fa6dd80e237a9f811186061fc95ecc5515ae692ffef60f2ab7b8ef047a6d"
+    },
+    {
+     "path": "scripts/cek_ga.py",
+     "url": "https://ll.my.id/skill/skills/submission-graphical-abstract/scripts/cek_ga.py",
+     "sha256": "b8a66004609f8f0bbead46136edb8b55fc31d96882b52d1c52ec397b7bbf1bef"
+    },
+    {
+     "path": "scripts/ga_template.py",
+     "url": "https://ll.my.id/skill/skills/submission-graphical-abstract/scripts/ga_template.py",
+     "sha256": "b2bc86bec83041388b538a1e3b18b8a74b1f614928f12e153f30568cd182005d"
+    }
+   ]
+  },
+  {
+   "name": "submission-highlights",
+   "title": "Highlights naskah jurnal",
+   "description": "Write and check the Highlights of a journal submission (Elsevier and similar): 3-5 bullets of at most 85 characters including spaces, each carrying one new method or measured result with its number, novelty wording (new, novel, proposed, improve) that the evidence supports, no unhedged first/only claims, and every copy (LaTeX highlights block, .txt, .docx upload) kept identical. Includes a checker script for count, length, copy sync, and numbers traced to the manuscript. Use when drafting, shortening, or auditing highlights before submission or revision. Kata kunci: highlights, butir highlights, 85 karakter, submisi jurnal, Elsevier, kebaruan.",
+   "url": "https://ll.my.id/skill/skills/submission-highlights/SKILL.md",
+   "source": "https://github.com/llm-y/skill/tree/main/skills/submission-highlights",
+   "files": [
+    {
+     "path": "SKILL.md",
+     "url": "https://ll.my.id/skill/skills/submission-highlights/SKILL.md",
+     "sha256": "826f4e6d07337042d6cc4dc6ca587dff830f980089342d81490e19d4e3c7bad5"
+    },
+    {
+     "path": "scripts/cek_highlights.py",
+     "url": "https://ll.my.id/skill/skills/submission-highlights/scripts/cek_highlights.py",
+     "sha256": "d47dfd6627fa3b0f32f9644ff48538a1543ad94528c74473066f122e54550d74"
     }
    ]
   }

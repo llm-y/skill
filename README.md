@@ -12,6 +12,10 @@ Katalog: <https://ll.my.id/skill/>.
 | [journal-style](skills/journal-style/SKILL.md) | Aturan umum naskah jurnal dan cara mengukur gaya jurnal sasaran |
 | [journal-cbm](skills/journal-cbm/SKILL.md) | *Computers in Biology and Medicine* (Elsevier) |
 | [journal-bspc](skills/journal-bspc/SKILL.md) | *Biomedical Signal Processing and Control* (Elsevier), naskah EEG/motor imagery: korpus terukur, pembanding per protokol, pemeriksa naskah |
+| [journal-csi](skills/journal-csi/SKILL.md) | *Computer Standards & Interfaces* (Elsevier): rumus kebaruan terhadap incumbent bernama, bobot bukti, profil gaya 17 artikel |
+| [submission-highlights](skills/submission-highlights/SKILL.md) | *Highlights* 3–5 butir ≤ 85 karakter berbukti angka, kata kebaruan, salinan sinkron; pemeriksa |
+| [submission-cover-letter](skills/submission-cover-letter/SKILL.md) | Cover letter: lingkup, selisih terhadap incumbent, preseden jurnal, batas cakupan; templat dan pemeriksa salinan |
+| [submission-graphical-abstract](skills/submission-graphical-abstract/SKILL.md) | *Graphical abstract* 13 × 5 cm: rancangan, generator matplotlib berpengaman, pemeriksa berkas |
 | [cli-release](skills/cli-release/SKILL.md) | Rilis CLI lintas platform, installer, uji pasca-rilis |
 | [remote-ssh-admin](skills/remote-ssh-admin/SKILL.md) | OpenSSH dengan kunci publik (Linux, Windows), sudo, backup, pasang ulang OS dari jauh |
 | [install-git](skills/install-git/SKILL.md) | Memasang git di Linux, macOS, Windows; identitas dan kunci GitHub |
