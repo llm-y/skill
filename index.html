@@ -25,7 +25,7 @@
       Sumber: <a href="https://github.com/llm-y/skill">https://github.com/llm-y/skill</a> (GPL-3.0).</p>
     <label for="cari">Cari skill</label>
     <input id="cari" type="search" placeholder="mis. doi, pdf, jurnal, statistik" autocomplete="off">
-    <p id="jumlah" aria-live="polite">27 skill</p>
+    <p id="jumlah" aria-live="polite">28 skill</p>
     <article class="skill" id="agentic-slr" data-name="agentic-slr">
       <h2><a href="#agentic-slr">agentic-slr</a></h2>
       <p class="judul">Overlay: Pipeline SLR (Systematic Literature Review)</p>
@@ -214,6 +214,13 @@
       <p class="desc">Write and check the Highlights of a journal submission (Elsevier and similar): 3-5 bullets of at most 85 characters including spaces, each carrying one new method or measured result with its number, novelty wording (new, novel, proposed, improve) that the evidence supports, no unhedged first/only claims, and every copy (LaTeX highlights block, .txt, .docx upload) kept identical. Includes a checker script for count, length, copy sync, and numbers traced to the manuscript. Use when drafting, shortening, or auditing highlights before submission or revision. Kata kunci: highlights, butir highlights, 85 karakter, submisi jurnal, Elsevier, kebaruan.</p>
       <pre><code>curl -fsSL https://ll.my.id/skill/pasang.sh | sh -s submission-highlights</code></pre>
       <details><summary>Berkas (2)</summary><ul><li><a href="skills/submission-highlights/SKILL.md">SKILL.md</a></li><li><a href="skills/submission-highlights/scripts/cek_highlights.py">scripts/cek_highlights.py</a></li></ul></details>
+    </article>
+    <article class="skill" id="web-pentest" data-name="web-pentest">
+      <h2><a href="#web-pentest">web-pentest</a></h2>
+      <p class="judul">Uji Keamanan Web Internal Sebelum Rilis</p>
+      <p class="desc">Authorized pre-release security testing of a company&#x27;s own internal web applications, producing findings for the DevSecOps team to fix before release. Covers rules of engagement and scope authorization, reconnaissance and enumeration (subdomains, ports, technology fingerprinting, content and parameter discovery), vulnerability assessment mapped to the OWASP Top 10 and CWE, checking exposure to known CVEs using current advisories and nuclei templates, mapping observed techniques to MITRE ATT&amp;CK, and writing a remediation-focused report. Drives standard tools (nmap, httpx, ffuf, nuclei, nikto, sqlmap, OWASP ZAP, testssl.sh, trivy) through the shell. For assets the company owns or controls only; excludes denial-of-service, data destruction, social engineering, and any third-party or shared targets. Kata kunci: pentest web, uji keamanan sebelum rilis, enumerasi, DevSecOps, OWASP Top 10, CWE, CVE, MITRE ATT&amp;CK, kerentanan, laporan remediasi.</p>
+      <pre><code>curl -fsSL https://ll.my.id/skill/pasang.sh | sh -s web-pentest</code></pre>
+      <details><summary>Berkas (2)</summary><ul><li><a href="skills/web-pentest/SKILL.md">SKILL.md</a></li><li><a href="skills/web-pentest/references/pemetaan.md">references/pemetaan.md</a></li></ul></details>
     </article>
   </main>
   <script src="cari.js"></script>

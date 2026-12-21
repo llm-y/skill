@@ -522,6 +522,25 @@
      "sha256": "d47dfd6627fa3b0f32f9644ff48538a1543ad94528c74473066f122e54550d74"
     }
    ]
+  },
+  {
+   "name": "web-pentest",
+   "title": "Uji Keamanan Web Internal Sebelum Rilis",
+   "description": "Authorized pre-release security testing of a company's own internal web applications, producing findings for the DevSecOps team to fix before release. Covers rules of engagement and scope authorization, reconnaissance and enumeration (subdomains, ports, technology fingerprinting, content and parameter discovery), vulnerability assessment mapped to the OWASP Top 10 and CWE, checking exposure to known CVEs using current advisories and nuclei templates, mapping observed techniques to MITRE ATT&CK, and writing a remediation-focused report. Drives standard tools (nmap, httpx, ffuf, nuclei, nikto, sqlmap, OWASP ZAP, testssl.sh, trivy) through the shell. For assets the company owns or controls only; excludes denial-of-service, data destruction, social engineering, and any third-party or shared targets. Kata kunci: pentest web, uji keamanan sebelum rilis, enumerasi, DevSecOps, OWASP Top 10, CWE, CVE, MITRE ATT&CK, kerentanan, laporan remediasi.",
+   "url": "https://ll.my.id/skill/skills/web-pentest/SKILL.md",
+   "source": "https://github.com/llm-y/skill/tree/main/skills/web-pentest",
+   "files": [
+    {
+     "path": "SKILL.md",
+     "url": "https://ll.my.id/skill/skills/web-pentest/SKILL.md",
+     "sha256": "26271efbf4a2fc3f2df5f5125e66e71197ce6b3bbd2a4af71334e16cbcbb17f0"
+    },
+    {
+     "path": "references/pemetaan.md",
+     "url": "https://ll.my.id/skill/skills/web-pentest/references/pemetaan.md",
+     "sha256": "86ff4ead6155e228c23c9a438e729a99ad912ea5f0f5a31d0f7915f4057d0a5a"
+    }
+   ]
   }
  ]
 }
