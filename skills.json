@@ -396,20 +396,25 @@
   },
   {
    "name": "podcast-audio",
-   "title": "Membuat Podcast dan Drama Audio Lokal",
-   "description": "Produce natural-sounding Indonesian podcasts and audio dramas locally with text-to-speech (VoxCPM2 and Piper) using the llm-y/filler toolkit, so scripts and voices never leave the company. Covers writing the two-host dialog script (overlap, pauses, per-line expression and backchannel mood), choosing and locking host voices, rendering a podcast or a multi-character drama (narrator, sound effects, music), and checking the result (word error rate, seam continuity). Use when the user wants to create a company podcast, audio drama, voice-over, or narration on their own GPU server instead of a cloud text-to-speech service. Kata kunci: podcast perusahaan, TTS lokal, suara, narasi, drama audio, VoxCPM, Piper, dialog dua host, voice-over.",
+   "title": "Membuat Podcast dan Narasi Lokal",
+   "description": "Produce Indonesian two-host podcasts and narration locally with open-source text-to-speech (VoxCPM2, Apache-2.0) and check them with local speech recognition (faster-whisper), so scripts and voices never leave the company. Covers writing the dialog script, designing two distinct host voices from text descriptions, rendering with the bundled render.py, and verifying the result with the bundled cek.py (word error rate and detected language). Use when the user wants a company podcast, voice-over, or narration on their own GPU instead of a cloud text-to-speech service. Kata kunci: podcast perusahaan, TTS lokal, suara, narasi, dialog dua host, voice-over, VoxCPM, Whisper.",
    "url": "https://ll.my.id/skill/skills/podcast-audio/SKILL.md",
    "source": "https://github.com/llm-y/skill/tree/main/skills/podcast-audio",
    "files": [
     {
      "path": "SKILL.md",
      "url": "https://ll.my.id/skill/skills/podcast-audio/SKILL.md",
-     "sha256": "17d0ac9bf36cbeb6d25db91dcbedfcf43006489cca5d58decca9b92167dc7452"
+     "sha256": "f72f980a3939e872f22d25b495eddc3dfae3b3c5a23de1136bce7dbb65ea3a61"
     },
     {
-     "path": "references/format.md",
-     "url": "https://ll.my.id/skill/skills/podcast-audio/references/format.md",
-     "sha256": "20bd285b039b0ae5ec596036b16906fd857204571d02200541cc1c779b3f421b"
+     "path": "scripts/cek.py",
+     "url": "https://ll.my.id/skill/skills/podcast-audio/scripts/cek.py",
+     "sha256": "829ef33310b5e9135570f540af671f1770c470f51292cc5ed7920c556f308d77"
+    },
+    {
+     "path": "scripts/render.py",
+     "url": "https://ll.my.id/skill/skills/podcast-audio/scripts/render.py",
+     "sha256": "c986a14a66b3bc0c9c11d96b962068064b908467f49595705c32af2ada76aa54"
     }
    ]
   },

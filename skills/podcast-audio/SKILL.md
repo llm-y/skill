@@ -1,136 +1,109 @@
 ---
 name: podcast-audio
 description: >
-  Produce natural-sounding Indonesian podcasts and audio dramas locally with text-to-speech (VoxCPM2 and Piper) using the llm-y/filler toolkit, so scripts and voices never leave the company. Covers writing the two-host dialog script (overlap, pauses, per-line expression and backchannel mood), choosing and locking host voices, rendering a podcast or a multi-character drama (narrator, sound effects, music), and checking the result (word error rate, seam continuity). Use when the user wants to create a company podcast, audio drama, voice-over, or narration on their own GPU server instead of a cloud text-to-speech service. Kata kunci: podcast perusahaan, TTS lokal, suara, narasi, drama audio, VoxCPM, Piper, dialog dua host, voice-over.
+  Produce Indonesian two-host podcasts and narration locally with open-source text-to-speech (VoxCPM2, Apache-2.0) and check them with local speech recognition (faster-whisper), so scripts and voices never leave the company. Covers writing the dialog script, designing two distinct host voices from text descriptions, rendering with the bundled render.py, and verifying the result with the bundled cek.py (word error rate and detected language). Use when the user wants a company podcast, voice-over, or narration on their own GPU instead of a cloud text-to-speech service. Kata kunci: podcast perusahaan, TTS lokal, suara, narasi, dialog dua host, voice-over, VoxCPM, Whisper.
 license: GPL-3.0
 compatibility: >
-  Butuh GPU NVIDIA (RTX 3060 12 GB cukup) dan Python >= 3.10. Memakai toolkit llm-y/filler
-  (git@github.com:llm-y/filler.git) dengan venv berisi voxcpm, piper-tts, faster-whisper, soundfile, numpy, scipy, librosa.
-  Bobot VoxCPM2 (~4,7 GB) terunduh otomatis saat render pertama. Semua proses lokal.
+  Butuh GPU NVIDIA (memori 8 GB atau lebih) dan Python >= 3.10, dengan venv berisi voxcpm, faster-whisper, soundfile,
+  numpy. Bobot VoxCPM2 dan Whisper large-v3 terunduh otomatis dari Hugging Face saat pertama dipakai. Semua proses lokal.
 ---
 
-# Membuat Podcast dan Drama Audio Lokal
+# Membuat Podcast dan Narasi Lokal
 
-Panduan bagi agen untuk menghasilkan podcast dua host dan drama audio dalam bahasa
-Indonesia yang terdengar manusiawi, memakai TTS lokal lewat toolkit `llm-y/filler`.
-Naskah dan suara tidak keluar ke layanan cloud.
+Panduan bagi agen untuk menghasilkan podcast dua host atau narasi berbahasa Indonesia
+dengan TTS lokal. Naskah dan suara tidak keluar ke layanan cloud.
 
-Pakai skill ini saat pengguna ingin membuat podcast, drama audio, narasi, atau
-voice-over di server GPU sendiri. Renderer dijalankan lewat `bash`; tugas agen adalah
-menulis naskah yang benar formatnya, memilih suara, menjalankan render, lalu memeriksa hasilnya.
+Komponen (sumber terbuka):
+
+- **VoxCPM2** (OpenBMB, Apache-2.0, boleh komersial): teks menjadi suara 48 kHz,
+  mendukung bahasa Indonesia, suara dirancang dari deskripsi teks.
+- **faster-whisper** (SYSTRAN, MIT): mendengarkan ulang hasil untuk pemeriksaan.
+
+Dua skrip siap pakai ada di folder skill ini: `scripts/render.py` dan `scripts/cek.py`.
+Keduanya diuji pada GPU 12 GB (voxcpm 2.0.3, faster-whisper 1.2.1, Desember 2026).
 
 ## Urutan kerja
 
-1. Pasang toolkit (sekali).
-2. Tulis naskah dalam format yang tepat.
-3. Pilih dua suara host dan kunci di `podcast.toml`.
+1. Siapkan lingkungan (sekali).
+2. Tulis naskah dengan format yang benar.
+3. Rancang dua suara host.
 4. Render.
 5. Cek sebelum dikirim.
 
-Rincian format naskah ada di `references/format.md`.
-
-## 1. Pasang toolkit
+## 1. Siapkan lingkungan
 
 ```bash
-git clone git@github.com:llm-y/filler.git && cd filler
+mkdir podcast && cd podcast
 python3 -m venv .venv
-.venv/bin/pip install voxcpm piper-tts faster-whisper soundfile numpy scipy librosa
-.venv/bin/python -m piper.download_voices --download-dir voices id_ID-news_tts-medium
+.venv/bin/pip install voxcpm faster-whisper soundfile numpy
 ```
 
-Perlu ruang disk sekitar 9 GB (venv 7,3 GB, bobot VoxCPM2 4,7 GB, faster-whisper 2,9 GB
-untuk cek WER). Bobot VoxCPM2 terunduh saat render pertama.
+Salin `scripts/render.py` dan `scripts/cek.py` dari folder skill ini ke folder kerja
+(baca dengan tool `skill`, tulis dengan `write`).
 
-## 2. Tulis naskah
+## 2. Tulis naskah (`dialog.txt`)
 
-Dua bentuk utama (format lengkap di `references/format.md`):
-
-- **Podcast dua host** (`dialog.txt`): satu baris satu giliran, `A:` dan `B:`.
-  Tambahkan `[overlap=0.35]` agar giliran saling memotong dan `[pause=0.6]` untuk jeda.
-- **Drama audio** (naskah `.txt` + `.toml`): banyak tokoh plus narator, baris `NAMA: teks`,
-  mendukung `[sfx=...]`, `[musik=...]`, `[pan=...]`, `[jauh=...]`.
-
-Contoh podcast singkat:
+- Satu baris satu giliran: `A: teks` atau `B: teks`.
+- Baris `[jeda=0.8]` menyisipkan jeda (detik), misalnya di pergantian topik.
+- Tanda lain dalam kurung siku di dalam kalimat diabaikan (tidak diucapkan).
+- Baris lain (judul, catatan) diabaikan.
 
 ```
 A: Halo, selamat datang di podcast internal kita.
-B: [overlap=0.3] Halo semua. Hari ini kita bahas keamanan data, ya.
-A: [gaya=serius] Betul. Mulai dari hal paling sering keliru.
-B: [sela=kaget] Oh, yang mana tuh?
+B: Halo juga. Hari ini kita membahas kata sandi yang aman.
+[jeda=0.8]
+A: Pertama, jangan pakai kata sandi yang sama untuk banyak akun.
+B: Setuju. Pakai pengelola kata sandi supaya mudah diingat.
 ```
 
-Tulis bahasa Indonesia apa adanya (boleh santai: `nggak`, `udah`). Tulis singkatan
-secara penuh (`s.d.` menjadi `sampai dengan`) dan angka penting sebagai kata, agar
-tidak salah baca. Satu baris = satu kalimat.
+Aturan menulis agar terbaca benar:
 
-## 3. Pilih dua suara host, lalu kunci
+- Kalimat pendek, satu gagasan per giliran.
+- Angka ditulis sebagai kata ("dua puluh lima"), singkatan ditulis penuh
+  ("dsb" menjadi "dan sebagainya", "s.d." menjadi "sampai dengan").
+- Istilah asing secukupnya; bila perlu, tulis sebagaimana diucapkan.
 
-Audisi beberapa kandidat dengan satu kalimat contoh sebelum menyentuh naskah:
+Untuk narasi satu suara, pakai `A:` saja di semua baris.
 
-```bash
-.venv/bin/python vox_filler.py \
-  --text "Halo, selamat datang. Kita mulai pelan-pelan, ya." \
-  --voice "A young Indonesian man, warm, relaxed, podcast host" \
-  --voice "An Indonesian woman in her 30s, clear, friendly, energetic" \
-  -o out/audisi
-```
+## 3. Rancang dua suara host
 
-Dengarkan `out/audisi_*.wav`, tetapkan satu sebagai **A** dan satu sebagai **B**, lalu
-simpan pilihan di `podcast.toml` (`voice_a`/`voice_b`), bukan hanya di riwayat shell,
-supaya suara tidak tertukar di render berikutnya.
+Suara dibuat dari deskripsi berbahasa Inggris (jenis kelamin, usia, warna suara, gaya).
+Pilih dua deskripsi yang jelas berbeda supaya A dan B mudah dibedakan:
 
-Syarat pasangan A dan B (teknis, bukan selera):
+- A: `A young Indonesian man, warm and relaxed podcast host`
+- B: `An Indonesian woman in her thirties, clear and friendly`
 
-- Nada dasar berbeda minimal 60 Hz (log render mencetak `nada acuan: A=...Hz, B=...Hz`).
-- Tempo atau energi berbeda: satu lebih santai, satu lebih cepat.
-- Keduanya terdengar seperti orang Indonesia mengobrol, bukan pembaca berita.
-
-Untuk memakai suara sendiri: siapkan klip bersih 5 sampai 10 detik per host
-(`voices/a.wav`, `voices/b.wav`), pakai `--ref-a`/`--ref-b`, dan tetap isi
-`--voice-a`/`--voice-b` sebagai acuan gaya.
+Uji dulu dengan naskah dua sampai empat baris. Bila suara belum cocok, ubah
+deskripsinya, bukan naskahnya. Catat deskripsi terpilih (misalnya di `README` folder
+kerja) agar render berikutnya memakai suara yang sama. `--seed` yang sama memberi hasil
+yang sama.
 
 ## 4. Render
 
 ```bash
-# Podcast (semua aturan wajib sudah menyatu; suara dibaca dari podcast.toml)
-.venv/bin/python podcast.py dialog.txt --config podcast.toml \
-  --timeline out/podcast.json -o out/podcast.wav
-
-# Monolog / narasi
-.venv/bin/python vox_filler.py script.txt --fillers 0.3 --voice "<deskripsi>" -o out/vox
-
-# Drama audio
-.venv/bin/python drama.py naskah.txt --config drama.toml -o out/drama.wav
+.venv/bin/python render.py dialog.txt \
+  --a "A young Indonesian man, warm and relaxed podcast host" \
+  --b "An Indonesian woman in her thirties, clear and friendly" \
+  -o podcast.wav
 ```
 
-Tanpa argumen tambahan pun hasilnya sudah memenuhi aturan wajib: filler (helaan, jeda,
-kata pengisi), soundstage (room tone, reverb, dengung, pan), serta overlap dan
-backchannel untuk dialog.
+Render pertama memuat model (beberapa menit). Sebagai gambaran, naskah empat giliran
+selesai sekitar satu menit pada GPU 12 GB dan menghasilkan audio 16 detik. Untuk naskah
+panjang, biarkan berjalan sebagai job latar.
 
 ## 5. Cek sebelum dikirim
 
 ```bash
-.venv/bin/python cek_wer.py script.txt out/podcast.wav --fillers 0.3 --seed 42
-.venv/bin/python cek_sambungan.py out/podcast.wav out/podcast.json
+.venv/bin/python cek.py dialog.txt podcast.wav
 ```
 
-Lolos bila WER di bawah 5 persen, bahasa terdeteksi `id` (prob di atas 0,9), tidak ada
-lompatan level lebih dari 15 dB di titik sambung, dan tidak ada potongan di awal atau akhir.
+Lolos (exit 0, tercetak `LOLOS`) bila bahasa terdeteksi `id` dan WER di bawah 5 persen.
+Bila belum lolos: cari kata yang salah (biasanya angka, singkatan, istilah asing),
+tulis ulang di naskah sebagaimana diucapkan, lalu render ulang. Jangan menyatakan
+selesai sebelum `cek.py` lolos.
 
-## Aturan yang tidak boleh dilanggar
+## Batas dan etika
 
-- **Kunci timbre host** dari klip referensi; jangan pakai `--no-lock` untuk hasil publikasi.
-  Tanpa kunci, timbre satu host bisa melompat antar baris.
-- **Jangan menolkan `--noise`/`--reverb`**: room tone dan reverb yang membuat dua host
-  terdengar di satu ruangan. Untuk drama audio, justru matikan time-stretch/pitch-shift
-  (`speed`/`pitch` natural) dan bedakan tokoh lewat deskripsi suara, bukan DSP.
-- **`--speed` tetap 0,85 sampai 1,15.** Di luar itu terdengar seperti rekaman dipercepat
-  atau diperlambat.
-- **Jangan mengejar kontras A dan B lewat ekspresi.** Kontras datang dari pilihan suara;
-  ekspresi hanya menggeser tempo dan nada sekitar satu semitone.
-- Narator drama tidak diberi efek `[jauh=...]`; suaranya harus dekat dan jelas.
-
-## Privasi
-
-Semua render berjalan di komputer sendiri. Naskah, suara host, dan hasil audio tidak
-dikirim ke layanan pihak ketiga. Cocok untuk materi internal perusahaan.
+- Jangan meniru suara orang sungguhan tanpa persetujuan tertulisnya.
+- Untuk suara rancangan, sarankan pengguna mencantumkan bahwa suaranya buatan AI.
+- Semua proses lokal: naskah, suara, dan audio tidak dikirim ke pihak ketiga.

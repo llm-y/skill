@@ -114,7 +114,7 @@
   {
    "name": "podcast-audio",
    "source": "./skills/podcast-audio",
-   "description": "Produce natural-sounding Indonesian podcasts and audio dramas locally with text-to-speech (VoxCPM2 and Piper) using the llm-y/filler toolkit, so scripts and voices never leave the company. Covers writing the two-host dialog script (overlap, pauses, per-line expression and backchannel mood), choosing and locking host voices, rendering a podcast or a multi-character drama (narrator, sound effects, music), and checking the result (word error rate, seam continuity). Use when the user wants to create a company podcast, audio drama, voice-over, or narration on their own GPU server instead of a cloud text-to-speech service. Kata kunci: podcast perusahaan, TTS lokal, suara, narasi, drama audio, VoxCPM, Piper, dialog dua host, voice-over."
+   "description": "Produce Indonesian two-host podcasts and narration locally with open-source text-to-speech (VoxCPM2, Apache-2.0) and check them with local speech recognition (faster-whisper), so scripts and voices never leave the company. Covers writing the dialog script, designing two distinct host voices from text descriptions, rendering with the bundled render.py, and verifying the result with the bundled cek.py (word error rate and detected language). Use when the user wants a company podcast, voice-over, or narration on their own GPU instead of a cloud text-to-speech service. Kata kunci: podcast perusahaan, TTS lokal, suara, narasi, dialog dua host, voice-over, VoxCPM, Whisper."
   },
   {
    "name": "python-uv",
