@@ -11,6 +11,19 @@ Panduan bagi agen untuk membuat skill baru yang rapi sesuai standar Agent Skills
 (agentskills.io) yang dibaca llmy. Formatnya sama untuk skill publik maupun
 privat; yang berbeda hanya tempat penyimpanannya.
 
+## Di mana membuatnya (WAJIB)
+
+Saat membuat skill baru, buat foldernya di:
+
+- `.agents/skills/<nama>/` di akar proyek (hanya proyek ini), **atau**
+- `~/.agents/skills/<nama>/` (semua proyek, setara opsi `-g`).
+
+Pakai `.agents/skills`, **JANGAN membuat folder `.claude/skills` yang baru**.
+`.claude/skills` hanya ikut dibaca demi kompatibilitas dengan Claude Code; bila
+folder itu sudah ada, skill tetap berjalan, tetapi untuk skill baru taruh di
+`.agents/skills`. Buat foldernya bila belum ada; jangan menaruh skill di luar
+kedua lokasi itu.
+
 ## Isi folder (atau isi zip) sebuah skill
 
 ```
@@ -31,7 +44,8 @@ di `references/spesifikasi.md`.
 
 1. **Pilih nama**: huruf kecil, angka, dan tanda hubung (tanpa diawali/diakhiri
    hubung, tanpa `--`), 1-64 karakter. Nama folder HARUS sama dengan `name` di
-   frontmatter.
+   frontmatter. Buat folder itu di `.agents/skills/<nama>/` (atau
+   `~/.agents/skills/<nama>/`), bukan `.claude/skills`.
 2. **Tulis frontmatter** di `SKILL.md`:
 
 ```

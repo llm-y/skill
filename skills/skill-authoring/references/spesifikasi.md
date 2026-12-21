@@ -30,6 +30,9 @@ Nilai boleh satu baris, berkutip, atau blok `>`/`|` yang menjorok.
 
 - Dibaca dari `.agents/skills` dan `.claude/skills` di akar proyek, lalu di folder
   sama di home. Nama sama: skill proyek menang.
+- Untuk skill **baru**, pakai `.agents/skills` (konvensi llmy). `.claude/skills`
+  hanya ikut dibaca demi kompatibilitas Claude Code; jangan membuat folder itu
+  khusus untuk skill baru.
 - Model melihat `name` + `description` di system prompt (bagian per proyek). Isi
   `SKILL.md` dibaca saat skill dipakai lewat tool `skill`.
 - Berkas di `references/` dibaca lewat tool yang sama; path relatif tanpa `..`,
