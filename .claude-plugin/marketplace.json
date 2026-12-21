@@ -142,6 +142,11 @@
    "description": "Cite scientific literature without fabrication: search registries before writing (OpenAlex, Crossref), take official BibTeX from the DOI registry instead of typing entries, verify every DOI (registered in Crossref/DataCite, title, year, first author), check \\cite keys against the .bib file, and never claim Scopus/WoS indexing without checking. Use when writing a literature review, introduction, related work, bibliography, BibTeX, or answering with references/DOIs. Kata kunci: sitasi, daftar pustaka, rujukan, DOI, BibTeX, tanpa halusinasi."
   },
   {
+   "name": "skill-authoring",
+   "source": "./skills/skill-authoring",
+   "description": "Author a new Agent Skill for llmy following the agentskills.io convention: the folder layout, the SKILL.md frontmatter (name, description, optional license and compatibility), writing a focused instruction body with reference files and helper scripts, the naming rules, what the model actually sees, and installing it (from the public catalog, or as a private local folder or .zip). Use when the user wants to create, scaffold, structure, or fix a skill, or asks how a skill or its folder/zip should be formatted. Kata kunci: skill, SKILL.md, Agent Skills, frontmatter, membuat skill, konvensi skill, skill privat, folder skill, .agents/skills, pasang skill, authoring."
+  },
+  {
    "name": "submission-cover-letter",
    "source": "./skills/submission-cover-letter",
    "description": "Write and check the cover letter of a journal submission so an editor can judge fit and contribution in minutes: scope fit in the journal's own aims-and-scope words, the contribution stated as a measured delta against a named standard, tool, or protocol, the evidence with numbers, precedent papers from the same journal cited by volume and article number, explicit scope limits, data and declarations, and no unhedged first/only claims. Includes a template and a checker that keeps .md, .docx, and .pdf copies identical, enforces a page limit and required phrases, and catches leftover placeholders. Use when drafting, shortening, or auditing a cover letter before submission or resubmission. Kata kunci: cover letter, surat pengantar, submisi jurnal, editor, desk reject, Elsevier."

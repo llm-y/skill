@@ -25,7 +25,7 @@
       Sumber: <a href="https://github.com/llm-y/skill">https://github.com/llm-y/skill</a> (GPL-3.0).</p>
     <label for="cari">Cari skill</label>
     <input id="cari" type="search" placeholder="mis. doi, pdf, jurnal, statistik" autocomplete="off">
-    <p id="jumlah" aria-live="polite">33 skill</p>
+    <p id="jumlah" aria-live="polite">34 skill</p>
     <article class="skill" id="agentic-slr" data-name="agentic-slr">
       <h2><a href="#agentic-slr">agentic-slr</a></h2>
       <p class="judul">Overlay: Pipeline SLR (Systematic Literature Review)</p>
@@ -214,6 +214,13 @@
       <p class="desc">Cite scientific literature without fabrication: search registries before writing (OpenAlex, Crossref), take official BibTeX from the DOI registry instead of typing entries, verify every DOI (registered in Crossref/DataCite, title, year, first author), check \cite keys against the .bib file, and never claim Scopus/WoS indexing without checking. Use when writing a literature review, introduction, related work, bibliography, BibTeX, or answering with references/DOIs. Kata kunci: sitasi, daftar pustaka, rujukan, DOI, BibTeX, tanpa halusinasi.</p>
       <pre><code>curl -fsSL https://ll.my.id/skill/pasang.sh | sh -s scientific-references</code></pre>
       <details><summary>Berkas (4)</summary><ul><li><a href="skills/scientific-references/SKILL.md">SKILL.md</a></li><li><a href="skills/scientific-references/references/pertanyaan-literatur.md">references/pertanyaan-literatur.md</a></li><li><a href="skills/scientific-references/references/registry.md">references/registry.md</a></li><li><a href="skills/scientific-references/scripts/cek_doi.py">scripts/cek_doi.py</a></li></ul></details>
+    </article>
+    <article class="skill" id="skill-authoring" data-name="skill-authoring">
+      <h2><a href="#skill-authoring">skill-authoring</a></h2>
+      <p class="judul">Membuat Agent Skill untuk llmy</p>
+      <p class="desc">Author a new Agent Skill for llmy following the agentskills.io convention: the folder layout, the SKILL.md frontmatter (name, description, optional license and compatibility), writing a focused instruction body with reference files and helper scripts, the naming rules, what the model actually sees, and installing it (from the public catalog, or as a private local folder or .zip). Use when the user wants to create, scaffold, structure, or fix a skill, or asks how a skill or its folder/zip should be formatted. Kata kunci: skill, SKILL.md, Agent Skills, frontmatter, membuat skill, konvensi skill, skill privat, folder skill, .agents/skills, pasang skill, authoring.</p>
+      <pre><code>curl -fsSL https://ll.my.id/skill/pasang.sh | sh -s skill-authoring</code></pre>
+      <details><summary>Berkas (2)</summary><ul><li><a href="skills/skill-authoring/SKILL.md">SKILL.md</a></li><li><a href="skills/skill-authoring/references/spesifikasi.md">references/spesifikasi.md</a></li></ul></details>
     </article>
     <article class="skill" id="submission-cover-letter" data-name="submission-cover-letter">
       <h2><a href="#submission-cover-letter">submission-cover-letter</a></h2>

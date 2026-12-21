@@ -509,6 +509,25 @@
    ]
   },
   {
+   "name": "skill-authoring",
+   "title": "Membuat Agent Skill untuk llmy",
+   "description": "Author a new Agent Skill for llmy following the agentskills.io convention: the folder layout, the SKILL.md frontmatter (name, description, optional license and compatibility), writing a focused instruction body with reference files and helper scripts, the naming rules, what the model actually sees, and installing it (from the public catalog, or as a private local folder or .zip). Use when the user wants to create, scaffold, structure, or fix a skill, or asks how a skill or its folder/zip should be formatted. Kata kunci: skill, SKILL.md, Agent Skills, frontmatter, membuat skill, konvensi skill, skill privat, folder skill, .agents/skills, pasang skill, authoring.",
+   "url": "https://ll.my.id/skill/skills/skill-authoring/SKILL.md",
+   "source": "https://github.com/llm-y/skill/tree/main/skills/skill-authoring",
+   "files": [
+    {
+     "path": "SKILL.md",
+     "url": "https://ll.my.id/skill/skills/skill-authoring/SKILL.md",
+     "sha256": "4921d2a6d2974e3c1a23174fbc37a7eab443b0f4206a94ecc6e05366583fd955"
+    },
+    {
+     "path": "references/spesifikasi.md",
+     "url": "https://ll.my.id/skill/skills/skill-authoring/references/spesifikasi.md",
+     "sha256": "f0b4dac2e8e6727187318f0a585b66aa7eaee8e8a697063999ae722a51c49c8e"
+    }
+   ]
+  },
+  {
    "name": "submission-cover-letter",
    "title": "Cover letter submisi jurnal",
    "description": "Write and check the cover letter of a journal submission so an editor can judge fit and contribution in minutes: scope fit in the journal's own aims-and-scope words, the contribution stated as a measured delta against a named standard, tool, or protocol, the evidence with numbers, precedent papers from the same journal cited by volume and article number, explicit scope limits, data and declarations, and no unhedged first/only claims. Includes a template and a checker that keeps .md, .docx, and .pdf copies identical, enforces a page limit and required phrases, and catches leftover placeholders. Use when drafting, shortening, or auditing a cover letter before submission or resubmission. Kata kunci: cover letter, surat pengantar, submisi jurnal, editor, desk reject, Elsevier.",
