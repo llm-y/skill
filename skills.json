@@ -560,6 +560,25 @@
      "sha256": "86ff4ead6155e228c23c9a438e729a99ad912ea5f0f5a31d0f7915f4057d0a5a"
     }
    ]
+  },
+  {
+   "name": "wireless-rf",
+   "title": "Keamanan Nirkabel dan Pemantauan Spektrum",
+   "description": "Authorized wireless-network auditing and radio-spectrum monitoring for a company's own environment, using a WiFi 6E adapter (such as the Alfa AWUS036AXML, MediaTek MT7921AU) in monitor mode and, optionally, a software-defined radio (RTL-SDR, HackRF) for receive-only spectrum survey. Covers putting the adapter in monitor mode, surveying 2.4/5/6 GHz access points, detecting rogue or evil-twin access points, auditing the company's own WiFi encryption and password strength from a captured handshake or PMKID, and SDR spectrum survey to spot unexpected transmitters and receive legal signals. For the company's own networks and premises with written authorization only; excludes deauthentication, jamming or any denial-of-service, attacking or cracking third-party networks, intercepting others' traffic, and unlicensed transmission. Kata kunci: keamanan nirkabel, WiFi 6E, Alfa AWUS036AXML, monitor mode, SDR, RTL-SDR, HackRF, spektrum, rogue AP, evil twin, aircrack, kismet, audit WiFi, pemantauan spektrum.",
+   "url": "https://ll.my.id/skill/skills/wireless-rf/SKILL.md",
+   "source": "https://github.com/llm-y/skill/tree/main/skills/wireless-rf",
+   "files": [
+    {
+     "path": "SKILL.md",
+     "url": "https://ll.my.id/skill/skills/wireless-rf/SKILL.md",
+     "sha256": "03e716b34b24cfbbc9cb39e66a2d688514d780426e8078c02739e61376956c4c"
+    },
+    {
+     "path": "references/alat.md",
+     "url": "https://ll.my.id/skill/skills/wireless-rf/references/alat.md",
+     "sha256": "65b5b3f8cfcdf9db6374d351d6e77a1ea1999cffe00fe5756ddc1e0bac6b24a0"
+    }
+   ]
   }
  ]
 }

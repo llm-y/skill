@@ -150,6 +150,11 @@
    "name": "web-pentest",
    "source": "./skills/web-pentest",
    "description": "Authorized pre-release security testing of a company's own internal web applications, producing findings for the DevSecOps team to fix before release. Covers rules of engagement and scope authorization, reconnaissance and enumeration (subdomains, ports, technology fingerprinting, content and parameter discovery), vulnerability assessment mapped to the OWASP Top 10 and CWE, checking exposure to known CVEs using current advisories and nuclei templates, mapping observed techniques to MITRE ATT&CK, and writing a remediation-focused report. Drives standard tools (nmap, httpx, ffuf, nuclei, nikto, sqlmap, OWASP ZAP, testssl.sh, trivy) through the shell. For assets the company owns or controls only; excludes denial-of-service, data destruction, social engineering, and any third-party or shared targets. Kata kunci: pentest web, uji keamanan sebelum rilis, enumerasi, DevSecOps, OWASP Top 10, CWE, CVE, MITRE ATT&CK, kerentanan, laporan remediasi."
+  },
+  {
+   "name": "wireless-rf",
+   "source": "./skills/wireless-rf",
+   "description": "Authorized wireless-network auditing and radio-spectrum monitoring for a company's own environment, using a WiFi 6E adapter (such as the Alfa AWUS036AXML, MediaTek MT7921AU) in monitor mode and, optionally, a software-defined radio (RTL-SDR, HackRF) for receive-only spectrum survey. Covers putting the adapter in monitor mode, surveying 2.4/5/6 GHz access points, detecting rogue or evil-twin access points, auditing the company's own WiFi encryption and password strength from a captured handshake or PMKID, and SDR spectrum survey to spot unexpected transmitters and receive legal signals. For the company's own networks and premises with written authorization only; excludes deauthentication, jamming or any denial-of-service, attacking or cracking third-party networks, intercepting others' traffic, and unlicensed transmission. Kata kunci: keamanan nirkabel, WiFi 6E, Alfa AWUS036AXML, monitor mode, SDR, RTL-SDR, HackRF, spektrum, rogue AP, evil twin, aircrack, kismet, audit WiFi, pemantauan spektrum."
   }
  ]
 }
