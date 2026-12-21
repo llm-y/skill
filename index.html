@@ -25,7 +25,7 @@
       Sumber: <a href="https://github.com/llm-y/skill">https://github.com/llm-y/skill</a> (GPL-3.0).</p>
     <label for="cari">Cari skill</label>
     <input id="cari" type="search" placeholder="mis. doi, pdf, jurnal, statistik" autocomplete="off">
-    <p id="jumlah" aria-live="polite">26 skill</p>
+    <p id="jumlah" aria-live="polite">27 skill</p>
     <article class="skill" id="agentic-slr" data-name="agentic-slr">
       <h2><a href="#agentic-slr">agentic-slr</a></h2>
       <p class="judul">Overlay: Pipeline SLR (Systematic Literature Review)</p>
@@ -151,6 +151,13 @@
       <p class="desc">Design, run, and analyse a paired before/after experiment with binary outcomes (old vs new version of a prompt, agent, model, tool, or pipeline on the same tasks): pre-registration, alternating runs, exact McNemar, unit-level sign-flip, Fisher, Wilson intervals, Holm correction, and honest reporting of null results. Use when asked to prove a change helps, compare two LLM/agent versions, evaluate A/B on a fixed task set, or report significance. Kata kunci: eksperimen berpasangan, uji signifikansi, McNemar, lama vs baru.</p>
       <pre><code>curl -fsSL https://ll.my.id/skill/pasang.sh | sh -s paired-experiments</code></pre>
       <details><summary>Berkas (3)</summary><ul><li><a href="skills/paired-experiments/SKILL.md">SKILL.md</a></li><li><a href="skills/paired-experiments/references/pra-registrasi.md">references/pra-registrasi.md</a></li><li><a href="skills/paired-experiments/scripts/paired.py">scripts/paired.py</a></li></ul></details>
+    </article>
+    <article class="skill" id="podcast-audio" data-name="podcast-audio">
+      <h2><a href="#podcast-audio">podcast-audio</a></h2>
+      <p class="judul">Membuat Podcast dan Drama Audio Lokal</p>
+      <p class="desc">Produce natural-sounding Indonesian podcasts and audio dramas locally with text-to-speech (VoxCPM2 and Piper) using the llm-y/filler toolkit, so scripts and voices never leave the company. Covers writing the two-host dialog script (overlap, pauses, per-line expression and backchannel mood), choosing and locking host voices, rendering a podcast or a multi-character drama (narrator, sound effects, music), and checking the result (word error rate, seam continuity). Use when the user wants to create a company podcast, audio drama, voice-over, or narration on their own GPU server instead of a cloud text-to-speech service. Kata kunci: podcast perusahaan, TTS lokal, suara, narasi, drama audio, VoxCPM, Piper, dialog dua host, voice-over.</p>
+      <pre><code>curl -fsSL https://ll.my.id/skill/pasang.sh | sh -s podcast-audio</code></pre>
+      <details><summary>Berkas (2)</summary><ul><li><a href="skills/podcast-audio/SKILL.md">SKILL.md</a></li><li><a href="skills/podcast-audio/references/format.md">references/format.md</a></li></ul></details>
     </article>
     <article class="skill" id="python-uv" data-name="python-uv">
       <h2><a href="#python-uv">python-uv</a></h2>

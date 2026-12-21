@@ -97,6 +97,11 @@
    "description": "Design, run, and analyse a paired before/after experiment with binary outcomes (old vs new version of a prompt, agent, model, tool, or pipeline on the same tasks): pre-registration, alternating runs, exact McNemar, unit-level sign-flip, Fisher, Wilson intervals, Holm correction, and honest reporting of null results. Use when asked to prove a change helps, compare two LLM/agent versions, evaluate A/B on a fixed task set, or report significance. Kata kunci: eksperimen berpasangan, uji signifikansi, McNemar, lama vs baru."
   },
   {
+   "name": "podcast-audio",
+   "source": "./skills/podcast-audio",
+   "description": "Produce natural-sounding Indonesian podcasts and audio dramas locally with text-to-speech (VoxCPM2 and Piper) using the llm-y/filler toolkit, so scripts and voices never leave the company. Covers writing the two-host dialog script (overlap, pauses, per-line expression and backchannel mood), choosing and locking host voices, rendering a podcast or a multi-character drama (narrator, sound effects, music), and checking the result (word error rate, seam continuity). Use when the user wants to create a company podcast, audio drama, voice-over, or narration on their own GPU server instead of a cloud text-to-speech service. Kata kunci: podcast perusahaan, TTS lokal, suara, narasi, drama audio, VoxCPM, Piper, dialog dua host, voice-over."
+  },
+  {
    "name": "python-uv",
    "source": "./skills/python-uv",
    "description": "Run and manage Python with uv, the lightest fast path: install uv without admin, run one-off scripts with temporary dependencies (uv run --with, inline PEP 723 metadata), per-project .venv and uv.lock, uv pip for existing requirements.txt, Python versions without system packages, and keeping caches out of the project. Use when Python dependencies are needed, pip install fails (\"externally-managed-environment\"), a venv must be created, or the user asks for a light Python setup. Kata kunci: python, uv, venv, pip install gagal, virtualenv, paket python."
