@@ -17,6 +17,16 @@
    "description": "Building LLM-based agentic systems: human-in-the-loop, explainability, neuro-symbolic and multi-tenant invariants, reproducible LLM errors, UX for long AI operations, stable pipeline protocols, state-first debugging, deploy verification, and a testing model. Use when designing or debugging an AI agent or multi-step LLM pipeline. Kata kunci: sistem agentic, agen AI, pipeline LLM, HITL."
   },
   {
+   "name": "automotive-can",
+   "source": "./skills/automotive-can",
+   "description": "Understand and harden the attack surface of a vehicle's own in-car network (CAN bus), for the owner's own vehicle or a test bench, using read-only CAN sniffing and standard OBD-II/UDS diagnostic reads. Covers connecting a USB-to-CAN or ELM327 adapter via SocketCAN, listing and decoding CAN traffic (candump, cansniffer), reading standard OBD-II PIDs and diagnostic trouble codes, understanding which ECUs and services are exposed, the risk of aftermarket OBD-II dongles and telematics, and defensive recommendations (gateway segmentation, secured diagnostics, CAN intrusion detection). Read-only and defensive only. Does not send control frames, fuzz, actuate, or do anything that could affect vehicle safety. Kata kunci: keamanan otomotif, CAN bus, OBD-II, UDS, SocketCAN, candump, ELM327, ECU, DTC, permukaan serang, pengerasan, read-only."
+  },
+  {
+   "name": "bluetooth-security",
+   "source": "./skills/bluetooth-security",
+   "description": "Inventory and audit a company's own Bluetooth and BLE devices, find vulnerable or misconfigured ones, and harden them. Covers discovering and listing nearby company devices, reading their version, pairing mode and services, spotting always-discoverable devices, weak or legacy pairing (Just Works), outdated firmware with known advisories, and trackable addresses, then recommending fixes (disable when unused, non-discoverable, Secure Connections with MITM protection, firmware updates, removing unknown paired devices). Defensive and authorized use only: for the organization's own devices and premises. Does not inject, flood, spoof-to-attack, or eavesdrop on other parties. Kata kunci: keamanan Bluetooth, BLE, audit, inventaris perangkat, pairing, Secure Connections, rogue peripheral, pengerasan, bluetoothctl, bluez, deteksi."
+  },
+  {
    "name": "book-bukupedia",
    "source": "./skills/book-bukupedia",
    "description": "Bukupedia publisher LaTeX book template: page size and margins, fonts and paragraphs, headings, figures, tables and references in the template's style, compilation with Tectonic, and a template checklist. Use when a book uses the Bukupedia template. Kata kunci: template Bukupedia, LaTeX buku, penerbit."
@@ -145,6 +155,11 @@
    "name": "submission-highlights",
    "source": "./skills/submission-highlights",
    "description": "Write and check the Highlights of a journal submission (Elsevier and similar): 3-5 bullets of at most 85 characters including spaces, each carrying one new method or measured result with its number, novelty wording (new, novel, proposed, improve) that the evidence supports, no unhedged first/only claims, and every copy (LaTeX highlights block, .txt, .docx upload) kept identical. Includes a checker script for count, length, copy sync, and numbers traced to the manuscript. Use when drafting, shortening, or auditing highlights before submission or revision. Kata kunci: highlights, butir highlights, 85 karakter, submisi jurnal, Elsevier, kebaruan."
+  },
+  {
+   "name": "usb-endpoint-security",
+   "source": "./skills/usb-endpoint-security",
+   "description": "Assess and harden a company's own endpoints against malicious USB devices (BadUSB and rogue HID keystroke injection, untrusted mass storage, rogue USB network adapters). Covers understanding how these attacks work, inventorying which USB device classes machines accept, verifying device-control policy, enforcing allowlists with USBGuard on Linux and device-control on Windows and macOS, and detecting suspicious USB insertions in logs. Defensive and authorized use only: for the organization's own fleet, to build countermeasures. Does not generate attack payloads. Kata kunci: keamanan endpoint, USB, BadUSB, HID injection, USBGuard, device control, kontrol perangkat, rogue USB, keystroke injection, pengerasan, deteksi, DevSecOps."
   },
   {
    "name": "web-pentest",

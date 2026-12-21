@@ -36,6 +36,44 @@
    ]
   },
   {
+   "name": "automotive-can",
+   "title": "Keamanan Jaringan Mobil (CAN Bus) — Baca dan Pertahanan",
+   "description": "Understand and harden the attack surface of a vehicle's own in-car network (CAN bus), for the owner's own vehicle or a test bench, using read-only CAN sniffing and standard OBD-II/UDS diagnostic reads. Covers connecting a USB-to-CAN or ELM327 adapter via SocketCAN, listing and decoding CAN traffic (candump, cansniffer), reading standard OBD-II PIDs and diagnostic trouble codes, understanding which ECUs and services are exposed, the risk of aftermarket OBD-II dongles and telematics, and defensive recommendations (gateway segmentation, secured diagnostics, CAN intrusion detection). Read-only and defensive only. Does not send control frames, fuzz, actuate, or do anything that could affect vehicle safety. Kata kunci: keamanan otomotif, CAN bus, OBD-II, UDS, SocketCAN, candump, ELM327, ECU, DTC, permukaan serang, pengerasan, read-only.",
+   "url": "https://ll.my.id/skill/skills/automotive-can/SKILL.md",
+   "source": "https://github.com/llm-y/skill/tree/main/skills/automotive-can",
+   "files": [
+    {
+     "path": "SKILL.md",
+     "url": "https://ll.my.id/skill/skills/automotive-can/SKILL.md",
+     "sha256": "2b0bb8604238d130dd264a187cbc03b1e518d0cc12513788dd80ae867d5860ff"
+    },
+    {
+     "path": "references/diagnostik.md",
+     "url": "https://ll.my.id/skill/skills/automotive-can/references/diagnostik.md",
+     "sha256": "6474f04907698e56515f8986805b8a5b26a7629a00f5b31a4a3c5d95e1028359"
+    }
+   ]
+  },
+  {
+   "name": "bluetooth-security",
+   "title": "Keamanan Bluetooth dan BLE",
+   "description": "Inventory and audit a company's own Bluetooth and BLE devices, find vulnerable or misconfigured ones, and harden them. Covers discovering and listing nearby company devices, reading their version, pairing mode and services, spotting always-discoverable devices, weak or legacy pairing (Just Works), outdated firmware with known advisories, and trackable addresses, then recommending fixes (disable when unused, non-discoverable, Secure Connections with MITM protection, firmware updates, removing unknown paired devices). Defensive and authorized use only: for the organization's own devices and premises. Does not inject, flood, spoof-to-attack, or eavesdrop on other parties. Kata kunci: keamanan Bluetooth, BLE, audit, inventaris perangkat, pairing, Secure Connections, rogue peripheral, pengerasan, bluetoothctl, bluez, deteksi.",
+   "url": "https://ll.my.id/skill/skills/bluetooth-security/SKILL.md",
+   "source": "https://github.com/llm-y/skill/tree/main/skills/bluetooth-security",
+   "files": [
+    {
+     "path": "SKILL.md",
+     "url": "https://ll.my.id/skill/skills/bluetooth-security/SKILL.md",
+     "sha256": "1c220f2608e74c063e5abf4256c38a21b586537f0fa6bbf2699383eabc9c8ac9"
+    },
+    {
+     "path": "references/audit.md",
+     "url": "https://ll.my.id/skill/skills/bluetooth-security/references/audit.md",
+     "sha256": "2e191c597c614bc169c00e267a873c07567d48a20fac96f9a7f4eecc4043c445"
+    }
+   ]
+  },
+  {
    "name": "book-bukupedia",
    "title": "Overlay: Template Buku Bukupedia (LaTeX)",
    "description": "Bukupedia publisher LaTeX book template: page size and margins, fonts and paragraphs, headings, figures, tables and references in the template's style, compilation with Tectonic, and a template checklist. Use when a book uses the Bukupedia template. Kata kunci: template Bukupedia, LaTeX buku, penerbit.",
@@ -539,6 +577,25 @@
      "path": "scripts/cek_highlights.py",
      "url": "https://ll.my.id/skill/skills/submission-highlights/scripts/cek_highlights.py",
      "sha256": "d47dfd6627fa3b0f32f9644ff48538a1543ad94528c74473066f122e54550d74"
+    }
+   ]
+  },
+  {
+   "name": "usb-endpoint-security",
+   "title": "Keamanan Endpoint terhadap USB Jahat",
+   "description": "Assess and harden a company's own endpoints against malicious USB devices (BadUSB and rogue HID keystroke injection, untrusted mass storage, rogue USB network adapters). Covers understanding how these attacks work, inventorying which USB device classes machines accept, verifying device-control policy, enforcing allowlists with USBGuard on Linux and device-control on Windows and macOS, and detecting suspicious USB insertions in logs. Defensive and authorized use only: for the organization's own fleet, to build countermeasures. Does not generate attack payloads. Kata kunci: keamanan endpoint, USB, BadUSB, HID injection, USBGuard, device control, kontrol perangkat, rogue USB, keystroke injection, pengerasan, deteksi, DevSecOps.",
+   "url": "https://ll.my.id/skill/skills/usb-endpoint-security/SKILL.md",
+   "source": "https://github.com/llm-y/skill/tree/main/skills/usb-endpoint-security",
+   "files": [
+    {
+     "path": "SKILL.md",
+     "url": "https://ll.my.id/skill/skills/usb-endpoint-security/SKILL.md",
+     "sha256": "13485c75dbbe1f01954d8adc43e7cae859a9e8e040d73d5cf2e23c60985b75e9"
+    },
+    {
+     "path": "references/kebijakan.md",
+     "url": "https://ll.my.id/skill/skills/usb-endpoint-security/references/kebijakan.md",
+     "sha256": "8d678d9b798da53d666a9d5f2113eb6c9d5918fdb4ff87a6eb084286373cabe6"
     }
    ]
   },
