@@ -100,3 +100,26 @@ pembanding. Studi lain disebut sebagai pelajaran, bukan bingkai "studi tanpa met
 Paragraf kecocokan *scope* memakai bahasa aims & scope BSPC (non-stasioneritas, metode adaptif, personalisasi, BCI/
 neuroteknologi, kegunaan untuk keputusan/kontrol), bukan "the manuscript evaluates …"; kontribusi sama dengan pengantar;
 naskah pendamping yang belum dikirim tidak wajib disebut.
+
+## 13. Supplementary material (temuan audit naskah, 23 Des 2026)
+
+- **Isi yang dipindah** (pola korpus): uji berpasangan lengkap per pembanding, nilai di balik kurva/figur, tabel per subjek,
+  pilihan implementasi yang tidak disebut artikel acuan, resep latih baseline, protokol tambahan, κ, dan CSV per subjek.
+  Klaim utama tidak boleh **hanya** bergantung pada Supplementary.
+- **Penomoran dan rujukan:** label tetap S1, S2, … (Section/Table/Figure) atau huruf A–L (artikel acuan merujuk
+  "Supplementary Section A–L" 23 kali); setiap bagian dirujuk dari teks utama berurutan. Di LaTeX, `xr-hyper` dengan
+  `\externaldocument[S-]{supplementary}` di naskah dan `\externaldocument{manuscript}` di Supplementary; kompilasi
+  Supplementary dulu.
+- **Berdiri sendiri:** judul = judul naskah ("Supplementary material for …"), kalimat pembuka yang mendefinisikan nama
+  metode dan menyatakan bahwa label tanpa S merujuk teks utama, **daftar singkatan** (Supplementary dibaca terpisah dari
+  naskah, jadi akronim teks utama tidak dianggap terdefinisi), dan **daftar pustaka sendiri** bergaya sama dengan naskah
+  (`elsarticle-num`, nomor [1]…; DOI dicek), bukan rujukan ditulis lengkap di dalam kalimat.
+- **Nama seragam di tiga tempat:** nama metode, baseline dan dataset harus sama di tabel naskah, tabel Supplementary dan
+  CSV. Buang akhiran sisa versi naskah lain (mis. penanda mode yang tidak ada di naskah ini); baseline yang namanya sama
+  tetapi konfigurasinya beda di protokol lain diberi pembeda (mis. "TS+LR (8–32 Hz)"). Setelah mengganti nama, cek ulang
+  bahwa angka dan jumlah baris tidak berubah (penggantian nama bisa menggabungkan dua metode internal menjadi satu).
+- **CSV per subjek:** kolom eksplisit (protokol, k, dataset dengan **nama seperti di naskah**, kelas MOABB/sumber data,
+  metode, alignment, subjek, akurasi), satu baris per subjek per sel tabel, tanpa nama internal proyek; dijelaskan dalam
+  satu paragraf di Supplementary.
+- **Tata letak:** tabel panjang `longtable` dengan `\footnotesize`, halaman landscape boleh; nol *Overfull \hbox*;
+  Supplementary diunggah sebagai PDF (tidak di-*typeset* penerbit), jadi rapikan sendiri.
