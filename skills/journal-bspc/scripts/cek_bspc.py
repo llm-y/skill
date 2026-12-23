@@ -102,6 +102,9 @@ def main():
             lapor("PERIKSA", "Abstrak tidak menyebut protokol evaluasi.")
         if re.search(r"\[\d+", ab):
             lapor("GAGAL", "Abstrak mengandung sitasi — GfA meminta tanpa referensi.")
+        if re.search(r"(?i)\b(background|objectives?|methods|results|conclusions?)\s*:", ab):
+            lapor("PERIKSA", "Abstrak berlabel (Background/Methods/Results/...) — korpus BSPC hampir selalu satu paragraf "
+                             "tanpa label (pola-terukur-korpus.md §2).")
         # angka abstrak muncul di badan?
         sisa = teks.replace(ab, " ")
         hilang = [x for x in set(re.findall(r"\d+\.\d+", ab)) if not re.search(r"(?<![\d.])" + re.escape(x) + r"(?![\d])", sisa)]
@@ -126,6 +129,9 @@ def main():
         for l in hl:
             if len(l) > 85:
                 lapor("GAGAL", f"Highlight {len(l)} karakter (>85): {l[:90]}")
+        tanpa_titik = [l for l in hl if not l.rstrip().endswith(".")]
+        if tanpa_titik:
+            lapor("PERIKSA", f"{len(tanpa_titik)} highlight tanpa titik di akhir — semua 45 highlight korpus diakhiri titik.")
         if "highlight" not in Path(a.highlights).name.lower():
             lapor("PERIKSA", "Nama berkas highlights harus mengandung kata 'highlights'.")
     elif is_tex and re.search(r"\\begin\{highlights\}", raw):
@@ -136,6 +142,13 @@ def main():
               f"Highlights (dalam .tex) {len(hl)} butir; >85 karakter: {len(panjang)} (GfA: 3–5, ≤85; tetap unggah berkas terpisah)")
     else:
         lapor("INFO", "Highlights tidak diperiksa (gunakan --highlights). GfA: wajib, 3–5 butir ≤85 karakter.")
+
+    # 3b. Rumus dan algoritma (korpus: rumus di semua artikel, median ±13; Algorithm 1 di 7 dari 15)
+    if is_tex:
+        n_eq = len(re.findall(r"\\begin\{(equation|align|gather|multline)\}", raw))
+        alg = bool(re.search(r"\\begin\{algorithm\}", raw))
+        lapor("OK" if n_eq >= 4 else "PERIKSA", f"Rumus bernomor: {n_eq} (korpus median ±13, minimum 4); Algorithm: "
+              f"{'ada' if alg else 'tidak ada'} (7 dari 15 artikel korpus).")
 
     # 4. Deklarasi
     dekl = {

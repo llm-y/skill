@@ -160,7 +160,7 @@
     {
      "path": "SKILL.md",
      "url": "https://ll.my.id/skill/skills/journal-bspc/SKILL.md",
-     "sha256": "02d641f3ecd849e5fe479f83de65bbd8f7e23cb7d085ac2d552453c2716bc54a"
+     "sha256": "a3fbf5de770e68fbe983b1377314c68d5d8c37f1ee2e750cd88a2db6129698cd"
     },
     {
      "path": "references/gaya-selingkung.md",
@@ -183,6 +183,11 @@
      "sha256": "43a552cfc564ef3f136a7be31af77d45fdbf4710055ad7c61c2eca231cfd0b8c"
     },
     {
+     "path": "references/pola-terukur-korpus.md",
+     "url": "https://ll.my.id/skill/skills/journal-bspc/references/pola-terukur-korpus.md",
+     "sha256": "bd8a2679cd3e488e724c0250c9a287056d986747df6eb822433b7981f54350bb"
+    },
+    {
      "path": "references/scope-dan-posisi.md",
      "url": "https://ll.my.id/skill/skills/journal-bspc/references/scope-dan-posisi.md",
      "sha256": "44011e6bd1c5dd8232f45ead7049bb13c865c0941ee1876d273b952804446325"
@@ -195,7 +200,7 @@
     {
      "path": "scripts/cek_bspc.py",
      "url": "https://ll.my.id/skill/skills/journal-bspc/scripts/cek_bspc.py",
-     "sha256": "0c8834d8fc901f2c6738df2f37f4c9dbe93c5dc785bd87b5fbc12c7b41177e9c"
+     "sha256": "e20989ac79cd2b96971efa640834ce35adc0439f9f98b5d9548dce65caf00e46"
     }
    ]
   },

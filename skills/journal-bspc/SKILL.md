@@ -7,7 +7,7 @@ metadata:
   journal: Biomedical Signal Processing and Control
   publisher: Elsevier
   checked: "2026-12"
-  version: "1.4.0"
+  version: "1.5.0"
 ---
 
 # journal-bspc — Naskah EEG decoding yang lolos BSPC dan melampaui korpusnya
@@ -29,6 +29,7 @@ satu ejaan (Amerika atau Britania) dan konsisten — BSPC menerima keduanya, tid
 | `references/korpus-bspc.md` | Ringkasan korpus: protokol, angka utama, baseline, statistik, kelemahan; **tabel batas angka per dataset**; §F pembanding IV-2a terverifikasi (angka 86–88% tanpa validasi terpisah); §G IV-2b/OpenBMI/PhysioNet bertanda protokol, angka antarpipeline tidak sebanding | Langkah 1 & 3 |
 | `references/standar-eksperimen.md` | Bar minimum "melampaui korpus": protokol, leakage, baseline, statistik, ablasi, kompleksitas, interpretabilitas | Langkah 3 |
 | `references/gaya-selingkung.md` | Aturan Guide for Authors + konvensi de facto (dihitung pada 16 artikel): template LaTeX/Word, struktur, abstrak, highlights, keywords, **sitasi & rujukan silang** (Fig./Table/Eq./Section), **rumus**, **figur (standar visual + caption)**, **tabel (caption, isi, catatan)**, gaya bahasa + bank frasa, deklarasi | Langkah 4–5 |
+| `references/pola-terukur-korpus.md` | **Pola terukur per bagian naskah** (dihitung 23 Des 2026 pada 15 artikel, 40 judul MI, 45 highlight): judul, abstrak enam gerakan, kata kunci, highlights, graphical abstract tiga panel, pengantar dan kontribusi, related work, rumus/Algorithm di Metode, Hasil, Diskusi/kesimpulan, akronim, panah, tabel di dalam margin, paket sumber, cover letter | Langkah 4–6 (audit per bagian) |
 | `references/paket-submisi.md` | Daftar berkas unggahan, cover letter, Supplementary (apa yang dipindah), pernyataan siap pakai, SSRN/co-submission, jalur pasca-keputusan | Langkah 6 |
 | `references/perluasan-konferensi.md` | Aturan prior publication BSPC, cara memperluas paper konferensi IEEE dengan aman, cover letter | Langkah 2 |
 | `scripts/cek_bspc.py` | Pemeriksa mekanis naskah (.tex/.md/.txt/.docx) terhadap batas BSPC | Langkah 6 |
@@ -128,6 +129,8 @@ trade-off efisiensi, kondisi data sedikit, atau reposisi) alih-alih memaksakan k
 Untuk perluasan paper konferensi, periksa kebocoran dari riwayat tuning (§2 file itu).
 
 ## Langkah 4 — Gaya selingkung dan bahasa
+
+Audit tiap bagian (judul s.d. cover letter) terhadap angka korpus di `pola-terukur-korpus.md` — bukan selera: mis. highlights diakhiri titik, abstrak enam gerakan tanpa label, kontribusi kalimat utuh, rumus + Algorithm bila naskah memperkenalkan metode, nol *Overfull \hbox*.
 
 Baca `gaya-selingkung.md`. Audit/susun: judul, abstrak (≤250 kata, ada dataset+angka+
 protokol), 1–7 keywords, highlights 3–5 butir ≤85 karakter, struktur section, daftar
